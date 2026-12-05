@@ -4,7 +4,6 @@ import { useId } from "react";
 import "./home-hero.scss";
 import HomeLinks from "@/components/ui/HomeLinks/HomeLinks";
 import Social from "@/components/ui/Social/Social";
-import SectionTitle from "@/oldcomponents/ui/Heading/SectionTitle";
 import Line from "@/components/ui/Line/Line";
 import MainHeading from "@/components/ui/MainHeading/MainHeading";
 
@@ -189,7 +188,7 @@ export default function HomeHero() {
                         {/* Outer technical geometry */}
                         <g
                             className="centered-hero__orbit"
-                            transform-origin="600px 350px"
+                        // transform-origin="600px 350px"
                         >
                             <circle
                                 cx="600"
@@ -446,7 +445,7 @@ export default function HomeHero() {
                 </div>
                 <br />
                 <div className="mx-auto flex flex-col gap-12">
-                    <SectionTitle title='Downloads:' />
+                    {/* <SectionTitle title='Downloads:' /> */}
 
                     <Line />
                     <HomeLinks link="/" />
