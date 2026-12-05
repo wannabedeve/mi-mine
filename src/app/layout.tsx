@@ -1,17 +1,17 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import ParticleNetwork from "@/components/ui/AnimatedBackground/AnimatedBackground";
-// import ProgressNav from "@/components/elements/NavScroll/NavScroll";
-import ScrollWrapper from "@/SmoothScrollProvider";
-// import ContactMe from "@/components/Elements/Contact/Contact";
-import ScrollManager from "@/hooks/ScrollFix";
-// import StickyButtons from "@/components/Elements/StickyButtons/StickyButtons";
-// import MagnifierCursor from "@/components/ui/Cursor/Cursor";
-import BNav from "@/components/Elements/BNav/BNav";
-import Navbar from "@/components/Elements/Navbar/Navbar";
-import Footer from "@/components/Elements/Footer/Footer";
-import ContactMe from "@/components/Elements/Contact/Contact";
+import ParticleNetwork from "../components/ui/AnimatedBackground/AnimatedBackground";
+// import ProgressNav from "../components/elements/NavScroll/NavScroll";
+import ScrollWrapper from "../SmoothScrollProvider";
+// import ContactMe from "../components/Elements/Contact/Contact";
+import ScrollManager from "../hooks/ScrollFix";
+// import StickyButtons from "../components/Elements/StickyButtons/StickyButtons";
+// import MagnifierCursor from "../components/ui/Cursor/Cursor";
+import BNav from "../components/Elements/BNav/BNav";
+import Navbar from "../components/Elements/Navbar/Navbar";
+import Footer from "../components/Elements/Footer/Footer";
+import ContactMe from "../components/Elements/Contact/Contact";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
