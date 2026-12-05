@@ -7,10 +7,10 @@ import ScrollWrapper from "@/SmoothScrollProvider";
 // import ContactMe from "@/components/Elements/Contact/Contact";
 import ScrollManager from "@/hooks/ScrollFix";
 // import StickyButtons from "@/components/Elements/StickyButtons/StickyButtons";
-import Navbar from "@/components/Elements/Navbar/Navbar";
-import MagnifierCursor from "@/components/ui/Cursor/Cursor";
-import Footer from "@/components/Elements/Footer/Footer";
+// import MagnifierCursor from "@/components/ui/Cursor/Cursor";
 import BNav from "@/components/Elements/BNav/BNav";
+import Navbar from "@/components/Elements/Navbar/Navbar";
+import Footer from "@/components/Elements/Footer/Footer";
 import ContactMe from "@/components/Elements/Contact/Contact";
 
 const geistSans = Geist({

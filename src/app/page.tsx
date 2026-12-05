@@ -4,7 +4,6 @@ import Arrow from "@/components/ui/Arrow/Arrow";
 import Line from "@/components/ui/Line/Line";
 import ScrollFlow from "@/components/ui/ScrollFlow/ScrollFlow";
 import SectionHeading from "@/components/ui/SectionHead/SectionHead";
-import Image from "next/image";
 
 export default function Home() {
   return (
