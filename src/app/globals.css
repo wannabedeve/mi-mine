@@ -19,9 +19,57 @@
   }
 } */
 
-
-body{
-  color:white;
+body {
+  color: white;
   overflow-x: hidden;
   overflow-y: auto;
+  background-image: linear-gradient(
+    90deg,
+    hsl(120deg 0% 12%) 0.05rem,
+    transparent 0.05rem
+  );
+  background-size: clamp(200px, 30vw, 500px);
+  background-color: #00131b;
+}
+
+/* ===============================
+   BLOBS BACKGROUND
+================================ */
+.blobs {
+  position: fixed;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.blobs::before,
+.blobs::after {
+  content: "";
+  width: 60vmax;
+  height: 40vmax;
+  position: absolute;
+  left: -30vmin;
+  top: -20vmin;
+  will-change: transform;
+  transform-origin: 35% 35%;
+  filter: blur(100px);
+  opacity: 0.3;
+}
+
+.blobs::before {
+  background: #3f5973cc;
+}
+
+.blobs::after {
+  background: #3f5973cc;
+  width: 60vmin;
+  height: 40vmin;
+  left: auto;
+  right: -20vmin;
+  top: auto;
+  bottom: -20vmin;
+  transform-origin: 20% 20%;
 }

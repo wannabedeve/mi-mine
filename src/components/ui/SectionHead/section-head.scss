@@ -1,0 +1,138 @@
+.section-heading {
+  --heading-gold: var(--color-gold, #d4af37);
+  --heading-text: var(--color-text, #f5f5f5);
+  --heading-muted: var(--color-muted, #b8b8b8);
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  margin-block: 15rem 3rem;
+
+  &--center {
+    align-items: center;
+    text-align: center;
+  }
+
+  &__eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1.1rem;
+    color: var(--heading-gold);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    line-height: 1.5;
+    text-transform: uppercase;
+  }
+
+  &__rule {
+    display: block;
+    width: clamp(18px, 3vw, 34px);
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--heading-gold));
+  }
+
+  &__rule:last-child {
+    transform: rotate(180deg);
+  }
+
+  &__number {
+    color: var(--heading-muted);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.08em;
+  }
+
+  &__title {
+    max-width: 900px;
+    margin: 0;
+    color: var(--heading-text);
+    font-family: var(--font-heading, inherit);
+    font-size: clamp(2.1rem, 5vw, 4.4rem);
+    font-weight: 500;
+    letter-spacing: -0.045em;
+    line-height: 1.12;
+    text-wrap: balance;
+  }
+
+  &__highlight {
+    color: var(--heading-gold);
+    font-weight: 400;
+  }
+
+  &__description {
+    max-width: 620px;
+    margin: 1.15rem 0 0;
+    color: var(--heading-muted);
+    font-size: clamp(0.9rem, 1.5vw, 1.05rem);
+    font-weight: 400;
+    line-height: 1.8;
+    text-wrap: pretty;
+  }
+
+  &__accent {
+    position: relative;
+    display: block;
+    width: 64px;
+    height: 2px;
+    margin-top: 1.5rem;
+    overflow: hidden;
+    background: rgba(212, 175, 55, 0.2);
+
+    &::after {
+      position: absolute;
+      inset: 0;
+      content: "";
+      background: linear-gradient(90deg, var(--heading-gold), #f5e4a4);
+      transform: scaleX(0.65);
+      transform-origin: left;
+      transition: transform 400ms ease;
+    }
+  }
+
+  &--center &__accent {
+    margin-inline: auto;
+
+    &::after {
+      transform-origin: center;
+    }
+  }
+
+  @media (hover: hover) {
+    &:hover &__accent::after {
+      transform: scaleX(1);
+    }
+  }
+
+  @media (max-width: 600px) {
+    margin-bottom: 2.25rem;
+
+    &__eyebrow {
+      gap: 0.5rem;
+      margin-bottom: 0.85rem;
+      font-size: 0.65rem;
+      letter-spacing: 0.15em;
+    }
+
+    &__title {
+      font-size: clamp(2rem, 9vw, 3rem);
+      letter-spacing: -0.035em;
+    }
+
+    &__description {
+      margin-top: 0.85rem;
+      line-height: 1.7;
+    }
+
+    &__accent {
+      margin-top: 1.15rem;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    &__accent::after {
+      transition: none;
+    }
+  }
+}

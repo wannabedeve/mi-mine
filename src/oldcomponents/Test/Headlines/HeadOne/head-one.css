@@ -1,0 +1,46 @@
+/* @import url(//fonts.googleapis.com/css?family=Merriweather:400,900); */
+.content {
+  position: relative;
+  margin: 0 auto;
+  padding: 88px 0;
+  width: 60%;
+  text-align: center;
+  color: #c00;
+}
+.line-top {
+  top: 0;
+  right: 0;
+  margin-left: -2px;
+}
+.line-bottom {
+  bottom: 0;
+  left: 0;
+  margin-right: -2px;
+}
+.line {
+  position: absolute;
+  width: 41px;
+  height: 88px;
+  background-repeat: no-repeat;
+  background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAABYCAYAAABoHt6SAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyRpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMy1jMDExIDY2LjE0NTY2MSwgMjAxMi8wMi8wNi0xNDo1NjoyNyAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENTNiAoTWFjaW50b3NoKSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDpCMUE0M0ZDRjkwOTIxMUUzOUE0MzgzOEFBQURDNjQwQiIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDpCMUE0M0ZEMDkwOTIxMUUzOUE0MzgzOEFBQURDNjQwQiI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkIxQTQzRkNEOTA5MjExRTM5QTQzODM4QUFBREM2NDBCIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOkIxQTQzRkNFOTA5MjExRTM5QTQzODM4QUFBREM2NDBCIi8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+l8iN1AAAA21JREFUeNrMmt+LTGEYx8+ZlozIypaQLUJyIeLChRDlwq+yYlN+tO3Kzlg//hSxZlZ22/woLaEsLhQhFy5W5EJCFLEpQmQ2th3P0z6nntbsjHPO++P71Hd7ak7bp/ec9z3v+5kJBwLIOk45Kv2xEBByCuU9pZ7ykzI3AziKewSQ6wLlGyLkYdWf5D9okOsoS6S/R3mOCPnPKKJBNlK2Sf+Och0R8iClTvrTlOHoA5QlaJIsOw2UIV52KJ/RRnKXAHJd0oBIkBUnDBLkKspK6R9RBhAh86ovVLrAN+RMSrP0nyh9iJAHKBOlP0P5jQbJa2K79Lwmdo13oU/IJsoc6a9SPiBC1pwwviGXUtZK/4xyHxGyQ/WdtS728e6ul+dvMu+65bn8hTaSbQLI1V0L0AdkRrZkXCOyJQvQIDdRFkh/i/IaETLWhPEBuZCyUfpXlNuIkDyKoRrFMhokW4l90rOVOBd3trmovcpKnJf1EQoyVBOmHGfCuISsaCXQII+o/kTSN4BtK7FFWYkbiJA5ZSWK2kqgQGZlM8FVks1EgAa5U1mJy2OtBApk6gljG5KtxAplJR4jQiba7biEnCXPI9egPI9wkK3KSvSMZyV8Qtap8/RwrfO0L8gmud2RlRhEhDyk+lMmT2+mahlljfRPKQ8QIf/b7cTekBoyGNPFSvD7+qtYiRLaSLYKYLTslEyOZMbQ/8gpK1G0oT3SFm9q50vPm9o3iJDWJowpyEXKSryMYyVcQia2Eq4gU1kJV5D7KdOkP0v5jgYZqglTtjVh0kKuV1bibhIr4QKy6le/CJBsJTYrK3ETETKvrEQhqZWwCZmVzURkJXoCBxUXsllZib40VsImpDErYQuSrcRyZSWeIEJ6GcU4kHxM3aGsxBVEyDZlJbpNWAnTkBPU8eCPjeOBCcjtykpcM2UlTEM6fU8ngeQlZ7X0vOQ8RIS0fshKazBmBKO/aeT39Zdg9DeNJbSRbFFWotcXYDXIjLrVIz5vdTXIrZR50vdT3iJC5lRfDDxXJcjFykq8sGUl0kLmlZUo2LISaZYgthIfKVPFSsym/EAbyRYBjJYd74BjIfkWtysr0RWAlIbcoKzEHdtWIimk0S8tbUA2ygIeWYl+RMgO1XfKqxAKMiuzOrISvQFYMeRuZSUuurISceqvAAMAh8CmvS48pJwAAAAASUVORK5CYII=);
+}
+body {
+  margin: 30px;
+  font-family: arial, sans-serif;
+  color: #fff;
+  background: #000
+    url("//www.mercurymarine.com/media/filer_public_thumbnails/filer_public/66/d8/66d8dc42-c3f1-445a-8c5e-a97fdcdbcdb3/one.jpg__1700x650_q85_crop-scale_replace_alpha-%23fff_size_canvas_subsampling-2_upscale.jpg")
+    50% 0;
+}
+h1 {
+  margin-bottom: 0.25em;
+  font:
+    900 2em "Merriweather",
+    cursive;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.4);
+}
+p {
+  margin-top: 0.25em;
+  font-size: 1.25em;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.4);
+}

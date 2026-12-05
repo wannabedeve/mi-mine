@@ -115,23 +115,17 @@ body{
   padding: clamp(32px, 6vw, 80px); */
 /* }  */
 
-
-
-
-
-
-
-
+/* 
 
 * {
   box-sizing: border-box;
   text-decoration: none;
   list-style: none;
   letter-spacing: 1.2px;
-}
+} */
 
 .sel-body {
-  font-family: 'Poppins', sans-serif;
+  font-family: "Poppins", sans-serif;
   overflow-x: hidden;
   overflow-y: auto;
   color: #fff;
@@ -200,7 +194,6 @@ body{
   z-index: 2;
 }
 
-
 .inline-link {
   display: inline-flex;
   align-items: center;
@@ -215,7 +208,9 @@ body{
   text-decoration: none;
 
   opacity: 0.8;
-  transition: opacity 0.2s ease, transform 0.2s ease;
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
 }
 
 .inline-link:hover {
@@ -229,31 +224,22 @@ body{
   -webkit-text-stroke: 2px ghostwhite;
 }
 
-
-
 .home-btn {
   margin-top: 20%;
   margin-left: 15%;
 }
-
 
 /* Mobile adjustment */
 @media (max-width: 768px) {
   .inline-link {
     font-size: 0.5em;
   }
-
 }
-
-
-
-
 
 /* =========================
    TABLET (≤1024px)
 ========================= */
 @media (max-width: 1024px) {
-
   .filled-text,
   .outline-text {
     top: 30%;
@@ -305,7 +291,6 @@ body{
     font-size: clamp(32px, 10vw, 56px);
   }
 
-
   .oimg {
     position: relative;
     inset: auto;
@@ -320,8 +305,6 @@ body{
     color: white;
     /* -webkit-text-stroke: 3px ghostwhite; */
   }
-
-  
 }
 
 /* =========================

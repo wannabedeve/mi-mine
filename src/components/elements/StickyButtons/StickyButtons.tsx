@@ -3,7 +3,7 @@
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import './sticky-buttons.scss'
-import { ArrowBigUp, Home, MessageCircleHeart } from 'lucide-react'
+import { ArrowBigUp, Home, MailQuestionMarkIcon, MessageCircleHeart } from 'lucide-react'
 import { useEffect, useState } from 'react'
 
 export default function HomeIcon() {
@@ -63,7 +63,7 @@ export default function HomeIcon() {
 
 
             <a href="#contact-id">
-                <MessageCircleHeart size={40} color='#d4c5a399' />
+                <MailQuestionMarkIcon size={40} color='#d4c5a399' />
             </a>
 
         </div>

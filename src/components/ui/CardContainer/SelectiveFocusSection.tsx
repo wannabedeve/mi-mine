@@ -64,9 +64,9 @@ export const SelectiveFocusSection = ({ image, link, title, src }: Props) => {
 
   return (
     <div ref={sectionRef} className="sel-body">
-      <section>
+      {/* <section>
         <a href={link}>{title}</a>
-      </section>
+      </section> */}
 
       <section className="maiin">
         <div className="contaiiner">
@@ -90,9 +90,9 @@ export const SelectiveFocusSection = ({ image, link, title, src }: Props) => {
         </div>
       </section>
 
-      <section className="footer">
+      {/* <section className="footer">
         <h1 className="th1">Scroll Up</h1>
-      </section>
+      </section> */}
     </div>
   );
 };

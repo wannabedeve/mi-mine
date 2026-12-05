@@ -1,4 +1,5 @@
-import AboutLayout from "@/components/Layouts/AboutLayout/About";
+// import AboutLayout from "@/components/Layouts/AboutLayout/About";
+import Services from "@/components/Layouts/Services/Services";
 import { Metadata } from "next";
 
 
@@ -27,6 +28,9 @@ export const metadata: Metadata = {
 
 export default function About() {
     return (
-        <><div className="z-50"><AboutLayout /></div></>
+        <><div className="z-50">
+            {/* <AboutLayout /> */}
+            <Services />
+        </div></>
     )
 }

@@ -1,0 +1,157 @@
+/* ===== Base (LTR) styles ===== */
+.head-f-bg {
+  height: 40vh;
+  overflow: hidden;
+  width: 100%;
+  position: relative;
+  display: grid;
+  grid-template-columns: 4fr 1fr;
+}
+
+.head-f-bg-wall h3 {
+  text-align: center;
+  width: 80%;
+}
+
+.head-f-side-wall h3 {
+  text-align: start; /* logical property – works in both directions */
+  width: 80%;
+}
+
+.head-f-side-wall {
+  perspective: 1000px;
+  z-index: 20;
+}
+
+div[class$="-wall"] {
+  display: inherit;
+}
+
+.head-f-ul {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  list-style: none;
+}
+
+/* perspective element – LTR */
+.head-f-perspective {
+  transform: rotateY(-75deg) scaleX(4);
+  transform-origin: left;
+  mix-blend-mode: color-burn;
+  z-index: 10;
+}
+
+/* list items animation – LTR */
+.head-f-li {
+  width: 100%;
+  height: 30px;
+  position: relative;
+  transform-origin: right;
+  transform: scaleX(0);
+  animation: paint 0.9s 0.3s linear both;
+  will-change: transform;
+}
+
+.head-f-li:nth-child(1) {
+  background: #121619;
+}
+.head-f-li:nth-child(3) {
+  background: #e52588;
+  animation-delay: 0.5s;
+}
+
+.head-f-bg-wall ul {
+  align-items: flex-end;
+}
+
+/* arrow‑like pseudo‑element – LTR */
+.head-f-bg-wall li span:after {
+  content: "";
+  position: absolute;
+  left: 1px;
+  top: 0;
+  background: inherit;
+  height: 100%;
+  width: 50px;
+  transform: translateX(-100%);
+  clip-path: polygon(100% 0, 100% 100%, 98% 100%, 60% 50%, 98% 0);
+}
+
+.head-f-bg-wall li:nth-child(1) {
+  width: 50%;
+  z-index: 5;
+  animation-delay: 1.2s;
+}
+.head-f-bg-wall li:nth-child(3) {
+  width: calc(50% + 6em);
+  z-index: 3;
+  animation-delay: 1.4s;
+}
+
+.head-f-bg-wall span {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: inherit;
+  height: 100%;
+  width: 100%;
+  z-index: 2;
+}
+
+/* shadow pseudo‑element – LTR */
+.head-f-bg-wall li:before {
+  content: "";
+  top: 0;
+  right: 0;
+  position: absolute;
+  width: 102%;
+  height: 100%;
+  transform-origin: right bottom;
+  background: rgba(0, 0, 0, 0.4);
+  filter: blur(8px);
+  transform: rotate(-2.5deg);
+  z-index: 1;
+}
+
+@keyframes paint {
+  to {
+    transform: none;
+  }
+}
+
+/* ===== RTL overrides ===== */
+[dir="rtl"] .head-f-bg {
+  /* Grid columns automatically reverse because direction: rtl on container */
+}
+
+[dir="rtl"] .head-f-perspective {
+  transform: rotateY(75deg) scaleX(4); /* mirror rotation */
+  transform-origin: right; /* mirror origin */
+}
+
+[dir="rtl"] .head-f-li {
+  transform-origin: left; /* grow from left edge in RTL */
+}
+
+[dir="rtl"] .head-f-bg-wall li span:after {
+  left: auto; /* reset LTR left */
+  right: 1px; /* position on right */
+  transform: translateX(100%); /* move to the right side */
+  /* mirror clip-path horizontally (x → 100% - x) */
+  clip-path: polygon(0% 0, 0% 100%, 2% 100%, 40% 50%, 2% 0);
+}
+
+[dir="rtl"] .head-f-bg-wall span {
+  right: auto; /* reset LTR right */
+  left: 0; /* attach to left edge */
+}
+
+[dir="rtl"] .head-f-bg-wall li:before {
+  right: auto; /* reset LTR right */
+  left: 0; /* position on left */
+  transform-origin: left bottom; /* mirror origin */
+  transform: rotate(2.5deg); /* mirror rotation sign */
+}

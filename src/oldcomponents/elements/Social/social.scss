@@ -1,0 +1,115 @@
+/* ===== Social Icons ===== */
+.social-icons-root {
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  overflow-x: hidden;
+}
+
+.wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+/* ===== Icon Base ===== */
+.icon {
+  position: relative;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #ffffff15;
+  color: rgb(234, 239, 243);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 12px 18px rgba(0, 0, 0, 0.12);
+  cursor: pointer;
+  transition:
+    transform 0.25s ease,
+    background-color 0.25s ease;
+}
+
+.social-icon-svg {
+  width: 30px;
+  height: 30px;
+  fill: currentColor;
+  transition: transform 0.25s ease;
+}
+
+.icon:hover .social-icon-svg {
+  transform: scale(1.15);
+}
+
+/* ===== Tooltip ===== */
+.tooltip {
+  position: absolute;
+  top: -42px;
+  padding: 6px 10px;
+  font-size: 14px;
+  border-radius: 6px;
+  background: inherit;
+  color: #fff;
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+  transform: translateY(4px);
+  white-space: nowrap;
+}
+
+.icon:hover .tooltip {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .tooltip {
+    display: none;
+  }
+
+  .icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .social-icon-svg {
+    width: 26px;
+    height: 26px;
+  }
+}
+
+@media (max-width: 480px) {
+  .icon {
+    width: 44px;
+    height: 44px;
+  }
+
+  .social-icon-svg {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+/* ===== Brand Colors ===== */
+.linkedin:hover {
+  background: #0a66c252;
+  color: #fff;
+}
+.github:hover {
+  background: #24292e;
+  color: #fff;
+}
+.gmail:hover {
+  background: #ea44357d;
+  color: #fff;
+}
+.whatsapp:hover {
+  background: #25d36589;
+  color: #fff;
+}

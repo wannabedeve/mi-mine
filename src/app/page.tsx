@@ -1,22 +1,42 @@
-import SelectiveFocus from "@/components/ui/CardContainer/Card";
-import Hero from "@/components/elements/Hero/Hero";
-// import Test2 from "@/components/ui/test/test2/Test2";
-// import Test from "@/components/ui/test/test1/Test1";
-// import ScrollWrapper from "@/SmoothScrollProvider";
-// import Test1 from "@/components/ui/test/test1/Test1";
+import SelectiveFocus from "@/components/Elements/CardContainer/Card";
+import HomeHero from "@/components/Elements/HomeHero/HomeHero";
+import Arrow from "@/components/ui/Arrow/Arrow";
+import Line from "@/components/ui/Line/Line";
+import ScrollFlow from "@/components/ui/ScrollFlow/ScrollFlow";
+import SectionHeading from "@/components/ui/SectionHead/SectionHead";
+import Image from "next/image";
 
 export default function Home() {
   return (
     <>
-      {/* <ScrollWrapper duration={2}> */}
 
-      <Hero />
-      {/* <Test2 /> */}
-      {/* <Test /> */}
+      <HomeHero />
+
+      <Arrow />
+
+      <SectionHeading
+        number="03"
+        eyebrow="Technical Expertise"
+        title="Technology With"
+        highlight="Purpose."
+        description="The tools, frameworks, and systems I use to turn ideas into reliable solutions."
+        align="center"
+      />
+      <ScrollFlow />
+      <Line />
+      <Arrow />
+
+      <SectionHeading
+        number="03"
+        eyebrow="Technical Expertise"
+        title="Technology With"
+        highlight="Purpose."
+        description="The tools, frameworks, and systems I use to turn ideas into reliable solutions."
+        align="center"
+      />
       <SelectiveFocus />
-      {/* </ScrollWrapper> */}
+      <Arrow />
 
-      {/* <Test1 /> */}
     </>
   );
 }

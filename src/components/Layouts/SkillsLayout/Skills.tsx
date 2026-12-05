@@ -2,22 +2,22 @@
 
 import React from 'react'
 import './skills.css'
-import Header from '@/components/ui/Header/Header'
-import { Layout, Layers, Server, Database, Cpu, Globe } from "lucide-react";
+// import Header from '@/components/ui/Header/Header'
+import { Layout, Layers, Server, Database, Cpu, Globe, Code2, Network } from "lucide-react";
 
 
 
 
-const icons = [Layout, Layers, Server, Database, Cpu, Globe];
+const icons = [Code2, Layout, Layers, Server, Database, Cpu, Globe, Network];
 
 
 export default function SkillsPage() {
     return (
         <>
-            <Header
+            {/* <Header
                 textPage='Skills'
                 textHead='Technical Capabilities Focused on Business Systems.'
-            />
+            /> */}
             <div className='sk-body'>
                 {/* <head>
   <meta charset="UTF-8">
@@ -43,11 +43,10 @@ export default function SkillsPage() {
                     <div className="desktop-progress"></div>
 
                     {icons.map((Icon, index) => (
-                        <div key={index} className={`shape-container shape-${index + 1}`}>
+                        <div key={index} className={`shape-container shape-${index + 1} mt-32`}>
                             <Icon className="system-icon" />
                         </div>
                     ))}
-
                     {/* <div className="shape-container shape-1">1</div>
                     <div className="shape-container shape-2">2</div>
                     <div className="shape-container shape-3">3</div>
@@ -72,37 +71,58 @@ export default function SkillsPage() {
 
                     <section className="scroll-section s1">
                         <p className="focus-text">
-                            Business Systems Development
+                            Software & Web Development
                         </p>
                         <p className="description">
-                            Admin dashboards & internal platforms
+                            <span className="text-2xl font-bold text-amber-100">
+                                Backend:
+                            </span> <br />
+                            Node.js, NestJS, Jest testing, ORM, Docker, REST APIs, Security. <br />- Foundation of Laravel, .NET Core.
+                            <br /> <br />
+                            CMS-driven websites (Payload, Strapi, custom).
                             <br />
-                            CMS-driven websites (Payload, Strapi, custom)
                             <br />
-                            Workflow automation & role-based systems
+                            - Foundation of: AWS, Azure, Git, GitHub, GitLab, Docker, CI/CD pipelines, Virtualization and Agile Methodology.
+                            <br />
+                            <br />
+                            Web Servers Apache, Nginx, IIS, and cloud-based serverless architectures.
+                            <br />
+                            <br />
+                            <span className="text-2xl font-bold text-amber-100">
+                                Frontend:
+                            </span> <br />
+                            React.js, Next.js, TypeScript, UI/UX, Multi-language, SEO, Performance optimization.
+                            <br />
 
                         </p>
                     </section>
 
-                    <section className="scroll-section s2">
+                    <section className="scroll-section s2 mt-32">
                         <p className="focus-text">
-                            Frontend Engineering
+                            Networks & VOIP
                         </p>
                         <p className="description">
-                            React.js, Next.js, TypeScript
-                            <br />
-                            Server-Side Rendering (SSR) & Client-Side Rendering (CSR)
-                            <br />
-                            Component architecture & state management
-                            <br />
-                            Performance optimization & responsive UI
+                            <span className="text-2xl font-bold text-amber-100">
+                                Network Technical Support:
+                            </span> <br />
+                            (ISP-level) logical/physical, voice/data faults troubleshooting.
+                            <br /> <br />
+                            VOIP/Unified Communications System implementations.
+                            <br /> <br />
+                            <span className="text-2xl font-bold text-amber-100">
+                                VoIP Support:
+                            </span> <br />
+                            SIP configuration, softphone setup, basic Asterisk/Traditional PBX, Landlines knowledge, QoS troubleshooting.
+                            <br /> <br />
+                            Protocols & Concepts: LAN/WAN, TCP/IP, DHCP, DNS, NAT, Routing and Switching, VLANs, VPNs.
+
 
                         </p>
                     </section>
 
-                    <section className="scroll-section s3">
+                    <section className="scroll-section s3 mt-32">
                         <p className="focus-text">
-                            Backend & APIs
+                            Internet of Things (IoT) & Embedded Systems
                         </p>
                         <p className="description">
                             Node.js, Express, NestJS
@@ -115,7 +135,7 @@ export default function SkillsPage() {
                         </p>
                     </section>
 
-                    <section className="scroll-section s4">
+                    <section className="scroll-section s4 mt-32">
                         <p className="focus-text">
                             Databases
                         </p>
@@ -128,7 +148,7 @@ export default function SkillsPage() {
                         </p>
                     </section>
 
-                    <section className="scroll-section s5">
+                    <section className="scroll-section s5 mt-32">
                         <p className="focus-text">
                             Infrastructure Awareness
                         </p>

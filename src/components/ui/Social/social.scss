@@ -1,0 +1,197 @@
+.networks {
+  --network-gold: #d4af37;
+  --network-text: #b8b8b8;
+  --network-bg: var(--background, #101010);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 100%;
+  min-width: 0;
+  padding: 2rem 0.5rem;
+  overflow: visible;
+}
+
+.netbox {
+  position: relative;
+
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: center;
+
+  width: 100vh;
+  max-width: 100%;
+  gap: clamp(5.15rem, 1.5vw, 0.6rem);
+
+  border: 1px solid rgba(212, 175, 55, 0.38);
+  color: var(--network-text);
+}
+
+/* Gold line above the border */
+.netbox::before {
+  content: "";
+  position: absolute;
+  top: -1px;
+  right: 0;
+
+  width: 100%;
+  height: 1px;
+
+  background: var(--network-gold);
+}
+
+/* Title overlapping the top border */
+.netbox::after {
+  content: "Find me on my networks!";
+  // position: absolute;
+  // top: -0.72em;
+  // right: 0.5rem;
+
+  // padding: 0 0.45rem;
+
+  color: var(--network-gold);
+  // background: var(--network-bg);
+
+  font-size: clamp(0.58rem, 1.8vw, 0.72rem);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+/* Flat icon buttons, like the original reference */
+.netbox .icon {
+  position: relative;
+
+  display: grid;
+  place-items: center;
+  flex: 0 1 clamp(34px, 5vw, 54px);
+
+  width: clamp(34px, 5vw, 54px);
+  height: clamp(42px, 6vw, 62px);
+  min-width: 0;
+
+  padding: 0;
+  margin: 0;
+
+  color: var(--network-text);
+  text-decoration: none;
+
+  transition: color 140ms ease;
+}
+
+.netbox .icon svg {
+  display: block;
+  width: clamp(17px, 2.4vw, 23px);
+  height: clamp(17px, 2.4vw, 23px);
+  fill: currentColor;
+}
+
+/* Tooltip matching the reference's rectangular style */
+.netbox .icon::after {
+  content: attr(data-tip);
+
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 0.45rem);
+  z-index: 20;
+
+  display: block;
+  width: max-content;
+  max-width: min(250px, 75vw);
+
+  padding: clamp(0.55rem, 2vw, 0.85rem);
+
+  color: #171717;
+  background: #ffe082;
+
+  font-size: clamp(0.65rem, 1.8vw, 0.78rem);
+  font-weight: 400;
+  line-height: 1.45;
+  text-align: center;
+  white-space: normal;
+
+  opacity: 0;
+  pointer-events: none;
+  visibility: hidden;
+
+  transform: translate(-50%, 0.7rem);
+
+  transition:
+    opacity 300ms ease 120ms,
+    transform 300ms ease 120ms,
+    visibility 300ms ease 120ms;
+}
+
+.netbox .icon:hover,
+.netbox .icon:focus-visible {
+  color: var(--network-gold);
+}
+
+.netbox .icon:hover::after,
+.netbox .icon:focus-visible::after {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
+}
+
+.netbox .icon:focus-visible {
+  outline: 1px solid var(--network-gold);
+  outline-offset: -3px;
+}
+
+/* Optional subtle platform accents */
+.netbox .linkedin:hover {
+  color: #70b7f0;
+}
+
+.netbox .github:hover {
+  color: #fff;
+}
+
+.netbox .email:hover {
+  color: #ff8f85;
+}
+
+.netbox .whatsapp:hover {
+  color: #64d98a;
+}
+
+/* Keep all four icons on one line on small screens */
+@media (max-width: 480px) {
+  .networks {
+    padding: 1.5rem 0.25rem;
+  }
+
+  .netbox {
+    gap: 0;
+  }
+
+  .netbox .icon {
+    flex: 0 1 10vw;
+    width: 10vw;
+    height: 42px;
+  }
+
+  .netbox .icon svg {
+    width: clamp(16px, 4.5vw, 20px);
+    height: clamp(16px, 4.5vw, 20px);
+  }
+
+  .netbox::after {
+    font-size: 0.58rem;
+  }
+
+  .netbox .icon::after {
+    max-width: 68vw;
+    font-size: 0.68rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .netbox .icon,
+  .netbox .icon::after {
+    transition: none;
+  }
+}

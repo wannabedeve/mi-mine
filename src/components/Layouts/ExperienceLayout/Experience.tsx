@@ -5,7 +5,16 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import './experience.scss'
 import { sectionsData } from '@/data/data';
-import Header from '@/components/ui/Header/Header';
+// import Header from '@/components/ui/Header/Header';
+// import HomeBanner from '@/components/Test/HomeBanner/HomeBanner';
+import PLoader from '@/components/ui/PLoader/PLoader';
+// import SectionTitle from '@/components/ui/Heading/SectionTitle';
+import HandsOnTraining from '@/components/Elements/ExpTra/ExpTra';
+// import Line from '@/components/ui/Line/Line';
+// import HeadThree from '@/components/Test/Headlines/HeadThree/HeadThree';
+import VoIPTraining from '@/components/Elements/ExpTraV/ExpTraV';
+// import { BuildMomentum } from '@/components/ui/feature/Feature';
+
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -207,10 +216,11 @@ export default function ExperienceLayout() {
 
     return (
         <>
-            <div className='block'>
+
+            {/* <div className='block'>
                 <Header
                     textPage='Experience'
-                    textHead='Delivering Production-Ready Platforms for Real Business Use.'
+                    textHead='Software development, network support, and IoT training-combined into one integration-focused profile.'
                 />
             </div>
             <br />
@@ -218,13 +228,97 @@ export default function ExperienceLayout() {
             <br />
             <br />
             <br />
+            <HeadThree />
 
             <br />
             <br />
             <br />
             <br />
-            <br />
+            <br /> */}
+
+            {/* heading exp */}
+            <div className=''>
+
+                {/* <HomeBanner /> */}
+                {/* <div className='text-2xl md:text-3xl p-7 ml-0 md:ml-28 font-bold italic flex gap-6 mt-16'>
+                    <br /><br /><br />
+                    <p>
+                        <PLoader />
+                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                        Hands-On Labs.
+                    </p>
+
+
+                    <br /><br />
+                    <p>
+                        <PLoader />
+                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                        Real world projects.
+                    </p>
+
+
+
+                    <br /><br />
+                    <p>
+                        <PLoader />
+                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                        Collaborative work teams.
+                    </p>
+
+
+                </div> */}
+
+                <br />
+                <div className="mt-10 md:mt-16 p-4 sm:p-6 md:p-7 md:ml-28
+                grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3
+                gap-5 sm:gap-6
+                text-lg sm:text-xl md:text-2xl
+                font-bold italic">
+
+                    <p className="flex items-center gap-4">
+                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                        <PLoader />
+                        <span>Hands-On Labs.</span>
+                    </p>
+
+                    <p className="flex items-center gap-4">
+                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                        <PLoader />
+                        <span>Real-world projects.</span>
+                    </p>
+
+                    <p className="flex items-center gap-4">
+                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                        <PLoader />
+                        <span>Collaborative work teams.</span>
+                    </p>
+
+                </div>
+                <br /><br /><br />
+                {/* <Line /> */}
+                {/* <BuildMomentum /> */}
+                <br /><br /><br />
+
+
+                <HandsOnTraining />
+                <br /><br /><br />
+                {/* <Line /> */}
+                <br /><br /><br />
+                <VoIPTraining />
+                {/* content exp */}
+                {/* <div>
+                    <h2 className="fancy-header">Internet of Things [ IoT ]</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam pharetra massa non volutpat vulputate. Curabitur semper aliquet urna, in feugiat sem. Maecenas et nisl lacus. Integer porttitor mi tortor, quis convallis tellus tincidunt et. In hac habitasse platea dictumst. Nam vel quam eget elit vestibulum fringilla. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.</p>
+
+                    <h2 className="fancy-header">Additional Example</h2>
+                    <p>Sed feugiat diam libero, vel placerat velit ullamcorper et. Fusce dui nulla, adipiscing in blandit eget, sagittis in metus. Duis rhoncus imperdiet sem, sed tincidunt lectus semper id. Aenean quis dapibus ante. Aenean convallis libero eget semper tempus. In vel porttitor felis. Sed ante enim, condimentum ac posuere a, suscipit id lectus. Sed sed accumsan erat, eget auctor sem. Sed quis nisi velit.</p>
+
+                    <h2 className="fancy-header">One More For The Road</h2>
+                    <p>Suspendisse sed sapien quis purus porta dignissim. Nullam nec varius ante. Vivamus sodales nibh tortor, non egestas tortor iaculis eu. Donec arcu erat, dictum ac lorem congue, feugiat posuere sem. Fusce semper ante eu molestie accumsan. Sed a eros id mi venenatis condimentum. Praesent eget tortor orci.</p>
+                </div> */}
+            </div>
             <main className='exmain'>
+
 
                 {sectionsData.map((section, i) => (
                     <section

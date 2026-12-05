@@ -1,0 +1,800 @@
+// /* =====================================================
+//    ROOT + BASE
+// ===================================================== */
+
+// :root {
+//   --cream: hsl(38 47% 75%);
+//   --black: hsl(20 3% 19%);
+//   --red: #ea6962;
+//   --orange: #e78a4e;
+//   --yellow: #d8a657;
+//   --green: #a9b665;
+//   --aqua: #89b482;
+//   --stripe-deg: -90deg;
+// }
+
+// .is-banner-body {
+//   // background: var(--bg);
+//   // inline-size: 100%;
+//   // block-size: 100svh;
+//   font-family: sans-serif;
+//   font-size: clamp(11px, 1vw, 13px);
+//   overflow: hidden;
+//   position: relative;
+// }
+
+// /* =====================================================
+//    MEDIA BACKGROUND
+// ===================================================== */
+
+// .c-media-wrapper {
+//   position: absolute;
+//   inset: -5%;
+//   z-index: 0;
+// }
+
+// .c-media {
+//   position: absolute;
+//   inset: 0;
+
+//   &__item {
+//     inline-size: 100%;
+//     block-size: 100%;
+//     object-fit: cover;
+//   }
+// }
+
+// /* =====================================================
+//    NAV WRAPPER
+// ===================================================== */
+
+// .c-nav-wrapper {
+//   inline-size: 100%;
+//   block-size: 100%;
+//   display: flex;
+//   align-items: center;
+//   justify-content: space-between;
+//   position: relative;
+//   z-index: 3;
+//   padding-inline: 2vw;
+
+//   &::before,
+//   &::after {
+//     content: "";
+//     position: absolute;
+//     inline-size: 100%;
+//     block-size: 50%;
+//     inset-inline-start: 0;
+//     pointer-events: none;
+//     z-index: 4;
+//   }
+
+//   &::before {
+//     // inset-block-start: 0;
+//     // background: linear-gradient(180deg, #000 0%, transparent 100%);
+//   }
+
+//   &::after {
+//     // inset-block-end: 0;
+//     // background: linear-gradient(0deg, #000 0%, transparent 100%);
+//   }
+
+//   @media (max-width: 768px) {
+//     flex-direction: column;
+//     justify-content: center;
+//     gap: 2rem;
+//   }
+// }
+
+// /* =====================================================
+//    CIRCLES (DESKTOP ONLY)
+// ===================================================== */
+
+// .o-circle {
+//   position: absolute;
+//   inset-block-start: 50%;
+//   inline-size: 160vw;
+//   block-size: 160vw;
+//   border-radius: 50%;
+//   border: 1px solid white;
+//   transform: translateY(-50%);
+//   opacity: 0.5;
+//   pointer-events: none;
+
+//   &--left {
+//     inset-inline-start: 2vw;
+//   }
+
+//   &--right {
+//     inset-inline-end: 2vw;
+//   }
+
+//   @media (max-width: 768px) {
+//     display: none;
+//   }
+// }
+
+// /* =====================================================
+//    NAVIGATION
+// ===================================================== */
+
+// .c-nav {
+//   list-style: none;
+//   margin: 0;
+//   padding: 0;
+
+//   &__item {
+//     position: relative;
+//     text-transform: uppercase;
+
+//     a {
+//       color: white;
+//       text-decoration: none;
+//       padding-block: 10px;
+//       display: inline-block;
+//     }
+
+//     i {
+//       inline-size: 12px;
+//       block-size: 12px;
+//       border: 1px solid white;
+//       border-radius: 50%;
+//       position: absolute;
+//       inset-block-start: 10px;
+
+//       &::after {
+//         content: "";
+//         position: absolute;
+//         inset: 3px;
+//         // background: white;
+//         border-radius: 50%;
+//       }
+//     }
+//   }
+// }
+
+// .c-nav--left {
+//   padding-inline-start: 2vw;
+
+//   .c-nav__item {
+//     padding-inline-start: 30px;
+
+//     i {
+//       inset-inline-start: -6px;
+//     }
+//   }
+// }
+
+// .c-nav--right {
+//   padding-inline-end: 2vw;
+//   text-align: end;
+
+//   .c-nav__item {
+//     padding-inline-end: 30px;
+
+//     i {
+//       inset-inline-end: -6px;
+//     }
+//   }
+// }
+
+// @media (max-width: 768px) {
+//   .c-nav {
+//     display: flex;
+//     gap: 1.5rem;
+//     justify-content: center;
+//     text-align: center;
+
+//     &__item {
+//       padding: 0 !important;
+
+//       i {
+//         display: none;
+//       }
+//     }
+//   }
+// }
+
+// /* =====================================================
+//    OVERLAY
+// ===================================================== */
+
+// .c-overlay {
+//   position: absolute;
+//   inset: 0;
+//   z-index: 2;
+//   pointer-events: none;
+//   // background: radial-gradient(
+//   //   at calc(var(--mouse-x, 0) * 100%) calc(var(--mouse-y, 0) * 100%),
+//   //   rgba(255, 255, 255, 0.1),
+//   //   rgba(0, 0, 0, 1)
+//   // );
+// }
+
+// /* =====================================================
+//    CENTER CONTENT
+// ===================================================== */
+
+// .is-body {
+//   block-size: 100%;
+//   padding: clamp(1.5rem, 5vw, 4rem);
+//   display: grid;
+//   place-items: center;
+//   font-weight: 700;
+// }
+
+// .is-h1 {
+//   font-size: clamp(1.2rem, 5vw, 6rem);
+//   line-height: 1;
+//   text-transform: uppercase;
+//   display: grid;
+//   gap: 1px;
+//   grid-template-columns: repeat(4, 4ch);
+//   position: relative;
+//   text-align: center;
+// }
+
+// @media (max-width: 480px) {
+//   .is-h1 {
+//     grid-template-columns: repeat(2, 1fr);
+//     gap: 0.5rem;
+//   }
+// }
+
+// /* =====================================================
+//    STRIPES
+// ===================================================== */
+
+// // .stripes-top,
+// // .stripes-bottom,
+// // .is-h1::before,
+// // .is-h1::after {
+// //   background: linear-gradient(
+// //     var(--stripe-deg),
+// //     var(--red) 0%,
+// //     var(--red) 20%,
+// //     var(--orange) 20%,
+// //     var(--orange) 40%,
+// //     var(--yellow) 40%,
+// //     var(--yellow) 60%,
+// //     var(--green) 60%,
+// //     var(--green) 80%,
+// //     var(--aqua) 80%
+// //   );
+// // }
+// // Variables //
+// // Base //
+// $zero: 0;
+// $five: 5;
+// $ten: 10;
+// $twenty: 20;
+// $fullPercentage: 100%;
+// $center: center;
+// $flex: flex;
+// // $primaryBackground: #40407a;
+// // $secondaryBackground: #2c2c54;
+// $primaryDimension: $ten + px;
+// $primaryFontSize: 1rem;
+// // Demo //
+// $defaultHeight: ($ten * $five) + px;
+
+// // Utilities //
+// .box {
+//   height: 50px;
+//   position: relative;
+//   width: 200px;
+// }
+// .box--clones {
+//   // background: $secondaryBackground;
+//   display: block;
+//   height: 100%;
+//   position: absolute;
+//   width: 100%;
+// }
+// .align-center {
+//   align-items: center;
+//   display: flex;
+//   justify-content: center;
+// }
+// @keyframes slideinout {
+//   0% {
+//     transform: translate(0px);
+//   }
+//   33.33% {
+//     transform: translate(200px);
+//   }
+//   66.66% {
+//     transform: translate(-200px);
+//   }
+//   100% {
+//     transform: translate(0px);
+//   }
+// }
+
+// // Demo //
+// .wrapper {
+//   align-items: $center;
+//   // background: $primaryBackground;
+//   display: $flex;
+//   height: $fullPercentage;
+//   // justify-content: $center;
+//   justify-content: end;
+
+//   .wrapper-item {
+//     @extend .box;
+//     // Do this once demo work is done :D
+//     overflow: hidden;
+
+//     .demo {
+//       animation: slideinout 6s ease 0s infinite;
+//       // background: $secondaryBackground;
+//       @extend .align-center;
+//       @extend .box;
+//       font-size: $primaryFontSize;
+//       // text-shadow: 0 0 5px #fff;
+//       transition: all 0.4s ease-in-out;
+
+//       &::before {
+//         content: attr(data-before);
+//         @extend .align-center;
+//         @extend .box--clones;
+//         left: -200px;
+//       }
+
+//       &:after {
+//         content: attr(data-after);
+//         @extend .align-center;
+//         @extend .box--clones;
+//         right: -200px;
+//         top: 0;
+//       }
+//     }
+//   }
+// }
+
+// .stripes-top {
+//   grid-column: 3 / 5;
+// }
+
+// .stripes-bottom {
+//   grid-column: 1 / 3;
+//   grid-row: 3;
+// }
+
+// .theweb {
+//   grid-column: 1 / 3;
+// }
+
+// .artisan {
+//   grid-column: 1 / 5;
+//   font-size: 2.2em;
+// }
+
+// .society {
+//   grid-column: 3 / 5;
+//   font-size: 1.08em;
+// }
+
+// /* =====================================================
+//    RTL (ARABIC SUPPORT)
+// ===================================================== */
+
+// [dir="rtl"] {
+//   .c-nav--left {
+//     padding-inline-start: 0;
+//     padding-inline-end: 2vw;
+//   }
+
+//   .c-nav--right {
+//     padding-inline-end: 0;
+//     padding-inline-start: 2vw;
+//   }
+
+//   .is-h1 {
+//     letter-spacing: normal;
+//   }
+
+//   .society {
+//     text-indent: 0;
+//   }
+// }
+/* =====================================================
+   ROOT + BASE
+===================================================== */
+
+:root {
+  --cream: hsl(38 47% 75%);
+  --black: hsl(20 3% 19%);
+  --red: #ea6962;
+  --orange: #e78a4e;
+  --yellow: #d8a657;
+  --green: #a9b665;
+  --aqua: #89b482;
+  --stripe-deg: -90deg;
+}
+
+.is-banner-body {
+  // background: var(--bg);
+  // inline-size: 100%;
+  // block-size: 100svh;
+  font-family: sans-serif;
+  font-size: clamp(11px, 1vw, 13px);
+  overflow: hidden;
+  position: relative;
+}
+
+/* =====================================================
+   MEDIA BACKGROUND
+===================================================== */
+
+.c-media-wrapper {
+  position: absolute;
+  inset: -5%;
+  z-index: 0;
+}
+
+.c-media {
+  position: absolute;
+  inset: 0;
+
+  &__item {
+    inline-size: 100%;
+    block-size: 100%;
+    object-fit: cover;
+  }
+}
+
+/* =====================================================
+   NAV WRAPPER
+===================================================== */
+
+.c-nav-wrapper {
+  inline-size: 100%;
+  block-size: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  z-index: 3;
+  padding-inline: 2vw;
+
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    inline-size: 100%;
+    block-size: 50%;
+    inset-inline-start: 0;
+    pointer-events: none;
+    z-index: 4;
+  }
+
+  &::before {
+    // inset-block-start: 0;
+    // background: linear-gradient(180deg, #000 0%, transparent 100%);
+  }
+
+  &::after {
+    // inset-block-end: 0;
+    // background: linear-gradient(0deg, #000 0%, transparent 100%);
+  }
+
+  // @media (max-width: 768px) {
+  //   flex-direction: column;
+  //   justify-content: center;
+  //   gap: 2rem;
+  // }
+}
+
+/* =====================================================
+   CIRCLES (DESKTOP ONLY)
+===================================================== */
+
+.o-circle {
+  position: absolute;
+  inset-block-start: 50%;
+  inline-size: 160vw;
+  block-size: 160vw;
+  // border-radius: 50%;
+  border: 1px solid white;
+  transform: translateY(-50%);
+  opacity: 0.5;
+  pointer-events: none;
+
+  &--left {
+    inset-inline-start: 2vw;
+  }
+
+  // &--right {
+  //   inset-inline-end: 2vw;
+  // }
+
+  // @media (max-width: 768px) {
+  //   display: none;
+  // }
+}
+
+/* =====================================================
+   NAVIGATION
+===================================================== */
+
+.c-nav {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  &__item {
+    position: relative;
+    text-transform: uppercase;
+
+    a {
+      color: white;
+      text-decoration: none;
+      padding-block: 10px;
+      display: inline-block;
+    }
+
+    i {
+      inline-size: 12px;
+      block-size: 12px;
+      border: 1px solid white;
+      border-radius: 50%;
+      position: absolute;
+      inset-block-start: 10px;
+
+      &::after {
+        content: "";
+        position: absolute;
+        inset: 3px;
+        // background: white;
+        border-radius: 50%;
+      }
+    }
+  }
+}
+
+.c-nav--left {
+  padding-inline-start: 2vw;
+
+  .c-nav__item {
+    padding-inline-start: 30px;
+
+    i {
+      inset-inline-start: -6px;
+    }
+  }
+}
+
+// .c-nav--right {
+//   padding-inline-end: 2vw;
+//   text-align: end;
+
+//   .c-nav__item {
+//     padding-inline-end: 30px;
+
+//     i {
+//       inset-inline-end: -6px;
+//     }
+//   }
+// }
+
+// @media (max-width: 768px) {
+//   .c-nav {
+//     display: flex;
+//     gap: 1.5rem;
+//     justify-content: center;
+//     text-align: center;
+
+//     &__item {
+//       padding: 0 !important;
+
+//       i {
+//         display: none;
+//       }
+//     }
+//   }
+// }
+
+/* =====================================================
+   OVERLAY
+===================================================== */
+
+.c-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  // background: radial-gradient(
+  //   at calc(var(--mouse-x, 0) * 100%) calc(var(--mouse-y, 0) * 100%),
+  //   rgba(255, 255, 255, 0.1),
+  //   rgba(0, 0, 0, 1)
+  // );
+}
+
+/* =====================================================
+   CENTER CONTENT
+===================================================== */
+
+.is-body {
+  block-size: 100%;
+  padding: clamp(1.5rem, 5vw, 4rem);
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+
+.is-h1 {
+  font-size: clamp(1.2rem, 5vw, 6rem);
+  line-height: 1;
+  text-transform: uppercase;
+  display: grid;
+  gap: 1px;
+  grid-template-columns: repeat(4, 4ch);
+  position: relative;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .is-h1 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.5rem;
+  }
+}
+
+/* =====================================================
+   STRIPES
+===================================================== */
+
+// .stripes-top,
+// .stripes-bottom,
+// .is-h1::before,
+// .is-h1::after {
+//   background: linear-gradient(
+//     var(--stripe-deg),
+//     var(--red) 0%,
+//     var(--red) 20%,
+//     var(--orange) 20%,
+//     var(--orange) 40%,
+//     var(--yellow) 40%,
+//     var(--yellow) 60%,
+//     var(--green) 60%,
+//     var(--green) 80%,
+//     var(--aqua) 80%
+//   );
+// }
+// Variables //
+// Base //
+$zero: 0;
+$five: 5;
+$ten: 10;
+$twenty: 20;
+$fullPercentage: 100%;
+$center: center;
+$flex: flex;
+// $primaryBackground: #40407a;
+// $secondaryBackground: #2c2c54;
+$primaryDimension: $ten + px;
+$primaryFontSize: 1rem;
+// Demo //
+$defaultHeight: ($ten * $five) + px;
+
+// Utilities //
+.box {
+  height: 50px;
+  position: relative;
+  width: 200px;
+}
+.box--clones {
+  // background: $secondaryBackground;
+  display: block;
+  height: 100%;
+  position: absolute;
+  width: 100%;
+}
+.align-center {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+@keyframes slideinout {
+  0% {
+    transform: translate(0px);
+  }
+  33.33% {
+    transform: translate(200px);
+  }
+  66.66% {
+    transform: translate(-200px);
+  }
+  100% {
+    transform: translate(0px);
+  }
+}
+
+// Demo //
+.wrapper {
+  align-items: $center;
+  // background: $primaryBackground;
+  display: $flex;
+  height: $fullPercentage;
+  // justify-content: $center;
+  justify-content: end;
+
+  .wrapper-item {
+    @extend .box;
+    // Do this once demo work is done :D
+    overflow: hidden;
+
+    .demo {
+      animation: slideinout 6s ease 0s infinite;
+      // background: $secondaryBackground;
+      @extend .align-center;
+      @extend .box;
+      font-size: $primaryFontSize;
+      // text-shadow: 0 0 5px #fff;
+      transition: all 0.4s ease-in-out;
+
+      &::before {
+        content: attr(data-before);
+        @extend .align-center;
+        @extend .box--clones;
+        left: -200px;
+      }
+
+      &:after {
+        content: attr(data-after);
+        @extend .align-center;
+        @extend .box--clones;
+        right: -200px;
+        top: 0;
+      }
+    }
+  }
+}
+
+.stripes-top {
+  grid-column: 3 / 5;
+}
+
+.stripes-bottom {
+  grid-column: 1 / 3;
+  grid-row: 3;
+}
+
+.theweb {
+  grid-column: 1 / 3;
+}
+
+.artisan {
+  grid-column: 1 / 5;
+  font-size: 2.2em;
+}
+
+.society {
+  grid-column: 3 / 5;
+  font-size: 1.08em;
+}
+
+/* =====================================================
+   RTL (ARABIC SUPPORT)
+===================================================== */
+
+[dir="rtl"] {
+  .c-nav--left {
+    padding-inline-start: 0;
+    padding-inline-end: 2vw;
+  }
+
+  // .c-nav--right {
+  //   padding-inline-end: 0;
+  //   padding-inline-start: 2vw;
+  // }
+
+  .is-h1 {
+    letter-spacing: normal;
+  }
+
+  .society {
+    text-indent: 0;
+  }
+}

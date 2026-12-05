@@ -1,4 +1,6 @@
-import ProjectCards from "@/components/Layouts/ProjectsLayout/Projects";
+// import Proj from "@/components/elements/Proj/Proj";
+// import ProjectCards from "@/components/Layouts/ProjectsLayout/Projects";
+import Proj from "@/components/Layouts/Proj/Proj";
 import { Metadata } from "next";
 
 
@@ -30,7 +32,8 @@ export default function Projects() {
         <>
 
 
-            <ProjectCards />
+            {/* <ProjectCards /> */}
+            <Proj />
 
 
         </>

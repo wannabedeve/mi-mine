@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  width: 90%;
+  max-width: 1200px;
+  background: #fff;
+  padding: 10px 10px 10px 0;
+  min-height: 100vh;
+}
+
+.hero-image {
+  flex: 1;
+}
+
+.hero-content {
+  flex: 1;
+  padding-left: 3rem;
+}
+
+.hero-content h2 {
+  font-size: 1.2rem;
+  color: #777;
+  margin: 0;
+}
+
+.hero-content h1 {
+  font-size: 2.5rem;
+  color: #222;
+  margin: 0.2rem 0 1rem;
+}
+
+.hero-content p {
+  color: #555;
+  line-height: 1.6;
+}

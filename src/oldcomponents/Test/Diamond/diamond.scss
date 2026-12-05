@@ -1,0 +1,496 @@
+.base-body {
+  padding: 0;
+  margin: 0;
+  overflow-x: hidden;
+  background-color: #08002f;
+}
+.base div {
+  position: absolute;
+  -webkit-transform-style: preserve-3d;
+  -moz-transform-style: preserve-3d;
+  -o-transform-style: preserve-3d;
+  -ms-transform-style: preserve-3d;
+  transform-style: preserve-3d;
+}
+
+.ssvg {
+  position: absolute;
+}
+
+#wrapper {
+  width: 100%;
+  height: 100%;
+  position: fixed;
+}
+
+.centering {
+  left: 50%;
+  top: 50%;
+  margin-left: -96px;
+  margin-top: -96px;
+  width: 192px;
+  height: 192px;
+  position: absolute;
+}
+
+.base {
+  position: absolute;
+  width: inherit;
+  height: inherit;
+  -webkit-transform-style: preserve-3d;
+  -moz-transform-style: preserve-3d;
+  -o-transform-style: preserve-3d;
+  -ms-transform-style: preserve-3d;
+  transform-style: preserve-3d;
+  -webkit-transform: translate3d(0px, 0px, 0px);
+  -moz-transform: translate3d(0px, 0px, 0px);
+  -o-transform: translate3d(0px, 0px, 0px);
+  -ms-transform: translate3d(0px, 0px, 0px);
+  transform: translate3d(0px, 0px, 0px);
+  background-image: -webkit-radial-gradient(
+    rgba(255, 255, 255, 0.67),
+    rgba(4, 41, 81, 0) 63%
+  );
+  background-image: -moz-radial-gradient(
+    rgba(255, 255, 255, 0.67),
+    rgba(4, 41, 81, 0) 63%
+  );
+  background-image: -o-radial-gradient(
+    rgba(255, 255, 255, 0.67),
+    rgba(4, 41, 81, 0) 63%
+  );
+  background-image: -ms-radial-gradient(
+    rgba(255, 255, 255, 0.67),
+    rgba(4, 41, 81, 0) 63%
+  );
+  background-image: radial-gradient(
+    rgba(255, 255, 255, 0.67),
+    rgba(4, 41, 81, 0) 63%
+  );
+}
+
+/*--Basic Setting--*/
+#top {
+  -webkit-transform: translate3d(0px, 0px, 141px);
+  -moz-transform: translate3d(0px, 0px, 141px);
+  -o-transform: translate3d(0px, 0px, 141px);
+  -ms-transform: translate3d(0px, 0px, 141px);
+  transform: translate3d(0px, 0px, 141px);
+}
+
+.m {
+  -webkit-transform: translate3d(0px, 0px, 85px) rotate(0deg) rotateY(-45deg);
+  -moz-transform: translate3d(0px, 0px, 85px) rotate(0deg) rotateY(-45deg);
+  -o-transform: translate3d(0px, 0px, 85px) rotate(0deg) rotateY(-45deg);
+  -ms-transform: translate3d(0px, 0px, 85px) rotate(0deg) rotateY(-45deg);
+  transform: translate3d(0px, 0px, 85px) rotate(0deg) rotateY(-45deg);
+}
+
+.b {
+  -webkit-transform: translate3d(-17px, 0px, 16px) rotate(0deg) rotateY(-132deg);
+  -moz-transform: translate3d(-17px, 0px, 16px) rotate(0deg) rotateY(-132deg);
+  -o-transform: translate3d(-17px, 0px, 16px) rotate(0deg) rotateY(-132deg);
+  -ms-transform: translate3d(-17px, 0px, 16px) rotate(0deg) rotateY(-132deg);
+  transform: translate3d(-17px, 0px, 16px) rotate(0deg) rotateY(-132deg);
+}
+
+.s {
+  -webkit-transform: translate3d(84px, 0px, -39px) rotate(0deg) rotateY(0deg)
+    skew(90deg, 1deg);
+  -moz-transform: translate3d(84px, 0px, -39px) rotate(0deg) rotateY(0deg)
+    skew(90deg, 1deg);
+  -o-transform: translate3d(84px, 0px, -39px) rotate(0deg) rotateY(0deg)
+    skew(90deg, 1deg);
+  -ms-transform: translate3d(84px, 0px, -39px) rotate(0deg) rotateY(0deg)
+    skew(90deg, 1deg);
+  transform: translate3d(84px, 0px, -39px) rotate(0deg) rotateY(0deg)
+    skew(90deg, 1deg);
+  -webkit-animation-name: shine;
+  -moz-animation-name: shine;
+  -o-animation-name: shine;
+  -ms-animation-name: shine;
+  animation-name: shine;
+  -webkit-animation-duration: 14s;
+  -moz-animation-duration: 14s;
+  -o-animation-duration: 14s;
+  -ms-animation-duration: 14s;
+  animation-duration: 14s;
+  -webkit-animation-iteration-count: infinite;
+  -moz-animation-iteration-count: infinite;
+  -o-animation-iteration-count: infinite;
+  -ms-animation-iteration-count: infinite;
+  animation-iteration-count: infinite;
+  -webkit-animation-fill-mode: forwards;
+  -moz-animation-fill-mode: forwards;
+  -o-animation-fill-mode: forwards;
+  -ms-animation-fill-mode: forwards;
+  animation-fill-mode: forwards;
+  opacity: 0.6;
+}
+
+.faces {
+  -webkit-transform: translate3d(-6px, 67px, 40px) rotate(0deg);
+  -moz-transform: translate3d(-6px, 67px, 40px) rotate(0deg);
+  -o-transform: translate3d(-6px, 67px, 40px) rotate(0deg);
+  -ms-transform: translate3d(-6px, 67px, 40px) rotate(0deg);
+  transform: translate3d(-6px, 67px, 40px) rotate(0deg);
+}
+
+.face2 {
+  -webkit-transform: translate3d(204px, 58px, 0px) rotate(180deg);
+  -moz-transform: translate3d(204px, 58px, 0px) rotate(180deg);
+  -o-transform: translate3d(204px, 58px, 0px) rotate(180deg);
+  -ms-transform: translate3d(204px, 58px, 0px) rotate(180deg);
+  transform: translate3d(204px, 58px, 0px) rotate(180deg);
+}
+
+#a1,
+#a2,
+#a3,
+#a4,
+#a5,
+#a6 {
+  width: 204px;
+  height: 58px;
+}
+
+#a2 {
+  -webkit-transform: translate3d(0px, 0px, 0px) rotate(30deg);
+  -moz-transform: translate3d(0px, 0px, 0px) rotate(30deg);
+  -o-transform: translate3d(0px, 0px, 0px) rotate(30deg);
+  -ms-transform: translate3d(0px, 0px, 0px) rotate(30deg);
+  transform: translate3d(0px, 0px, 0px) rotate(30deg);
+  -webkit-animation-delay: 0.5s;
+  -moz-animation-delay: 0.5s;
+  -o-animation-delay: 0.5s;
+  -ms-animation-delay: 0.5s;
+  animation-delay: 0.5s;
+}
+
+#a3 {
+  -webkit-transform: translate3d(0px, 0px, 0px) rotate(60deg);
+  -moz-transform: translate3d(0px, 0px, 0px) rotate(60deg);
+  -o-transform: translate3d(0px, 0px, 0px) rotate(60deg);
+  -ms-transform: translate3d(0px, 0px, 0px) rotate(60deg);
+  transform: translate3d(0px, 0px, 0px) rotate(60deg);
+  -webkit-animation-delay: 1s;
+  -moz-animation-delay: 1s;
+  -o-animation-delay: 1s;
+  -ms-animation-delay: 1s;
+  animation-delay: 1s;
+}
+
+#a4 {
+  -webkit-transform: rotate(90deg);
+  -moz-transform: rotate(90deg);
+  -o-transform: rotate(90deg);
+  -ms-transform: rotate(90deg);
+  transform: rotate(90deg);
+  -webkit-animation-delay: 1.5s;
+  -moz-animation-delay: 1.5s;
+  -o-animation-delay: 1.5s;
+  -ms-animation-delay: 1.5s;
+  animation-delay: 1.5s;
+}
+
+#a5 {
+  -webkit-transform: rotate(120deg);
+  -moz-transform: rotate(120deg);
+  -o-transform: rotate(120deg);
+  -ms-transform: rotate(120deg);
+  transform: rotate(120deg);
+  -webkit-animation-delay: 2s;
+  -moz-animation-delay: 2s;
+  -o-animation-delay: 2s;
+  -ms-animation-delay: 2s;
+  animation-delay: 2s;
+}
+
+#a6 {
+  -webkit-transform: rotate(150deg);
+  -moz-transform: rotate(150deg);
+  -o-transform: rotate(150deg);
+  -ms-transform: rotate(150deg);
+  transform: rotate(150deg);
+  -webkit-animation-delay: 2.5s;
+  -moz-animation-delay: 2.5s;
+  -o-animation-delay: 2.5s;
+  -ms-animation-delay: 2.5s;
+  animation-delay: 2.5s;
+}
+
+.grad_top_1 {
+  stop-color: #ffffff;
+  stop-opacity: 0.8;
+}
+
+.grad_top_2 {
+  stop-color: #ffffff;
+  stop-opacity: 0.2;
+}
+
+.grad_b1 {
+  stop-color: #b3c0d2;
+}
+
+.grad_b2 {
+  stop-color: white;
+  stop-opacity: 0;
+}
+
+.grad_b3 {
+  stop-color: #b3c0d2;
+}
+
+.grad_s1 {
+  stop-color: rgba(0, 0, 0, 1);
+  stop-opacity: 0;
+}
+
+.grad_s2 {
+  stop-color: #ffffff;
+  stop-opacity: 0.15;
+}
+
+.grad_s3 {
+  stop-color: rgba(255, 255, 255, 0.2);
+  stop-opacity: 0;
+}
+
+.anim {
+  -webkit-animation-name: anim;
+  -moz-animation-name: anim;
+  -o-animation-name: anim;
+  -ms-animation-name: anim;
+  animation-name: anim;
+  -webkit-animation-duration: 2s;
+  -moz-animation-duration: 2s;
+  -o-animation-duration: 2s;
+  -ms-animation-duration: 2s;
+  animation-duration: 2s;
+  -webkit-animation-iteration-count: infinite;
+  -moz-animation-iteration-count: infinite;
+  -o-animation-iteration-count: infinite;
+  -ms-animation-iteration-count: infinite;
+  animation-iteration-count: infinite;
+  -webkit-animation-fill-mode: forwards;
+  -moz-animation-fill-mode: forwards;
+  -o-animation-fill-mode: forwards;
+  -ms-animation-fill-mode: forwards;
+  animation-fill-mode: forwards;
+  -webkit-animation-timing-function: linear;
+  -moz-animation-timing-function: linear;
+  -o-animation-timing-function: linear;
+  -ms-animation-timing-function: linear;
+  animation-timing-function: linear;
+}
+
+@-webkit-keyframes anim {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@-moz-keyframes anim {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@-o-keyframes anim {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@-ms-keyframes anim {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes anim {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+#outline {
+  -webkit-animation-name: outline;
+  -moz-animation-name: outline;
+  -o-animation-name: outline;
+  -ms-animation-name: outline;
+  animation-name: outline;
+  -webkit-animation-duration: 14s;
+  -moz-animation-duration: 14s;
+  -o-animation-duration: 14s;
+  -ms-animation-duration: 14s;
+  animation-duration: 14s;
+  -webkit-animation-iteration-count: infinite;
+  -moz-animation-iteration-count: infinite;
+  -o-animation-iteration-count: infinite;
+  -ms-animation-iteration-count: infinite;
+  animation-iteration-count: infinite;
+  -webkit-transform-style: preserve-3d;
+  -moz-transform-style: preserve-3d;
+  -o-transform-style: preserve-3d;
+  -ms-transform-style: preserve-3d;
+  transform-style: preserve-3d;
+  -webkit-transition-timing-function: linear;
+  -moz-transition-timing-function: linear;
+  -o-transition-timing-function: linear;
+  -ms-transition-timing-function: linear;
+  transition-timing-function: linear;
+}
+
+@-webkit-keyframes outline {
+  0% {
+    -webkit-transform: perspective(0px) translate3d(0px, 91px, 0px) rotate(0deg)
+      rotateX(70deg) rotateZ(-359deg) scale3d(1.5, 1.5, 1.5);
+  }
+  100% {
+    -webkit-transform: perspective(0px) translate3d(0px, 91px, 0px) rotate(0deg)
+      rotateX(70deg) rotateZ(0deg) scale3d(1.5, 1.5, 1.5);
+  }
+}
+
+@-moz-keyframes outline {
+  0% {
+    -moz-transform: perspective(0px) translate3d(0px, 91px, 0px) rotate(0deg)
+      rotateX(70deg) rotateZ(-359deg) scale3d(1.5, 1.5, 1.5);
+  }
+  100% {
+    -moz-transform: perspective(0px) translate3d(0px, 91px, 0px) rotate(0deg)
+      rotateX(70deg) rotateZ(0deg) scale3d(1.5, 1.5, 1.5);
+  }
+}
+
+@-o-keyframes outline {
+  0% {
+    -o-transform: perspective(0px) translate3d(0px, 91px, 0px) rotate(0deg)
+      rotateX(70deg) rotateZ(-359deg) scale3d(1.5, 1.5, 1.5);
+  }
+  100% {
+    -o-transform: perspective(0px) translate3d(0px, 91px, 0px) rotate(0deg)
+      rotateX(70deg) rotateZ(0deg) scale3d(1.5, 1.5, 1.5);
+  }
+}
+
+@-ms-keyframes outline {
+  0% {
+    -ms-transform: perspective(0px) translate3d(0px, 91px, 0px) rotate(0deg)
+      rotateX(70deg) rotateZ(-359deg) scale3d(1.5, 1.5, 1.5);
+  }
+  100% {
+    -ms-transform: perspective(0px) translate3d(0px, 91px, 0px) rotate(0deg)
+      rotateX(70deg) rotateZ(0deg) scale3d(1.5, 1.5, 1.5);
+  }
+}
+
+@keyframes outline {
+  0% {
+    transform: perspective(0px) translate3d(0px, 91px, 0px) rotate(0deg)
+      rotateX(70deg) rotateZ(-359deg) scale3d(1.5, 1.5, 1.5);
+  }
+  100% {
+    transform: perspective(0px) translate3d(0px, 91px, 0px) rotate(0deg)
+      rotateX(70deg) rotateZ(0deg) scale3d(1.5, 1.5, 1.5);
+  }
+}
+
+@-webkit-keyframes shine {
+  0% {
+    -webkit-transform: translate3d(84px, 0px, -39px) rotate(0deg)
+      skew(10deg, 1deg);
+  }
+  50% {
+    -webkit-transform: perspective(1000px) translate3d(84px, 0px, -39px)
+      rotate(0deg) skew(89deg, 0deg);
+  }
+  100% {
+    -webkit-transform: translate3d(84px, 0px, -39px) rotate(0deg)
+      skew(11deg, 1deg);
+  }
+}
+
+@-moz-keyframes shine {
+  0% {
+    -moz-transform: translate3d(84px, 0px, -39px) rotate(0deg) skew(10deg, 1deg);
+  }
+  50% {
+    -moz-transform: perspective(1000px) translate3d(84px, 0px, -39px)
+      rotate(0deg) skew(89deg, 0deg);
+  }
+  100% {
+    -moz-transform: translate3d(84px, 0px, -39px) rotate(0deg) skew(11deg, 1deg);
+  }
+}
+
+@-o-keyframes shine {
+  0% {
+    -o-transform: translate3d(84px, 0px, -39px) rotate(0deg) skew(10deg, 1deg);
+  }
+  50% {
+    -o-transform: perspective(1000px) translate3d(84px, 0px, -39px) rotate(0deg)
+      skew(89deg, 0deg);
+  }
+  100% {
+    -o-transform: translate3d(84px, 0px, -39px) rotate(0deg) skew(11deg, 1deg);
+  }
+}
+
+@-ms-keyframes shine {
+  0% {
+    -ms-transform: translate3d(84px, 0px, -39px) rotate(0deg) skew(10deg, 1deg);
+  }
+  50% {
+    -ms-transform: perspective(1000px) translate3d(84px, 0px, -39px)
+      rotate(0deg) skew(89deg, 0deg);
+  }
+  100% {
+    -ms-transform: translate3d(84px, 0px, -39px) rotate(0deg) skew(11deg, 1deg);
+  }
+}
+
+@keyframes shine {
+  0% {
+    transform: translate3d(84px, 0px, -39px) rotate(0deg) skew(10deg, 1deg);
+  }
+  50% {
+    transform: perspective(1000px) translate3d(84px, 0px, -39px) rotate(0deg)
+      skew(89deg, 0deg);
+  }
+  100% {
+    transform: translate3d(84px, 0px, -39px) rotate(0deg) skew(11deg, 1deg);
+  }
+}
