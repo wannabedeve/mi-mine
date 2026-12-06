@@ -1,8 +1,8 @@
 import BlogLayout from "@/components/Layouts/BlogLayout/Blog";
-import NewHome from "@/components/Test/NewHome/NewHome";
-import AboutPage from "@/components/Test/Others/AboutPage";
-import ContactPage from "@/components/Test/Others/ContactPage";
-import SkillsPage from "@/components/Test/Others/SkillsPage";
+// import NewHome from "@/components/Test/NewHome/NewHome";
+// import AboutPage from "@/components/Test/Others/AboutPage";
+// import ContactPage from "@/components/Test/Others/ContactPage";
+// import SkillsPage from "@/components/Test/Others/SkillsPage";
 import { Metadata } from "next";
 
 
@@ -33,8 +33,8 @@ export const metadata: Metadata = {
 export default function Blog() {
     return (
         <>
-            {/* <BlogLayout /> */}
-            <NewHome />
+            <BlogLayout />
+            {/* <NewHome />
             <hr /><hr /><hr />
             <AboutPage />
             <hr /><hr /><hr />
@@ -42,7 +42,7 @@ export default function Blog() {
             <SkillsPage />
             <hr /><hr /><hr />
 
-            <ContactPage />
+            <ContactPage /> */}
         </>
     )
 }
