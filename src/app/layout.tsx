@@ -8,10 +8,10 @@ import ScrollWrapper from "@/SmoothScrollProvider";
 import ScrollManager from "@/hooks/ScrollFix";
 // import StickyButtons from "@/components/Elements/StickyButtons/StickyButtons";
 // import MagnifierCursor from "@/components/ui/Cursor/Cursor";
-import BNav from "@/components/Elements/BNav/BNav";
-import Navbar from "@/components/Elements/Navbar/Navbar";
-import Footer from "@/components/Elements/Footer/Footer";
-import ContactMe from "@/components/Elements/Contact/Contact";
+import BNav from "@/components/elements/BNav/BNav";
+import Navbar from "@/components/elements/Navbar/Navbar";
+import Footer from "@/components/elements/Footer/Footer";
+import ContactMe from "@/components/elements/Contact/Contact";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",

@@ -1,5 +1,5 @@
-import SelectiveFocus from "@/components/Elements/CardContainer/Card";
-import HomeHero from "@/components/Elements/HomeHero/HomeHero";
+import SelectiveFocus from "@/components/elements/CardContainer/Card";
+import HomeHero from "@/components/elements/HomeHero/HomeHero";
 import Arrow from "@/components/ui/Arrow/Arrow";
 import Line from "@/components/ui/Line/Line";
 import ScrollFlow from "@/components/ui/ScrollFlow/ScrollFlow";

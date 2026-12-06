@@ -9,10 +9,10 @@ import { sectionsData } from '@/data/data';
 // import HomeBanner from '@/components/Test/HomeBanner/HomeBanner';
 import PLoader from '@/components/ui/PLoader/PLoader';
 // import SectionTitle from '@/components/ui/Heading/SectionTitle';
-import HandsOnTraining from '@/components/Elements/ExpTra/ExpTra';
+import HandsOnTraining from '@/components/elements/ExpTra/ExpTra';
 // import Line from '@/components/ui/Line/Line';
 // import HeadThree from '@/components/Test/Headlines/HeadThree/HeadThree';
-import VoIPTraining from '@/components/Elements/ExpTraV/ExpTraV';
+import VoIPTraining from '@/components/elements/ExpTraV/ExpTraV';
 // import { BuildMomentum } from '@/components/ui/feature/Feature';
 
 
