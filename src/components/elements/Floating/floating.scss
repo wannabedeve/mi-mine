@@ -1,0 +1,173 @@
+// /*prio-soft floating contact form*/
+
+// .form-parent {
+//   width: 323px;
+//   height: auto;
+//   background: transparent
+//     url("http://3.bp.blogspot.com/-gvfHlb6JnY4/VPnwlkELmhI/AAAAAAAAKDU/9lgOeCd279E/s1600/contact-button.png")
+//     no-repeat right 10px;
+//   position: fixed;
+//   top: 150px;
+//   left: -275px;
+//   z-index: 9999999;
+//   transition: all ease 0.6s;
+//   -moz-transition: all ease 0.6s;
+//   -webkit-transition: all ease 0.6s;
+//   -o-transition: all ease 0.6s;
+// }
+// .form-parent:hover {
+//   left: 0;
+// }
+// .cc-float-form {
+//   background: -moz-linear-gradient(top, #2b2a2b 5%, #0a0a0a 100%);
+//   background: -webkit-linear-gradient(top, #2b2a2b 5%, #0a0a0a 100%);
+//   background: -o-linear-gradient(top, #2b2a2b 5%, #0a0a0a 100%);
+//   background: -ms-linear-gradient(top, #2b2a2b 5%, #0a0a0a 100%);
+//   background: linear-gradient(to bottom, #2b2a2b 5%, #0a0a0a 100%);
+//   color: #fafafa;
+//   padding: 10px;
+//   width: 250px;
+//   border: 2px solid #000;
+//   border-radius: 5px;
+//   -moz-border-radius: 5px;
+//   -webkit-border-radius: 5px;
+// }
+// #ContactForm1 {
+//   display: none;
+// }
+// .contact-form-area {
+//   background: #222;
+//   width: 245px;
+//   padding: 10px 0px;
+//   border: 1px solid #111;
+//   box-shadow: 2px 2px 2px #111 inset;
+//   -webkit-box-shadow: 2px 2px 2px #111 inset;
+//   font-family: Verdana, Geneva, sans-serif;
+//   color: #fafafa;
+//   font-size: 12px;
+// }
+// #cc {
+//   float: right;
+//   font-size: 9px;
+//   margin-top: -10px;
+//   color: #777;
+// }
+// #cc a {
+//   color: #777;
+//   text-decoration: none;
+// }
+.float-wrapper {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 9999;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+/* Toggle Button */
+.float-toggle {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  font-size: 22px;
+
+  background: #111;
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+
+  transition: 0.3s;
+}
+
+.float-toggle:hover {
+  transform: scale(1.1);
+}
+
+/* Form */
+.float-form {
+  width: 300px;
+  max-width: 90vw;
+
+  background: linear-gradient(to bottom, #2b2a2b, #0a0a0a);
+  color: #fff;
+
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+
+  display: none;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.float-wrapper.open .float-form {
+  display: flex;
+}
+
+/* Inputs */
+.float-form input,
+.float-form textarea {
+  width: 100%;
+  padding: 10px;
+
+  border-radius: 6px;
+  border: 1px solid #333;
+
+  background: #222;
+  color: #fff;
+
+  font-size: 14px;
+}
+
+.float-form input:focus,
+.float-form textarea:focus {
+  outline: none;
+  border-color: #555;
+}
+
+/* Button */
+.float-form button {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+
+  background: #0070f3;
+  color: #fff;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.float-form button:hover {
+  background: #0059c1;
+}
+
+/* Messages */
+.error {
+  color: #ff4d4d;
+  font-size: 13px;
+}
+
+.success {
+  color: #4caf50;
+  font-size: 13px;
+}
+
+/* Mobile adjustments */
+@media (max-width: 480px) {
+  .float-wrapper {
+    right: 10px;
+    bottom: 10px;
+  }
+
+  .float-form {
+    width: 100%;
+    max-width: 100%;
+  }
+}

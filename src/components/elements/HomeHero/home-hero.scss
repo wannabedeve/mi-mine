@@ -2,7 +2,7 @@
 
 .centered-hero {
   /* Component tokens: derived from the global design system */
-  --hero-bg: var(--color-bg, #101010);
+  --hero-bg: var(--color-bg, #00060922);
   --hero-surface: var(--color-surface, #191919);
   --hero-text: var(--color-text, #f4f0e8);
   --hero-muted: var(--color-text-muted, #aaa69e);
@@ -21,11 +21,11 @@
   justify-content: space-between;
 
   width: 100%;
-  min-height: 100svh;
+  min-height: 100%;
   overflow: hidden;
 
   // color: var(--hero-text);
-  // background: var(--hero-bg);
+  background: var(--hero-bg);
   font-family: var(--hero-body-font);
 
   transition:
@@ -728,14 +728,22 @@
       gap: 3px;
     }
 
-    &__label--software,
+    &__label--software {
+      left: 18%;
+      top: 0;
+    }
     &__label--network {
       left: 18%;
+      bottom: -20%;
     }
 
-    &__label--iot,
+    &__label--iot {
+      right: 18%;
+      top: 0;
+    }
     &__label--smart {
       right: 18%;
+      bottom: -20%;
     }
 
     &__label-title {
@@ -792,10 +800,10 @@
 .cyberpunk-title {
   position: relative;
   // display: inline-block;
-  margin: 0 0 1.5rem;
-  padding: 0 0 0.8rem;
+  margin: 1.5rem;
+  padding: 1.8rem;
   font-family: "Orbitron", sans-serif;
-  font-size: clamp(1.4rem, 3vw, 2.2rem);
+  font-size: clamp(1rem, 2vw, 1.2rem);
   // font-weight: 700;
   line-height: 1.35;
   letter-spacing: 0.06em;

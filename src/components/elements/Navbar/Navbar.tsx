@@ -65,7 +65,7 @@ export default function Navbar() {
 
                     <span className="navbar__brand-name">
                         KHALED
-                        <small>ALKHARASHI</small>
+                        <small className="mt-2">Full-Stack & IoT</small>
                     </span>
                 </Link>
 

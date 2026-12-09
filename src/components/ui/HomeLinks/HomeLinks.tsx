@@ -89,7 +89,7 @@ export default function HomeLinks({ link }: { link: string }) {
     return (
         <>
 
-            <div className="ho-container">
+            <div className="ho-container z-30">
 
                 <div className="explore-more">
                     <div className="btn"><a href={link}>Explore . <ArrowRight /></a></div>

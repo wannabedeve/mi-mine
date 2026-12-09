@@ -1,7 +1,7 @@
 .particle-bg-image {
   position: absolute;
   inset: 0;
-  background: url("/images/other/666.png") center / cover no-repeat;
+  background: url("/images/other/666.png") center / contain no-repeat;
   // z-index: 0;
 }
 

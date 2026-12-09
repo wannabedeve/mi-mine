@@ -3,9 +3,8 @@
 import { useId } from "react";
 import "./home-hero.scss";
 import HomeLinks from "@/components/ui/HomeLinks/HomeLinks";
-import Social from "@/components/ui/Social/Social";
 import Line from "@/components/ui/Line/Line";
-import MainHeading from "@/components/ui/MainHeading/MainHeading";
+import SectionTitle from "@/components/ui/Heading/SectionTitle";
 
 const domains = [
     {
@@ -13,7 +12,7 @@ const domains = [
         number: "01",
         title: "Software",
         subtitle: "Development",
-        x: 105,
+        x: 5,
         y: 185,
     },
     {
@@ -21,7 +20,7 @@ const domains = [
         number: "02",
         title: "IoT Systems",
         subtitle: "& Integration",
-        x: 1095,
+        x: 1195,
         y: 185,
     },
     {
@@ -29,7 +28,7 @@ const domains = [
         number: "03",
         title: "Networks",
         subtitle: "& Infrastructure",
-        x: 105,
+        x: 5,
         y: 525,
     },
     {
@@ -37,7 +36,7 @@ const domains = [
         number: "04",
         title: "Smart Solutions",
         subtitle: "& Innovation",
-        x: 1095,
+        x: 1195,
         y: 525,
     },
 ];
@@ -105,7 +104,7 @@ export default function HomeHero() {
         <>
             {/* <MainHeading /> */}
             <section
-                className="centered-hero mt-1"
+                className="centered-hero mt-24"
                 aria-labelledby="centered-hero-title"
             >
                 <div className="centered-hero__background" aria-hidden="true">
@@ -114,22 +113,10 @@ export default function HomeHero() {
                     <div className="centered-hero__noise" />
                 </div>
 
-                <header className="centered-hero__top">
-                    <span className="centered-hero__brand">
-                        <span className="centered-hero__brand-mark">K.</span>
-                        <span>PERSONAL PORTFOLIO</span>
-                    </span>
-
-                    <span className="centered-hero__status">
-                        <span aria-hidden="true" />
-                        AVAILABLE FOR OPPORTUNITIES
-                    </span>
-                </header>
-
                 <div className="centered-hero__stage">
                     <svg
                         className="centered-hero__diagram"
-                        viewBox="0 0 1200 700"
+                        viewBox="10 -50 1200 700"
                         preserveAspectRatio="xMidYMid meet"
                         fill="none"
                         xmlns="http://www.w3.org/2000/svg"
@@ -161,13 +148,13 @@ export default function HomeHero() {
 
                             <radialGradient id={glowId}>
                                 <stop
-                                    stopColor="#318DFF"
+                                    stopColor="#000"
                                     stopOpacity=".22"
                                 />
                                 <stop
                                     offset="1"
-                                    stopColor="#318DFF"
-                                    stopOpacity="0"
+                                    stopColor="#fff"
+                                    stopOpacity="0.04"
                                 />
                             </radialGradient>
 
@@ -177,13 +164,13 @@ export default function HomeHero() {
                         </defs>
 
                         {/* Central atmosphere */}
-                        {/* <circle
+                        <circle
                             className="centered-hero__core-glow"
                             cx="600"
                             cy="350"
                             r="290"
                             fill={`url(#${glowId})`}
-                        /> */}
+                        />
 
                         {/* Outer technical geometry */}
                         <g
@@ -194,23 +181,23 @@ export default function HomeHero() {
                                 cx="600"
                                 cy="350"
                                 r="270"
-                                stroke="#6B9BC8"
-                                strokeOpacity=".16"
+                                stroke="yellowgreen"
+                                strokeOpacity="1.16"
                                 strokeDasharray="2 9"
                             />
                             <circle
                                 cx="600"
                                 cy="350"
                                 r="246"
-                                stroke="#6B9BC8"
-                                strokeOpacity=".2"
+                                stroke="yellowgreen"
+                                strokeOpacity="1.2"
                             />
                             <circle
                                 cx="600"
                                 cy="350"
                                 r="222"
                                 stroke="#6B9BC8"
-                                strokeOpacity=".12"
+                                strokeOpacity="1.12"
                                 strokeDasharray="4 10"
                             />
                         </g>
@@ -220,33 +207,33 @@ export default function HomeHero() {
                             cy="350"
                             r="195"
                             stroke="#4C91D7"
-                            strokeOpacity=".2"
+                            strokeOpacity="1.2"
                         />
                         <circle
                             cx="600"
                             cy="350"
                             r="180"
                             stroke="#4C91D7"
-                            strokeOpacity=".12"
+                            strokeOpacity="1.12"
                             strokeDasharray="1 8"
                         />
 
                         {/* Main connection paths */}
-                        {/* <g
+                        <g
                             stroke={`url(#${gradientId})`}
-                            strokeWidth="1.4"
+                            strokeWidth="0.8"
                         >
                             <path d="M105 185 H290 Q330 185 365 220 L430 285" />
                             <path d="M1095 185 H910 Q870 185 835 220 L770 285" />
                             <path d="M105 525 H290 Q330 525 365 480 L430 415" />
                             <path d="M1095 525 H910 Q870 525 835 480 L770 415" />
-                        </g> */}
+                        </g>
 
                         {/* Secondary paths */}
                         <g
                             stroke="#5F9DCE"
-                            strokeOpacity=".22"
-                            strokeWidth=".8"
+                            strokeOpacity="1.22"
+                            strokeWidth="1.8"
                         >
                             <path d="M105 185 H230 V110 H410" />
                             <path d="M1095 185 H970 V110 H790" />
@@ -259,7 +246,7 @@ export default function HomeHero() {
                         {/* Central decorative geometry */}
                         <g
                             stroke="#5E9BD0"
-                            strokeOpacity=".18"
+                            strokeOpacity="1.18"
                         >
                             <path d="M600 65 V165 M600 535 V635" />
                             <path d="M350 350 H435 M765 350 H850" />
@@ -277,21 +264,21 @@ export default function HomeHero() {
                                     className="centered-hero__node"
                                     r="48"
                                     fill="#10233A"
-                                    fillOpacity=".8"
+                                    fillOpacity="1.8"
                                     stroke="#4E92D4"
-                                    strokeOpacity=".5"
+                                    strokeOpacity="1.2"
                                 />
 
                                 <circle
                                     r="39"
                                     stroke="#6CB6EE"
-                                    strokeOpacity=".2"
+                                    strokeOpacity="1.2"
                                     strokeDasharray="2 5"
                                 />
 
                                 <g
                                     stroke="#80C7FF"
-                                    strokeWidth="1.6"
+                                    strokeWidth="2.6"
                                     strokeLinecap="round"
                                     strokeLinejoin="round"
                                 >
@@ -388,41 +375,62 @@ export default function HomeHero() {
                             </div>
                         ))}
                     </div>
+                    <div className="mx-auto text-center text-2xl mt-8">
+                        <SectionTitle title="WELCOME" />
+                        <SectionTitle title="TO" />
+                        <SectionTitle title="MY" />
 
+
+                    </div>
+                    <br />
+                    <br />
                     {/* Central identity */}
                     <div className="centered-hero__identity">
-                        <span className="centered-hero__identity-top">
-                            ENGINEERING / TECHNOLOGY / INNOVATION
+                        <br />
+                        <br />
+                        <span className="centered-hero__brand">
+                            <span className="centered-hero__brand-mark">K.</span>
+                            <span>PERSONAL PORTFOLIO</span>
                         </span>
+                        {/* <br /> */}
+                        {/* <span className="centered-hero__identity-top">
+                            ENGINEERING / TECHNOLOGY / INNOVATION
+                        </span> */}
 
                         <h1 id="centered-hero-title">
                             <span className="centered-hero__first-name shimmer">
-                                <Line />
-                                <br />
-                                Khaled A.
-                                {/* <br /> */}
                                 {/* <Line /> */}
-                                {/* AlKharashi */}
-                            </span>
+                                <span className="centered-hero__status">
+                                    <span aria-hidden="true" />
+                                    AVAILABLE FOR OPPORTUNITIES
+                                </span>
+                                <br />
+                                Khaled AlKharashi
+                                <br />
 
-                            {/* <span className="centered-hero__last-name shimmer">
-                            AlKharashi<span className="centered-hero__dot">.</span>
-                        </span> */}
+                            </span>
+                            <p>Software Engineer &amp; IoT Systems Integrator</p>
+
                         </h1>
 
-                        <div
+                        {/* <div
                             className="centered-hero__identity-divider"
                             aria-hidden="true"
                         >
                             <span />
                             <i />
                             <span />
-                        </div>
+                        </div> */}
 
-                        <p>Software Engineer &amp; IoT Systems Integrator</p>
+                        {/* <p>Software Engineer &amp; IoT Systems Integrator</p> */}
                     </div>
                 </div>
+                <div className="text-center cyberpunk-title">
+                    <p className="service-btn italic"><span>
+                        I build full-stack web applications and connected-system solutions, combining frontend development, backend APIs, databases, and networking fundamentals to solve practical technical problems.
+                    </span></p>
 
+                </div>
                 <footer className="centered-hero__footer">
                     <span>BUILDING DIGITAL EXPERIENCES</span>
 
@@ -435,38 +443,17 @@ export default function HomeHero() {
                         EXPLORE MY WORK <span aria-hidden="true">↗</span>
                     </a>
                 </footer>
-                <br />
-                <div className="text-center text-white text-3xl cyberpunk-title">
-                    <p className="service-btn"><span>IoT Integration Engineering</span></p>
-                    <br />
-                    <Line />
-                    <br />
-                    <p className="service-btn-2"><span>Full Stack Web Developer</span></p>
-                </div>
-                <br />
-                <div className="mx-auto flex flex-col gap-12">
-                    {/* <SectionTitle title='Downloads:' /> */}
 
+                <br />
+                <div className="mx-auto text-center flex flex-col gap-12">
+                    {/* <SectionTitle title='Downloads:' /> */}
+                    <SectionTitle title="Downloads" />
                     <Line />
                     <HomeLinks link="/" />
-                    <Line />
                     <HomeLinks link="/" />
-                    <Line />
 
                     {/* <Social /> */}
                 </div>
-                {/* <br />
-                <br />
-                <br />
-                <br />
-
-                <div className="text-center text-white text-3xl cyberpunk-title">
-                    <p className="service-btn"><span>IoT Integration Engineering</span></p>
-                    <br />
-                    <Line />
-                    <br />
-                    <p className="service-btn-2"><span>Full Stack Web Developer</span></p>
-                </div> */}
 
 
                 {/* points punks */}
@@ -481,75 +468,7 @@ export default function HomeHero() {
                     </ul>
                 </div>
 
-                {/* brief exp */}
-                {/* <section
-                className="relative py-32 bg-fixed bg-center bg-cover "
-                style={{ backgroundImage: "url('/images/other/bgg.jpg')" }}
-                aria-label="Quote"
-            >
-                <div className="absolute inset-0 bg-black/40"></div>
 
-                <div className="absolute inset-0 bg-black/60"></div>
-                <div className="relative z-10 text-center max-w-4xl mx-auto px-6">
-                    <h2 className="text-4xl md:text-6xl font-serif italic text-white tracking-wide mb-8">
-                        “TOTAL EXPERIENCE.”
-                    </h2>
-
-                    <div className="flex justify-center space-x-12 mt-12">
-                        <div className="text-center">
-                            <span className="block text-4xl md:text-5xl font-serif text-[#009e60] text-brand-gold" data-count="25">+4</span><span className='tracking-wide'>Years</span>
-                            <span className="text-[1rem] font-bold uppercase tracking-widest mt-2 block text-[#009e60]">Web</span>
-                        </div>
-                        <div className="text-center">
-                            <span className="block text-4xl md:text-5xl font-serif text-[#009e60] text-brand-gold" data-count="7">+2</span><span className='tracking-wide'>Years</span>
-                            <span className="text-[1rem] font-bold uppercase tracking-widest mt-2 block text-[#009e60]">Network</span>
-                        </div>
-                        <div className="text-center">
-                            <span className="block text-4xl md:text-5xl font-serif text-[#009e60] text-brand-gold" data-count="100">+1</span><span className='tracking-wide'>Year</span>
-                            <span className="text-[1rem] font-bold uppercase tracking-widest mt-2 block text-[#009e60]">I.o.T</span>
-                        </div>
-                    </div>
-                </div>
-                <br /> <br />
-
-            </section> */}
-
-
-
-                {/* <div className="relative z-10 my-10 flex items-center justify-center">
-
-                <ul className="cyberpunk italic">
-                    <li>
-                        <TextReveal
-                            text="I connect software, devices, and networks to build useful digital experiences."
-                            className="about-intro__title"
-                            slow
-                        />
-                    </li>
-                    <li>
-                        <TextReveal
-                            text="I connect software, devices, and networks to build useful digital experiences."
-                            className="about-intro__title"
-                            slow
-                        />
-                    </li>
-                    <li>
-                        <TextReveal
-                            text="I connect software, devices, and networks to build useful digital experiences."
-                            className="about-intro__title"
-                            slow
-                        />
-                    </li>
-                    <li>
-                        <TextReveal
-                            text="I connect software, devices, and networks to build useful digital experiences."
-                            className="about-intro__title"
-                            slow
-                        />
-                    </li>
-                </ul>
-            </div> */}
-                {/* <Line /> */}
 
             </section>
 
@@ -561,47 +480,5 @@ export default function HomeHero() {
 
 
 
-//    <section className="section">
-//                     <div className="title two">
-//                         <ul className="cyberpunk">
-//                             <li className=''>
-//                                 {/* <CircleDot /> */}
-//                                 Practical experience with full stack development in Fintech web apps, IoT Apps, telecommunication, web interfaces.
-//                             </li>
-//                             <br />
-//                             <li className=''>
-//                                 {/* <CircleDot /> */}
-//                                 {/* Networks: connectivity troubleshooting, router configuration, and core networking concepts. */}
-//                                 {/* IoT: Hands-on experience with embedded systems, IoT connectivity, devices and platforms, web interfaces. */}
-//                                 Practical experience in supporting ISP networks voice/data and VoiP implementations.
 
 
-//                             </li>
-
-//                         </ul>
-//                     </div>
-//                 </section>
-//                 <section className="section">
-//                     <div className="title three">
-//                         <ul className="cyberpunk">
-//                             {/* <li className=''> */}
-//                             {/* <CircleDot />
-//                 Hardware: electronics diagnostics, microcontroller exposure, and embedded-system training. */}
-//                             {/* </li> */}
-
-//                             <li className=''>
-//                                 {/* <CircleDot /> */}
-//                                 {/* Networks: practical experience in ISP networks voice/data support, voip implementations. */}
-//                                 IoT: Hands-on experience with embedded systems, IoT connectivity, devices and enablement platforms.
-//                                 <br />
-//                                 - ( Edge computing, Event driven, visualization, and cloud integration ).
-
-//                             </li>
-//                             <br />
-//                             <li>
-//                                 Integration direction: applying these foundations to device-to-application workflows and IoT systems.
-
-//                             </li>
-//                         </ul>
-//                     </div>
-//                 </section>

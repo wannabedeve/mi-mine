@@ -1,4 +1,5 @@
 import SelectiveFocus from "@/components/elements/CardContainer/Card";
+import HeroHeader from "@/components/elements/HeroHeader/HeroHeader";
 import HomeHero from "@/components/elements/HomeHero/HomeHero";
 import Arrow from "@/components/ui/Arrow/Arrow";
 import Line from "@/components/ui/Line/Line";
@@ -9,7 +10,10 @@ export default function Home() {
   return (
     <>
 
+      {/* <HeroHeader /> */}
       <HomeHero />
+      {/* <Arrow /> */}
+
 
       <Arrow />
 
