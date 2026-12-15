@@ -4,6 +4,7 @@ import React from 'react'
 import './skills.css'
 // import Header from '@/components/ui/Header/Header'
 import { Layout, Layers, Server, Database, Cpu, Globe, Code2, Network } from "lucide-react";
+import SectionHeading from '@/components/ui/SectionHead/SectionHead';
 
 
 
@@ -14,54 +15,40 @@ const icons = [Code2, Layout, Layers, Server, Database, Cpu, Globe, Network];
 export default function SkillsPage() {
     return (
         <>
-            {/* <Header
-                textPage='Skills'
-                textHead='Technical Capabilities Focused on Business Systems.'
-            /> */}
-            <div className='sk-body'>
-                {/* <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MÅNE | Architecture of Silence</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;600;800&display=swap" rel="stylesheet">
-</head> */}
 
 
+            <div className='sk-body mt-96'>
+                <div className='my-52 ml-7'>
+
+                    <SectionHeading
+                        number="01"
+                        eyebrow="SELECTED WORK"
+                        title=" Explore applications and technical "
+                        highlight="projects."
+                        description="demonstrating my work across software development and connected systems."
+                        align="left"
+                    />
+
+                </div>
 
                 {/* <!-- Mobile Progress Widget --> */}
-                <div className="mobile-progress">
+                {/* <div className="mobile-progress">
                     <svg viewBox="0 0 100 100">
                         <circle className="track-circle" cx="50" cy="50" r="40" />
                         <circle className="progress-circle" cx="50" cy="50" r="40" pathLength="1" />
                     </svg>
-                </div>
+                </div> */}
 
                 {/* <!-- Visuals Container --> */}
                 <div className="sticky-visual">
-                    <div className="desktop-progress"></div>
+                    {/* <div className="desktop-progress"></div> */}
 
                     {icons.map((Icon, index) => (
                         <div key={index} className={`shape-container shape-${index + 1} mt-32`}>
                             <Icon className="system-icon" />
                         </div>
                     ))}
-                    {/* <div className="shape-container shape-1">1</div>
-                    <div className="shape-container shape-2">2</div>
-                    <div className="shape-container shape-3">3</div>
-                    <div className="shape-container shape-4">4</div>
-                    <div className="shape-container shape-5">5</div>
-                    <div className="shape-container shape-6">6</div> */}
 
-                    {/* <div className="mobile-icons">
-                        <Layout size={48} color="#d4c5a3" />
-                        <Layers size={48} color="#d4c5a3" />
-                        <Server size={48} color="#d4c5a3" />
-                        <Database size={48} color="#d4c5a3" />
-                        <Cpu size={48} color="#d4c5a3" />
-                        <Cpu size={48} color="#d4c5a3" />
-                    </div> */}
 
                 </div>
 
@@ -71,27 +58,36 @@ export default function SkillsPage() {
 
                     <section className="scroll-section s1">
                         <p className="focus-text">
-                            Software & Web Development
+                            Full-Stack Development
                         </p>
+                        <br />
+                        <br />
+                        <p>
+                            I develop web applications across frontend interfaces, backend services, APIs, authentication, and database integration.
+                        </p>
+                        <br />
+                        <br />
+
                         <p className="description">
                             <span className="text-2xl font-bold text-amber-100">
-                                Backend:
-                            </span> <br />
-                            Node.js, NestJS, Jest testing, ORM, Docker, REST APIs, Security. <br />- Foundation of Laravel, .NET Core.
+                                Frontend
+                            </span>
+                            <br />
+                            React, Next.js, TypeScript, JavaScript, HTML5 and CSS3, Responsive Web Design.
                             <br /> <br />
                             CMS-driven websites (Payload, Strapi, custom).
                             <br />
                             <br />
-                            - Foundation of: AWS, Azure, Git, GitHub, GitLab, Docker, CI/CD pipelines, Virtualization and Agile Methodology.
+                            {/* - Foundation of: AWS, Azure, Git, GitHub, GitLab, Docker, CI/CD pipelines, Virtualization and Agile Methodology.
                             <br />
                             <br />
                             Web Servers Apache, Nginx, IIS, and cloud-based serverless architectures.
                             <br />
-                            <br />
+                            <br /> */}
                             <span className="text-2xl font-bold text-amber-100">
-                                Frontend:
+                                Backend
                             </span> <br />
-                            React.js, Next.js, TypeScript, UI/UX, Multi-language, SEO, Performance optimization.
+                            Node.js, Express.js, NestJS, REST API Development, Authentication and Authorization, Role-Based Access Control (RBAC).
                             <br />
 
                         </p>
@@ -99,13 +95,13 @@ export default function SkillsPage() {
 
                     <section className="scroll-section s2 mt-32">
                         <p className="focus-text">
-                            Networks & VOIP
+                            Additional Framework Exposure
                         </p>
                         <p className="description">
                             <span className="text-2xl font-bold text-amber-100">
-                                Network Technical Support:
+                                Angular, .NET Core / C#, PHP / Laravel, Python.
                             </span> <br />
-                            (ISP-level) logical/physical, voice/data faults troubleshooting.
+                            {/* (ISP-level) logical/physical, voice/data faults troubleshooting.
                             <br /> <br />
                             VOIP/Unified Communications System implementations.
                             <br /> <br />
@@ -115,68 +111,129 @@ export default function SkillsPage() {
                             SIP configuration, softphone setup, basic Asterisk/Traditional PBX, Landlines knowledge, QoS troubleshooting.
                             <br /> <br />
                             Protocols & Concepts: LAN/WAN, TCP/IP, DHCP, DNS, NAT, Routing and Switching, VLANs, VPNs.
-
+ */}
 
                         </p>
                     </section>
 
                     <section className="scroll-section s3 mt-32">
                         <p className="focus-text">
-                            Internet of Things (IoT) & Embedded Systems
+                            Databases & Data Management
                         </p>
+                        <br />
+                        <br />
+                        <p>
+                            I work with relational and document-oriented databases to support application data, business workflows, and backend services.
+                        </p>
+                        <br />
+                        <br />
                         <p className="description">
-                            Node.js, Express, NestJS
+                            {/* Node.js, Express, NestJS
                             <br />
                             REST API design & system integrations
                             <br />
                             Authentication & Authorization (JWT, OAuth, RBAC)
                             <br />
-                            Error handling, logging, and validation
+                            Error handling, logging, and validation */}
+                            MongoDB, MySQL, PostgreSQL, Microsoft SQL Server, Prisma, TypeORM, Mongoose.
                         </p>
                     </section>
 
                     <section className="scroll-section s4 mt-32">
                         <p className="focus-text">
-                            Databases
+                            IoT & Connected Systems
                         </p>
+                        <br />
+                        <br />
+                        <p>
+                            My IoT background combines intensive technical training with hands-on project work involving connected devices, communication protocols, platforms, and data processing.
+                        </p>
+                        <br />
+                        <br />
                         <p className="description">
-                            MongoDB, PostgreSQL, MySQL
+                            {/* MongoDB, PostgreSQL, MySQL
                             <br />
                             Prisma, TypeORM, Mongoose
                             <br />
-                            Schema design, indexing, query optimization
+                            Schema design, indexing, query optimization */}
+                            <ul>
+                                <li>MQTT and HTTP Communication.</li>
+                                <li>IoT Telemetry and Device Data.</li>
+                                <li>Arduino and Microcontroller-Based Projects.</li>
+                                <li>IoT Platform Integration.</li>
+                                <li>AWS IoT and Azure IoT Hub familiarity.</li>
+                                <li>Google Cloud data services exposure.</li>
+                                <li>LoRaWAN and Sigfox concepts.</li>
+                            </ul>
                         </p>
                     </section>
 
                     <section className="scroll-section s5 mt-32">
                         <p className="focus-text">
-                            Infrastructure Awareness
+                            Networking & Infrastructure
                         </p>
                         <p className="description">
-                            Linux servers & deployment pipelines
+                            TCP/IP Networking
+
+                            DHCP, VLANs, NAT, and PPPoE.
                             <br />
-                            Networking fundamentals
+                            Router Configuration and Troubleshooting.
                             <br />
-                            IoT system integration (MQTT, real-time data pipelines)
+                            Network Incident Documentation.
+                            <br />
+                            SLA and Escalation Workflows.
+                            <br />
+                            VoIP Fundamentals and PBX Platforms.
+                            <br />
+                            Linux Fundamentals.
                         </p>
                     </section>
 
                     <section className="scroll-section s6">
-                        <p className="focus-text">Sustainability is not a feature.
-
+                        <p className="focus-text">
+                            Development Tools & Practices
                         </p>
-                        <p className="description">It is the default. We build for permanence. The most sustainable building is the one that never needs to be torn down.
 
+                        <p className="description">
+                            Git and GitHub.
+                            <br />
+                            Postman API Testing.
+                            <br />
+                            Jest Fundamentals.
+                            <br />
+                            Thired party, Cloudinary Integration.
+                            <br />
+                            Apache Web Server.
+                            <br />
+                            Docker Fundamentals.
+                            <br />
+                            CI/CD Fundamentals.
+                            <br />
+                            Technical Documentation.
                         </p>
                     </section>
 
-                    {/* <div className="closing-section">
-                        <div className="closer">
-                            <strong>Start the conversation.</strong>
-                            hello@manestudio.com<br />
-                            Copenhagen / Tokyo / New York
-                        </div>
-                    </div> */}
+
+                    <section className="scroll-section s7">
+                        <p className="focus-text">
+                            Technical Strengths
+                        </p>
+
+                        <p className="description">
+                            Troubleshooting and problem-solving.
+                            <br />
+                            API and database integration.
+                            <br />
+                            Understanding software and networking interactions.
+                            <br />
+                            Working across frontend and backend layers.
+                            <br />
+                            Learning new tools and technologies.
+                            <br />
+                            Translating requirements into practical implementations.
+                        </p>
+                    </section>
+
                 </div>
 
             </div>

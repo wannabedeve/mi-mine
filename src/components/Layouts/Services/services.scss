@@ -170,7 +170,7 @@
 :root {
   --font-serif: "Courgette", Georgia, serif;
   --font-sans: "Roboto", Arial, sans-serif;
-  --color-accent: #0b873d;
+  --color-accent: #f1d69e;
   --color-content: #fff;
 }
 
@@ -243,7 +243,7 @@
   font-size: clamp(2.5rem, 8vw, 6rem);
   font-weight: 400;
   line-height: 1.15;
-  letter-spacing: -0.04em;
+  // letter-spacing: -0.04em;
   text-align: center;
   text-wrap: balance;
   pointer-events: none;
@@ -276,7 +276,9 @@
   max-width: 700px;
   margin: 0 auto;
   // font-family: var(--font-sans);
-  font-size: 1.0625rem;
+  // font-size: 1.0625rem;
+  font-size: clamp(1.5rem, 1.5vw, 1rem);
+
   line-height: 1.85;
   color: #ffffff;
 }
@@ -303,7 +305,8 @@
   position: relative;
   padding-left: 1.5rem;
   // font-family: var(--font-serif);
-  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-size: clamp(1.5rem, 1.5vw, 1rem);
+  color: #f1d69e;
   line-height: 1.4;
   letter-spacing: -0.02em;
 }

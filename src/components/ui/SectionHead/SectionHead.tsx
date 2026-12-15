@@ -21,7 +21,7 @@ export default function SectionHeading({
 }: SectionHeadingProps) {
     return (
         <header
-            className={`section-heading section-heading--${align} ${className}`}
+            className={`section-heading section-heading--${align} ${className} z-50`}
         >
             <div className="section-heading__eyebrow">
                 <span className="section-heading__rule" />

@@ -13,6 +13,7 @@ import Navbar from "@/components/elements/Navbar/Navbar";
 import Footer from "@/components/elements/Footer/Footer";
 import ContactMe from "@/components/elements/Contact/Contact";
 import FloatingButton from "@/components/elements/Floating/Floating";
+import MagnifierCursor from "@/components/ui/Cursor/Cursor";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -67,7 +68,7 @@ export default function RootLayout({
             // background="https://raw.githubusercontent.com/JulianLaval/canvas-particle-network/master/img/demo-bg.jpg"
             // interactive
             speed="medium"
-            density="high"
+            density="medium"
           />
           {/* <ProgressNav /> */}
           <Navbar />

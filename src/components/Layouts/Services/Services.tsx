@@ -125,6 +125,7 @@
 import { Fragment } from 'react';
 // import Header from '../ui/Header/Header';
 import './services.scss';
+import Line from '@/components/ui/Line/Line';
 // import Marker from '../Marker/Marker';
 
 const headlines: string[] = [
@@ -155,59 +156,38 @@ export default function Services() {
                     />
 
                     <h2 className="service-hero__title">
-                        Explore Who I Am and What I Do
-                    </h2>
-                </div>
-            </section>
-
-            {/* CONTENT SECTION */}
-            <section className="service-content">
-                <article className="service-content__inner">
-                    <h1 className="service-content__title">
-                        Khaled AlKharashi
-                        <br />
-                        Full-Stack Web Developer and IoT Integration Engineer
-                    </h1>
-
-                    <h3 className="service-content__author">
                         About Me
+                    </h2>
+                </div>
+            </section>
+
+            {/* CONTENT SECTION */}
+            <section className="service-content">
+                <article className="service-content__inner">
+                    <h1 className="service-content__title">
+                        Connecting Software, Devices, and Networks
+                    </h1>
+
+                    <h3 className="service-content__author">
+                        Khaled Al-Kharashi
                     </h3>
 
                     {/* Keep your existing paragraphs and blockquotes here */}
                     <p>
-                        I'm Khaled Ahmed ElKharashy,
-                        a developer whose professional background spans full-stack web development,
-                        network support, and electronics,
-                        supported by specialized training in Internet of Things application development
-                        through the Information Technology Institute (ITI) in Egypt.
+                        I'm a software developer with professional experience in full-stack web development and an earlier background in network support and electronics troubleshooting. My technical interests span application development, backend services, databases, networking, and the integration of connected systems.
                     </p>
 
+                    <p>
+                        My career has developed across different areas of technology. Working with electronics strengthened my hardware troubleshooting foundation. Network support developed my understanding of connectivity, infrastructure, and technical problem-solving. Full-stack development expanded my experience in building web applications and working across frontend and backend technologies.
+                    </p>
                     <blockquote className="service-blockquote">
-                        specialized training in
-                        Internet of Things application development through the
-                        Information Technology Institute (ITI) in Egypt
+                        I also completed intensive training through Egypt's Information Technology Institute (ITI) in Internet of Things Applications Development, covering web technologies, IoT platforms, messaging, telemetry, and cloud-related data services.
                     </blockquote>
-                    <p>
-                        My expertise encompasses a wide range of technologies, including
-                        React, Next.js, Node.js, Express.js, MongoDB, MySQL, and PostgreSQL,
-                        as well as proficiency in HTML, CSS, JavaScript, TypeScript, and Python.
-                    </p>
 
                     <p>
-                        My main professional direction is IoT Integration.
-                        I'm interested in how connected systems work as a whole: how devices communicate,
-                        how data moves through networks,
-                        how backend services process that data, and how applications turn it into useful information.
+                        Today, I'm focused on bringing these areas together through practical software projects and connected-system solutions.
                     </p>
-                    <p>
-                        Rather than approaching IoT only from the hardware side,
-                        I bring a software-oriented perspective to connected applications.
-                        My full-stack development background gives me a foundation in application logic, APIs, databases,
-                        and user interfaces. My network support experience helps me understand connectivity, troubleshooting,
-                        and communication between systems. My electronics and embedded-systems
-                        background adds context for working with sensors,
-                        microcontrollers, and physical devices.
-                    </p>
+
                 </article>
             </section>
             {/* HERO SECTION */}
@@ -221,7 +201,7 @@ export default function Services() {
                     />
 
                     <h2 className="service-hero__title">
-                        My Professional Journey
+                        What I Work On
                     </h2>
                 </div>
             </section>
@@ -230,36 +210,33 @@ export default function Services() {
             <section className="service-content">
                 <article className="service-content__inner">
                     <h1 className="service-content__title">
-                        From electronics to connectivity and software
+                        What I Work On
                     </h1>
 
                     <h3 className="service-content__author">
-                        By Bob Ross
+                        Khaled Al-Kharashi
                     </h3>
 
                     {/* Keep your existing paragraphs and blockquotes here */}
+                    <blockquote className="service-blockquote">
+                        Full-Stack Development
+                    </blockquote>
                     <p>
-                        My early experience as an Electronics Technician developed my troubleshooting approach
-                        and familiarity with electronic devices and diagnostic tools. I then worked in network support,
-                        where connectivity, technical investigation,
-                        and resolving user-facing issues became central parts of my experience.
-                    </p>
-                    <p>
-                        Later, I moved into full-stack web development, working on software applications
-                        in a professional environment.
-                        Alongside this progression, my ITI training in Internet of Things application development and
-                        my IoT-related
-                        portfolio projects helped shape my interest in connecting software, devices, and data.
-                    </p>
-                    <p>
-                        These experiences contribute different perspectives to my current direction:
-                        software development for application logic, networking for connectivity,
-                        and electronics and embedded systems for understanding the device layer.
+                        Building web interfaces, backend services, APIs, database-driven applications, and content management solutions.
                     </p>
                     <blockquote className="service-blockquote">
-                        When you do it your way you can go anywhere
-                        you choose.
+                        IoT & Systems Integration
                     </blockquote>
+                    <p>
+                        Exploring device-to-platform communication, MQTT-based messaging, telemetry, dashboards, and connected applications.
+                    </p>
+                    <blockquote className="service-blockquote">
+                        Networking & Technical Troubleshooting
+                    </blockquote>
+                    <p>
+                        Applying my background in network support, connectivity troubleshooting, and electronics repair to understand problems across hardware and software boundaries.
+                    </p>
+
                 </article>
             </section>
             {/* HERO SECTION */}
@@ -273,7 +250,7 @@ export default function Services() {
                     />
 
                     <h2 className="service-hero__title">
-                        "headline"
+                        My Professional Approach
                     </h2>
                 </div>
             </section>
@@ -282,86 +259,86 @@ export default function Services() {
             <section className="service-content">
                 <article className="service-content__inner">
                     <h1 className="service-content__title">
-                        What Interests Me About IoT
+                        My Professional Approach
                     </h1>
 
                     <h3 className="service-content__author">
-                        By Bob Ross
+                        Khaled Al-Kharashi
                     </h3>
 
                     {/* Keep your existing paragraphs and blockquotes here */}
                     <p>
-                        IoT integration is especially interesting to me because it combines
-                        several engineering disciplines. A connected solution is not just a sensor or a dashboard;
-                        it involves communication, data handling, application behavior, and dependable interaction between
-                        components.
+                        I value practical problem-solving, maintainable code, clear technical documentation, and continuous learning. I aim to build solutions that are understandable, useful, and aligned with real requirements.
                     </p>
 
-                    <blockquote className="service-blockquote">
-                        I'm particularly interested in:
-                    </blockquote>
-                    <ul className="service-content__list">
-                        <li>Device-to-platform communication: Understanding how connected devices exchange data using protocols such as MQTT and HTTP.</li>
-                        <li>Backend integration: Building or integrating APIs, databases, and services that receive, process, and expose application data.</li>
-                        <li>Monitoring and visualization: Presenting device states, location information, and sensor readings through useful application interfaces.</li>
-                        <li>Event handling and alerts: Designing application workflows around thresholds, status changes, and significant events.</li>
-                        <li>Connectivity and troubleshooting: Applying networking knowledge to investigate communication issues across connected systems.</li>
-                    </ul>
+
 
                 </article>
-            </section>
-
-
-            {/* HERO SECTION */}
-            <section
-                className={'service-hero service-hero--1'}
-            >
-                <div className="service-hero-inner">
-                    <figure
-                        className="service-figure"
-                        aria-hidden="true"
-                    />
-
-                    <h2 className="service-hero__title">
-                        "headline"
-                    </h2>
-                </div>
-            </section>
-
-            {/* CONTENT SECTION */}
-            <section className="service-content">
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <Line />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
                 <article className="service-content__inner">
                     <h1 className="service-content__title">
-                        How I Approach Problems
+                        Current Direction
                     </h1>
 
-                    <h3 className="service-content__author">
-                        By Bob Ross
-                    </h3>
+                    <br />
 
                     {/* Keep your existing paragraphs and blockquotes here */}
                     <p>
-                        I approach technical problems by breaking them into manageable components, identifying where information or communication may be failing, and testing assumptions systematically.
-                        <br />
-                        My software development experience supports application-level investigation and debugging. My network support background contributes a troubleshooting mindset, while my electronics experience helps me understand that problems can originate at different layers of a connected system.
-                        <br />
-                        I aim to keep learning, document technical decisions clearly, and distinguish between what has been tested, what is still experimental, and what needs further validation.
+                        My goal is to continue developing as a software engineer while growing toward IoT engineering and systems integration, combining application development with networking and connected technologies.
                     </p>
 
-                    <blockquote className="service-blockquote">
-                        I'm particularly interested in:
-                    </blockquote>
-                    <ul className="service-content__list">
-                        <li>Device-to-platform communication: Understanding how connected devices exchange data using protocols such as MQTT and HTTP.</li>
-                        <li>Backend integration: Building or integrating APIs, databases, and services that receive, process, and expose application data.</li>
-                        <li>Monitoring and visualization: Presenting device states, location information, and sensor readings through useful application interfaces.</li>
-                        <li>Event handling and alerts: Designing application workflows around thresholds, status changes, and significant events.</li>
-                        <li>Connectivity and troubleshooting: Applying networking knowledge to investigate communication issues across connected systems.</li>
-                    </ul>
 
                 </article>
             </section>
+
+
 
         </>
     );
 }
+
+// {/* HERO SECTION */}
+// <section
+//     className={'service-hero service-hero--1'}
+// >
+//     <div className="service-hero-inner">
+//         <figure
+//             className="service-figure"
+//             aria-hidden="true"
+//         />
+
+//         <h2 className="service-hero__title">
+//             Current Direction
+//         </h2>
+//     </div>
+// </section>
+
+// {/* CONTENT SECTION */}
+// <section className="service-content">
+//     <article className="service-content__inner">
+//         <h1 className="service-content__title">
+//             Current Direction
+//         </h1>
+
+//         <h3 className="service-content__author">
+//             Khaled Al-Kharashi
+//         </h3>
+
+//         {/* Keep your existing paragraphs and blockquotes here */}
+//         <p>
+//             My goal is to continue developing as a software engineer while growing toward IoT engineering and systems integration, combining application development with networking and connected technologies.
+//         </p>
+
+
+//     </article>
+// </section>

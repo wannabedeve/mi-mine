@@ -134,7 +134,7 @@ export default function BNav() {
                     </svg>
                     <span>CV</span>
                 </a>
-                <div
+                {/* <div
                     className="bottom-nav__progress-track"
                     role="progressbar"
                     aria-label="Page scroll progress"
@@ -146,7 +146,7 @@ export default function BNav() {
                         className="bottom-nav__progress-fill"
                         style={{ width: `${scrollPercent}%` }}
                     />
-                </div>
+                </div> */}
 
                 <span className="bottom-nav__percentage" aria-live="off">
                     {scrollPercent}%

@@ -144,21 +144,21 @@ gsap.registerPlugin(ScrollTrigger);
 const experiences = [
     {
         id: "01",
-        years: "04 YEARS",
-        role: "ELECTRONICS TECHNICIAN",
-        period: "2016 — 2020",
+        years: "+4 YEARS",
+        role: "Full Stack Developer",
+        period: "2022 - 2026",
     },
     {
         id: "02",
-        years: "02 YEARS",
-        role: "NETWORK SUPPORT ENGINEER",
-        period: "2022 — 2024",
+        years: "+2 YEARS",
+        role: "NETWORK & VoiP SUPPORT ENGINEER",
+        period: "2020 - 2022",
     },
     {
         id: "03",
-        years: "02 YEARS",
-        role: "FULL-STACK DEVELOPER",
-        period: "2024 — 2026",
+        years: "+4 YEARS",
+        role: "Electronics Technician",
+        period: "2016 - 2020",
     },
 ];
 
@@ -233,7 +233,7 @@ export default function ScrollFlow() {
     }, []);
 
     return (
-        <section className="text-drop" aria-label="Professional experience">
+        <section className="text-drop mt-44" aria-label="Professional experience">
             {/* Original images */}
             {[
                 { src: "img1.png", opacity: 1, w: 608, h: 576 },

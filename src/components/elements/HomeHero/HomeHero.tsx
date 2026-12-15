@@ -146,17 +146,17 @@ export default function HomeHero() {
                                 />
                             </linearGradient>
 
-                            <radialGradient id={glowId}>
+                            {/* <radialGradient id={glowId}>
                                 <stop
-                                    stopColor="#000"
-                                    stopOpacity=".22"
+                                    stopColor="#fff"
+                                    stopOpacity=".12"
                                 />
                                 <stop
                                     offset="1"
-                                    stopColor="#fff"
-                                    stopOpacity="0.04"
+                                    stopColor="#e1e650"
+                                    stopOpacity="0.05"
                                 />
-                            </radialGradient>
+                            </radialGradient> */}
 
                             <filter id={blurId}>
                                 <feGaussianBlur stdDeviation="22" />
@@ -181,7 +181,7 @@ export default function HomeHero() {
                                 cx="600"
                                 cy="350"
                                 r="270"
-                                stroke="yellowgreen"
+                                stroke="#6B9BC8"
                                 strokeOpacity="1.16"
                                 strokeDasharray="2 9"
                             />
@@ -189,7 +189,7 @@ export default function HomeHero() {
                                 cx="600"
                                 cy="350"
                                 r="246"
-                                stroke="yellowgreen"
+                                stroke="#6B9BC8"
                                 strokeOpacity="1.2"
                             />
                             <circle
@@ -221,7 +221,7 @@ export default function HomeHero() {
                         {/* Main connection paths */}
                         <g
                             stroke={`url(#${gradientId})`}
-                            strokeWidth="0.8"
+                            strokeWidth="1.8"
                         >
                             <path d="M105 185 H290 Q330 185 365 220 L430 285" />
                             <path d="M1095 185 H910 Q870 185 835 220 L770 285" />
@@ -313,7 +313,7 @@ export default function HomeHero() {
                         ))}
 
                         {/* Animated data signals */}
-                        <g>
+                        {/* <g>
                             <circle r="3" fill="#A1E7FF">
                                 <animateMotion
                                     dur="5s"
@@ -345,7 +345,7 @@ export default function HomeHero() {
                                     path="M1095 525 H910 Q870 525 835 480 L770 415"
                                 />
                             </circle>
-                        </g>
+                        </g> */}
 
                         {/* Central light points */}
                         <g fill="#A4DFFF">
@@ -375,7 +375,7 @@ export default function HomeHero() {
                             </div>
                         ))}
                     </div>
-                    <div className="mx-auto text-center text-2xl mt-8">
+                    {/* <div className="mx-auto text-center text-2xl mt-8">
                         <SectionTitle title="WELCOME" />
                         <SectionTitle title="TO" />
                         <SectionTitle title="MY" />
@@ -383,35 +383,40 @@ export default function HomeHero() {
 
                     </div>
                     <br />
-                    <br />
+                    <br /> */}
                     {/* Central identity */}
                     <div className="centered-hero__identity">
-                        <br />
-                        <br />
-                        <span className="centered-hero__brand">
+
+                        {/* <span className="centered-hero__brand">
                             <span className="centered-hero__brand-mark">K.</span>
                             <span>PERSONAL PORTFOLIO</span>
-                        </span>
+                        </span> */}
                         {/* <br /> */}
                         {/* <span className="centered-hero__identity-top">
                             ENGINEERING / TECHNOLOGY / INNOVATION
                         </span> */}
 
                         <h1 id="centered-hero-title">
-                            <span className="centered-hero__first-name shimmer">
-                                {/* <Line /> */}
-                                <span className="centered-hero__status">
+                            <span className="centered-hero__first-name">
+                                <span className="centered-hero__status rounded bg-amber-400/10 px-2 py-1
+               font-semibold text-amber-300
+               ring-1 ring-amber-400/20 mb-5">
                                     <span aria-hidden="true" />
                                     AVAILABLE FOR OPPORTUNITIES
                                 </span>
+                                {/* <Line /> */}
                                 <br />
-                                Khaled AlKharashi
-                                <br />
+                                <span className="shimmer">
+                                    Khaled AlKharashi
 
+                                </span>
+                                <br />
+                                <div className="text-lg mt-5  font-extralight font-sans"
+                                >Software Engineer &amp; IoT Systems Integrator</div>
                             </span>
-                            <p>Software Engineer &amp; IoT Systems Integrator</p>
-
                         </h1>
+
+
 
                         {/* <div
                             className="centered-hero__identity-divider"
@@ -424,14 +429,24 @@ export default function HomeHero() {
 
                         {/* <p>Software Engineer &amp; IoT Systems Integrator</p> */}
                     </div>
-                </div>
-                <div className="text-center cyberpunk-title">
-                    <p className="service-btn italic"><span>
-                        I build full-stack web applications and connected-system solutions, combining frontend development, backend APIs, databases, and networking fundamentals to solve practical technical problems.
-                    </span></p>
 
                 </div>
-                <footer className="centered-hero__footer">
+
+
+                <br />
+                <div className="mx-auto text-center">
+                    <br />
+                    {/* <SectionTitle title='Downloads:' /> */}
+                    {/* <SectionTitle title="Downloads" />
+                    <Line /> */}
+                    <HomeLinks link="/" />
+                    <HomeLinks link="/" />
+
+                    {/* <Social /> */}
+                </div>
+
+
+                {/* <footer className="centered-hero__footer">
                     <span>BUILDING DIGITAL EXPERIENCES</span>
 
                     <span
@@ -442,22 +457,49 @@ export default function HomeHero() {
                     <a href="#projects">
                         EXPLORE MY WORK <span aria-hidden="true">↗</span>
                     </a>
-                </footer>
+                </footer> */}
 
-                <br />
-                <div className="mx-auto text-center flex flex-col gap-12">
-                    {/* <SectionTitle title='Downloads:' /> */}
-                    <SectionTitle title="Downloads" />
-                    <Line />
-                    <HomeLinks link="/" />
-                    <HomeLinks link="/" />
+                <div className="important-statement mt-10">
+                    <div className="statement-header">
+                        <span className="statement-label">Briefing</span>
+                        <span className="statement-index" aria-hidden="true">
+                            About Me
+                        </span>
+                    </div>
 
-                    {/* <Social /> */}
+                    <p className="statement-text text-center">
+                        I build{" "}
+                        <span className="statement-highlight">
+                            full-stack web applications
+                        </span>{" "}
+                        and explore connected-system solutions that bring software, data, devices, and networks together. My background combines web development, network support, electronics troubleshooting, and hands-on IoT training.
+                        <br /><br />
+                        I focus on building practical digital solutions, developing frontend, backend services and APIs, integrating databases, and understanding how software communicates with connected devices.
+                        <br />
+                        <br />
+                        Core Focus:
+                        <br />
+
+                        Full-Stack Web Development
+                        <br />
+                        IoT Applications & Systems Integration
+                        <br />
+                        Networking & Infrastructure
+                        <br /><br />
+                        Availability: Open to relevant software development and IoT integration opportunities.
+                    </p>
+
+                    <div className="statement-footer" aria-hidden="true">
+                        <span className="statement-line" />
+                        <span className="statement-caption">
+                            Full-Stack Development <span>×</span> IoT Integration <span>×</span> Networking
+                        </span>
+                    </div>
                 </div>
 
 
                 {/* points punks */}
-                <div className="relative z-10 my-10 flex items-center justify-center">
+                {/* <div className="relative z-10 my-10 flex items-center justify-center">
 
                     <ul className="cyberpunk italic">
                         <li>I work across software development, networking, and IoT Technologies.</li>
@@ -466,7 +508,7 @@ export default function HomeHero() {
                         <br />
                         <li> building and support web applications, Frontend, APIs, backend services, and databases.</li>
                     </ul>
-                </div>
+                </div> */}
 
 
 

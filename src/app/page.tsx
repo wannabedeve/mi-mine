@@ -1,6 +1,8 @@
 import SelectiveFocus from "@/components/elements/CardContainer/Card";
+import FeaturedProj from "@/components/elements/FeaturedProj/FeaturedProj";
 import HeroHeader from "@/components/elements/HeroHeader/HeroHeader";
 import HomeHero from "@/components/elements/HomeHero/HomeHero";
+import NewHome from "@/components/Layouts/NewHome/NewHome";
 import Arrow from "@/components/ui/Arrow/Arrow";
 import Line from "@/components/ui/Line/Line";
 import ScrollFlow from "@/components/ui/ScrollFlow/ScrollFlow";
@@ -12,29 +14,36 @@ export default function Home() {
 
       {/* <HeroHeader /> */}
       <HomeHero />
-      {/* <Arrow /> */}
-
-
+      <Arrow />
+      {/* <NewHome /> */}
+      <SectionHeading
+        number="01"
+        eyebrow="SELECTED WORK"
+        title=" Explore applications and technical "
+        highlight="projects."
+        description="demonstrating my work across software development and connected systems."
+        align="center"
+      />
+      <FeaturedProj />
       <Arrow />
 
       <SectionHeading
-        number="03"
+        number="02"
         eyebrow="Technical Expertise"
-        title="Technology With"
-        highlight="Purpose."
-        description="The tools, frameworks, and systems I use to turn ideas into reliable solutions."
+        title="TOTAL"
+        highlight="EXPERIENCE."
+        description="Software Development · IoT Systems · Networking."
         align="center"
       />
       <ScrollFlow />
-      <Line />
       <Arrow />
 
       <SectionHeading
         number="03"
-        eyebrow="Technical Expertise"
-        title="Technology With"
-        highlight="Purpose."
-        description="The tools, frameworks, and systems I use to turn ideas into reliable solutions."
+        eyebrow="Explore Pages"
+        title="Professional "
+        highlight="Journey."
+        description="From electronics and network support to full-stack development and IoT integration."
         align="center"
       />
       <SelectiveFocus />

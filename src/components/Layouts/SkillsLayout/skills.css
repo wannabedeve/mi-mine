@@ -7,7 +7,7 @@
   --text-light: #e5e5e5;
   --accent: #d4c5a3;
 
-  timeline-scope: --s1, --s2, --s3, --s4, --s5, --s6;
+  timeline-scope: --s1, --s2, --s3, --s4, --s5, --s6, --s7;
 }
 
 /* ===============================
@@ -16,7 +16,7 @@
 
 .sk-body {
   /* margin: 0; */
-  margin-top: -80%;
+  /* margin-top: -80%; */
   padding: 0;
   max-width: 100%;
   overflow-x: clip; /* STRONGER than hidden */
@@ -78,6 +78,9 @@
 .shape-6 {
   animation-timeline: --s6;
 }
+.shape-7 {
+  animation-timeline: --s7;
+}
 
 /* ===============================
    Content (Left)
@@ -126,6 +129,9 @@
 }
 .s6 {
   view-timeline-name: --s6;
+}
+.s7 {
+  view-timeline-name: --s7;
 }
 
 .closing-section {

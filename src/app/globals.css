@@ -20,7 +20,7 @@
 } */
 
 body {
-  color: #cdab45;
+  color: yellowgreen;
   overflow-x: hidden;
   overflow-y: auto;
   /* background-image: linear-gradient(
@@ -30,13 +30,33 @@ body {
   ); */
   /* background-size: clamp(200px, 30vw, 500px); */
   /* background-color: #091339; */
-  background:
+  /* background:
     radial-gradient(
       ellipse at 90% 10%,
       rgba(212, 175, 105, 0.12),
       transparent 60%
     ),
-    #101722;
+    #101722; */
+  /* background-attachment: fixed;
+  background-repeat: no-repeat;
+  min-height: 100vh; */
+  /* background-image: url("/images/other/bg12.webp"); */
+}
+
+body {
+  color: yellowgreen;
+  overflow-x: hidden;
+  overflow-y: auto;
+  min-height: 100vh;
+
+  background-color: #0a0f16;
+  background-image:
+    /* linear-gradient(rgba(9, 13, 21, 0.12), rgba(9, 13, 21, 0.3)), */ url("/images/other/bg12.webp");
+
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
 }
 
 /* ===============================

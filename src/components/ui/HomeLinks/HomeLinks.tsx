@@ -78,31 +78,32 @@
 
 
 
-'use client'
+import { ArrowRight } from "lucide-react";
+import "./home-links.scss";
 
+type ExploreCTAProps = {
+    link: string;
+    label?: string;
+    className?: string;
+};
 
-import { ArrowRight } from 'lucide-react'
-import './home-links.scss'
-
-
-export default function HomeLinks({ link }: { link: string }) {
+export default function ExploreCTA({
+    link,
+    label = "Explore Project",
+    className = "",
+}: ExploreCTAProps) {
     return (
-        <>
+        <div className={`explore-cta ${className}`.trim()}>
+            <a href={link} className="explore-cta__link">
+                <span className="explore-cta__label">{label}</span>
 
-            <div className="ho-container z-30">
-
-                <div className="explore-more">
-                    <div className="btn"><a href={link}>Explore . <ArrowRight /></a></div>
-                </div>
-
-
-            </div>
-
-
-        </>
-    )
+                <span className="explore-cta__icon" aria-hidden="true">
+                    <ArrowRight size={17} strokeWidth={1.7} />
+                </span>
+            </a>
+        </div>
+    );
 }
-
 
 
 
