@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
@@ -13,6 +13,7 @@ const sections = [
     image:
       '/images/other/about.jpg',
     src: `/about`,
+    text: 'Explore who I am',
     // component: "About",
     // content: "content.about.description",
   },
@@ -22,6 +23,7 @@ const sections = [
     image: '/images/other/exp.webp',
 
     src: `/experience`,
+    text: 'Explore my professional journey',
     // component: "Experience",
     // content: "content.experience.description",
   },
@@ -31,6 +33,7 @@ const sections = [
     image: '/images/other/skills.webp',
 
     src: `/skills`,
+    text: 'Explore my technical skills',
     // component: "Skills",
     // content: "content.projects.description",
   },
@@ -39,6 +42,7 @@ const sections = [
     title: 'Projects',
     image: '/images/other/projects.jpg',
     src: `/projects`,
+    text: 'Explore my projects',
     // component: "Projects",
     // content: "content.projects.description",
   },
@@ -52,7 +56,7 @@ export type SectionData = {
   title: string;
   image: string;
   src: string;
-  // content: string;
+  text: string;
 };
 
 
@@ -70,6 +74,7 @@ const SelectiveFocus = () => {
           link={section.src}
           title={section.title}
           src={section.src}
+          text={section.text}
         />
       ))}
     </div>
@@ -78,3 +83,7 @@ const SelectiveFocus = () => {
 
 
 export default SelectiveFocus;
+
+
+
+

@@ -8,38 +8,32 @@ import { SelectiveFocusSection } from './SelectiveFocusSection';
 
 const sections = [
   {
-    key: 'about',
-    title: 'About Me',
-    image:
-      '/images/other/about.jpg',
-    src: `/about`,
-    text: "Explore Who I AM"
+    key: "about",
+    title: "About Me",
+    image: "/images/other/about.jpg",
+    src: "/about",
+    text: "Explore who I am",
   },
   {
-    key: 'experience',
-    title: 'Experience',
-    image: '/images/other/exp.webp',
-
-    src: `/experience`,
-    text: "Explore my journey"
-
+    key: "experience",
+    title: "Experience",
+    image: "/images/other/exp.webp",
+    src: "/experience",
+    text: "Explore my professional journey",
   },
   {
-    key: 'skills',
-    title: 'SKILLS',
-    image: '/images/other/skills.webp',
-
-    src: `/skills`,
-    text: "Explore my skills"
-
+    key: "skills",
+    title: "Skills",
+    image: "/images/other/skills.webp",
+    src: "/skills",
+    text: "Explore my technical skills",
   },
   {
-    key: 'projects',
-    title: 'Projects',
-    image: '/images/other/projects.jpg',
-    src: `/projects`,
-    text: "Explore my works and projects"
-
+    key: "projects",
+    title: "Projects",
+    image: "/images/other/projects.jpg",
+    src: "/projects",
+    text: "Explore my projects",
   },
 ];
 
