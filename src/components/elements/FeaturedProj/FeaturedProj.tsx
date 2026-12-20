@@ -270,7 +270,7 @@ const projects: Project[] = [
             "A full-stack business application featuring configurable forms, proposal submissions, authentication, and document-generation workflows.",
         stack: ["React", "Dynamic Forms", "PDF Generation"],
         visual: "proposal",
-        href: "/works",
+        href: "/projects",
     },
     {
         number: "02",
@@ -280,7 +280,7 @@ const projects: Project[] = [
             "An IoT-oriented project exploring location visualization, tracking history, event monitoring, and connected-system data flows.",
         stack: ["IoT", "MQTT / HTTP", "Dashboard"],
         visual: "tracking",
-        href: "/works",
+        href: "/projects",
     },
     {
         number: "03",
@@ -290,7 +290,7 @@ const projects: Project[] = [
             "Web development work involving modern frontend technologies and content management solutions for structured website content.",
         stack: ["Strapi", "Next.js", "Node.js", "APIs"],
         visual: "web",
-        href: "/works",
+        href: "/projects",
     },
 ];
 

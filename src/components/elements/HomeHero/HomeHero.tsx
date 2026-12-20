@@ -310,10 +310,10 @@ export default function HomeHero() {
                         },
                     ].map((item) => (
                         <div key={item.number} className="flex items-start gap-3 sm:gap-4">
-                            <span
+                            {/* <span
                                 aria-hidden="true"
                                 className="mt-1.5 inline-block h-[1.2rem] w-[1.2rem] shrink-0 bg-[#009E60] dark:bg-white [clip-path:polygon(0%_10%,100%_70%,40%_100%,50%_70%)]"
-                            />
+                            /> */}
 
                             <div className="min-w-0 flex-1">
                                 <p className="mb-1 flex flex-wrap items-baseline gap-x-2 font-semibold tracking-wide text-neutral-900 dark:text-white">
@@ -324,6 +324,10 @@ export default function HomeHero() {
                                 </p>
 
                                 <p className="text-sm leading-7 text-neutral-600 dark:text-neutral-400 sm:text-base">
+                                    <span
+                                        aria-hidden="true"
+                                        className="mt-1.5 inline-block h-[1.2rem] w-[1.2rem] shrink-0 bg-[#009E60] dark:bg-white [clip-path:polygon(0%_10%,100%_70%,40%_100%,50%_70%)]"
+                                    />&nbsp;&nbsp;&nbsp;
                                     {item.description}
                                 </p>
                             </div>

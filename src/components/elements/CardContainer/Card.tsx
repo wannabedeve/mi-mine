@@ -13,8 +13,7 @@ const sections = [
     image:
       '/images/other/about.jpg',
     src: `/about`,
-    // component: "About",
-    // content: "content.about.description",
+    note: "Explore Who I AM"
   },
   {
     key: 'experience',
@@ -22,8 +21,8 @@ const sections = [
     image: '/images/other/exp.webp',
 
     src: `/experience`,
-    // component: "Experience",
-    // content: "content.experience.description",
+    note: "Explore my journey"
+
   },
   {
     key: 'skills',
@@ -31,16 +30,16 @@ const sections = [
     image: '/images/other/skills.webp',
 
     src: `/skills`,
-    // component: "Skills",
-    // content: "content.projects.description",
+    note: "Explore my skills"
+
   },
   {
     key: 'projects',
     title: 'Projects',
     image: '/images/other/projects.jpg',
     src: `/projects`,
-    // component: "Projects",
-    // content: "content.projects.description",
+    note: "Explore my works and projects"
+
   },
 ];
 
@@ -52,7 +51,7 @@ export type SectionData = {
   title: string;
   image: string;
   src: string;
-  // content: string;
+  note: string;
 };
 
 
@@ -70,6 +69,7 @@ const SelectiveFocus = () => {
           link={section.src}
           title={section.title}
           src={section.src}
+          note={section.note}
         />
       ))}
     </div>

@@ -80,6 +80,7 @@
 
 import { ArrowRight } from "lucide-react";
 import "./home-links.scss";
+import Link from "next/link";
 
 // type ExploreCTAProps = {
 //     link: string;
@@ -104,20 +105,31 @@ import "./home-links.scss";
 //         </div>
 //     );
 // }
-export default function HomeLinks() {
+type HomeLinksProps = {
+    text: string;
+    href: string;
+};
+export default function HomeLinks({ text, href }: HomeLinksProps) {
     return (
         <>
 
-            <button className="explore">
-                Explore
-                <span className="icon-right"></span>
-                <span className="icon-right after"></span>
-            </button>
+            <Link href={href}>
+                <button className="explore">
+                    Explore
+                    <span className="icon-right"></span>
+                    <span className="icon-right after"></span>
+                </button>
+            </Link>
+            <br /><br />
+            <span className="text-amber-100">
 
+                {text}
+            </span>
 
         </>
     )
 }
+
 
 
 

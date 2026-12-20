@@ -55,9 +55,10 @@ type Props = {
   link: string;
   title: string;
   src: string;
+  note: string;
 };
 
-export const SelectiveFocusSection = ({ image, link, title, src }: Props) => {
+export const SelectiveFocusSection = ({ image, link, title, src, note }: Props) => {
   const sectionRef = useRef<HTMLDivElement | null>(null);
 
   useSelectiveFocusGsap(sectionRef, true);
@@ -77,8 +78,11 @@ export const SelectiveFocusSection = ({ image, link, title, src }: Props) => {
 
           </h2>
           <div className="home-btn">
-            ,klbnn;k <br />
-            <HomeLinks link={link} />
+            {/* <HomeLinks link={link} /> */}
+
+            <HomeLinks text={note} href={link} />
+
+
           </div>
           <h2 className="outline-text">
             {title}
