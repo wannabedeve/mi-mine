@@ -107,13 +107,13 @@ import Link from "next/link";
 // }
 type HomeLinksProps = {
     text: string;
-    href: string;
+    link: string;
 };
-export default function HomeLinks({ text, href }: HomeLinksProps) {
+export default function HomeLinks({ text, link }: HomeLinksProps) {
     return (
         <>
 
-            <Link href={href}>
+            <Link href={link}>
                 <button className="explore">
                     Explore
                     <span className="icon-right"></span>

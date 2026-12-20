@@ -80,7 +80,7 @@ export const SelectiveFocusSection = ({ image, link, title, src, note }: Props) 
           <div className="home-btn">
             {/* <HomeLinks link={link} /> */}
 
-            <HomeLinks text={note} href={link} />
+            <HomeLinks text={note} link={src} />
 
 
           </div>
