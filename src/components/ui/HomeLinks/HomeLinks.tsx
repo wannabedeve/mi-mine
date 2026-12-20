@@ -133,6 +133,8 @@ export default function HomeLinks({ text, link }: HomeLinksProps) {
 
 
 
+
+
 // {/* <div className='btn-nav'> */}
 // <a href={link} className='btn-nav'>
 //     <button type="button" title={`${link}`} className='home-links-button'>
