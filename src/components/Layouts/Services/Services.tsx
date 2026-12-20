@@ -120,190 +120,620 @@
 //     );
 // }
 
-'use client';
 
-import { Fragment } from 'react';
+// import { Fragment } from 'react';
 // import Header from '../ui/Header/Header';
-import './services.scss';
-import Line from '@/components/ui/Line/Line';
+// import './services.scss';
 // import Marker from '../Marker/Marker';
 
-const headlines: string[] = [
-    'Explore our world',
-    'View all its beauty',
-    'Take lots of photos',
-    'Each one of them pretty',
+// const headlines: string[] = [
+//     'Explore our world',
+//     'View all its beauty',
+//     'Take lots of photos',
+//     'Each one of them pretty',
+// ];
+
+// export default function Services() {
+//     return (
+//         <>
+//             {/* <Header
+//                 textPage="About"
+//                 textHead="A Software-Oriented Approach to IoT Integration and Web Development"
+
+//             /> */}
+
+
+//             {/* HERO SECTION */}
+//             <section
+//                 className={'service-hero service-hero--1'}
+//             >
+//                 <div className="service-hero-inner">
+//                     <figure
+//                         className="service-figure"
+//                         aria-hidden="true"
+//                     />
+
+//                     <h2 className="service-hero__title">
+//                         About Me
+//                     </h2>
+//                 </div>
+//             </section>
+
+//             {/* CONTENT SECTION */}
+//             <section className="service-content">
+//                 <article className="service-content__inner">
+//                     <h1 className="service-content__title">
+//                         A software developer with a systems-oriented background.
+//                     </h1>
+
+//                     <h3 className="service-content__author">
+//                         Khaled Al-Kharashi
+//                     </h3>
+
+//                     {/* Keep your existing paragraphs and blockquotes here */}
+//                     <p>
+//                         I'm Khaled AlKharashi, a software developer with a professional background in full-stack web development and telecommunications network support, complemented by experience in electronics troubleshooting and hands-on IoT application development training.
+//                     </p>
+
+//                     <p>
+//                         My work and learning interests sit at the intersection of software, data, devices, and networks. I enjoy understanding how applications work beyond the user interface—from backend logic and data persistence to APIs, connectivity, and system behavior.
+//                     </p>
+//                     <blockquote className="service-blockquote">
+//                         completed intensive training through Egypt's Information Technology Institute (ITI) in Internet of Things Applications Development, covering web technologies, IoT platforms, messaging, telemetry, and cloud-related data services.
+//                     </blockquote>
+
+
+
+//                 </article>
+//             </section>
+//             {/* HERO SECTION */}
+//             <section
+//                 className={'service-hero service-hero--1'}
+//             >
+//                 <div className="service-hero-inner">
+//                     <figure
+//                         className="service-figure"
+//                         aria-hidden="true"
+//                     />
+
+//                     <h2 className="service-hero__title">
+//                         What I Work On
+//                     </h2>
+//                 </div>
+//             </section>
+
+//             {/* CONTENT SECTION */}
+//             <section className="service-content">
+//                 <article className="service-content__inner">
+//                     <h1 className="service-content__title">
+//                         What I Work On
+//                     </h1>
+
+//                     <h3 className="service-content__author">
+//                         Khaled Al-Kharashi
+//                     </h3>
+
+//                     {/* Keep your existing paragraphs and blockquotes here */}
+//                     <blockquote className="service-blockquote">
+//                         Full-Stack Development
+//                     </blockquote>
+//                     <p>
+//                         Building web interfaces, backend services, APIs, database-driven applications, and content management solutions.
+//                     </p>
+//                     <blockquote className="service-blockquote">
+//                         IoT & Systems Integration
+//                     </blockquote>
+//                     <p>
+//                         Exploring device-to-platform communication, MQTT-based messaging, telemetry, dashboards, and connected applications.
+//                     </p>
+//                     <blockquote className="service-blockquote">
+//                         Networking & Technical Troubleshooting
+//                     </blockquote>
+//                     <p>
+//                         Applying my background in network support, connectivity troubleshooting, and electronics repair to understand problems across hardware and software boundaries.
+//                     </p>
+
+//                 </article>
+//             </section>
+//             {/* HERO SECTION */}
+//             <section
+//                 className={'service-hero service-hero--1'}
+//             >
+//                 <div className="service-hero-inner">
+//                     <figure
+//                         className="service-figure"
+//                         aria-hidden="true"
+//                     />
+
+//                     <h2 className="service-hero__title">
+//                         My Professional Approach
+//                     </h2>
+//                 </div>
+//             </section>
+
+//             {/* CONTENT SECTION */}
+//             <section className="service-content">
+//                 <article className="service-content__inner">
+//                     <h1 className="service-content__title">
+//                         My Professional Approach
+//                     </h1>
+
+//                     <h3 className="service-content__author">
+//                         Khaled Al-Kharashi
+//                     </h3>
+
+//                     {/* Keep your existing paragraphs and blockquotes here */}
+//                     <p>
+//                         I value practical problem-solving, maintainable code, clear technical documentation, and continuous learning. I aim to build solutions that are understandable, useful, and aligned with real requirements.
+//                     </p>
+
+
+
+//                 </article>
+//                 <br />
+//                 <br />
+//                 <br />
+//                 <br />
+//                 <br />
+//                 <Line />
+//                 <br />
+//                 <br />
+//                 <br />
+//                 <br />
+//                 <br />
+//                 <article className="service-content__inner">
+//                     <h1 className="service-content__title">
+//                         Current Direction
+//                     </h1>
+
+//                     <br />
+
+//                     {/* Keep your existing paragraphs and blockquotes here */}
+//                     <p>
+//                         My goal is to continue developing as a software engineer while growing toward IoT engineering and systems integration, combining application development with networking and connected technologies.
+//                     </p>
+
+
+//                 </article>
+//             </section>
+
+
+
+//         </>
+//     );
+// }
+
+'use client';
+import Line from '@/components/ui/Line/Line';
+import './services.scss';
+
+const journey = [
+    {
+        period: "2016–2020",
+        category: "PROFESSIONAL EXPERIENCE",
+        title: "Electronics & Hardware Troubleshooting",
+        description:
+            "My early experience as an Electronics Technician developed my approach to systematic diagnosis, fault isolation, electronic components, circuit troubleshooting, and diagnostic instruments.",
+    },
+    {
+        period: "2022–2024",
+        category: "PROFESSIONAL EXPERIENCE",
+        title: "Telecommunications & Network Support",
+        description:
+            "Working in telecommunications support strengthened my understanding of network connectivity, router configuration, TCP/IP, DHCP, VLANs, NAT, PPPoE, incident handling, and service-level requirements.",
+    },
+    {
+        period: "2024–2026",
+        category: "PROFESSIONAL EXPERIENCE",
+        title: "Full-Stack Web Development",
+        description:
+            "My role in a UAE tax consultancy environment focused on web application development, frontend interfaces, backend services, APIs, database integration, and digital business workflows.",
+    },
+    {
+        period: "ITI TRAINING",
+        category: "TECHNICAL TRAINING & PROJECT WORK",
+        title: "IoT Applications Development",
+        description:
+            "Through ITI's Internet of Things Applications Development training, I explored connected systems, device communication, IoT platforms, telemetry, and the integration of software with hardware and network infrastructure.",
+    },
 ];
+
+const focusAreas = [
+    {
+        number: "01",
+        title: "Full-Stack Web Development",
+        description:
+            "Developing responsive web interfaces, backend services, REST APIs, and database-driven applications using modern JavaScript and TypeScript technologies.",
+    },
+    {
+        number: "02",
+        title: "IoT Applications & Systems Integration",
+        description:
+            "Exploring connected-device applications, MQTT/HTTP communication, telemetry, device monitoring, and software integration with IoT platforms.",
+    },
+    {
+        number: "03",
+        title: "Networking & Infrastructure",
+        description:
+            "Applying networking, Linux, telecommunications, and troubleshooting knowledge to investigate connectivity issues and understand integrated systems.",
+    },
+];
+
+const principles = [
+    {
+        number: "01",
+        title: "Understand the Problem First",
+        description:
+            "Clarify requirements, system behavior, and the underlying technical problem before selecting an implementation.",
+    },
+    {
+        number: "02",
+        title: "Connect the Layers",
+        description:
+            "Understand how interfaces, backend services, databases, APIs, and network communication work together.",
+    },
+    {
+        number: "03",
+        title: "Troubleshoot Methodically",
+        description:
+            "Use structured investigation, testing, and verification to identify faults and evaluate solutions.",
+    },
+    {
+        number: "04",
+        title: "Build for Maintainability",
+        description:
+            "Prioritize readable code, reusable components, clear application structure, and practical documentation.",
+    },
+];
+
+const interests = [
+    "Full-Stack Web Application Development",
+    "Backend Engineering & REST API Integration",
+    "IoT Applications & Connected Systems",
+    "MQTT/HTTP Communication & Device Telemetry",
+    "Linux, Networking & Technical Troubleshooting",
+    "Software Integration & Application Support",
+];
+
+function SectionHero({ title }: { title: string }) {
+    return (
+        <section className="service-hero service-hero--1">
+            <div className="service-hero-inner">
+                <figure
+                    className="service-figure"
+                    aria-hidden="true"
+                />
+                <h2 className="service-hero__title">{title}</h2>
+            </div>
+        </section>
+    );
+}
+
+function ArrowList({
+    items,
+}: {
+    items: string[];
+}) {
+    return (
+        <ul className="mt-6 space-y-4">
+            {items.map((item) => (
+                <li
+                    key={item}
+                    className="flex items-start gap-3 text-sm leading-7 text-neutral-600 dark:text-neutral-300 sm:text-base"
+                >
+                    <span
+                        aria-hidden="true"
+                        className="inline-block h-[1.2rem] w-[1.2rem] shrink-0 bg-[#9A783B] dark:bg-[#D4AF69] [clip-path:polygon(0%_10%,100%_70%,40%_100%,50%_70%)]"
+                    />
+                    <span>{item}</span>
+                </li>
+            ))}
+        </ul>
+    );
+}
 
 export default function Services() {
     return (
-        <>
-            {/* <Header
-                textPage="About"
-                textHead="A Software-Oriented Approach to IoT Integration and Web Development"
+        <main className="about-page">
+            {/* HERO 01 — INTRODUCTION */}
+            <SectionHero title="About Me" />
 
-            /> */}
-
-
-            {/* HERO SECTION */}
+            {/* CONTENT 01 — INTRODUCTION */}
             <section
-                className={'service-hero service-hero--1'}
+                id="about"
+                className="service-content about-content"
+                aria-labelledby="about-title"
             >
-                <div className="service-hero-inner">
-                    <figure
-                        className="service-figure"
-                        aria-hidden="true"
-                    />
-
-                    <h2 className="service-hero__title">
-                        About Me
-                    </h2>
-                </div>
-            </section>
-
-            {/* CONTENT SECTION */}
-            <section className="service-content">
                 <article className="service-content__inner">
-                    <h1 className="service-content__title">
-                        Connecting Software, Devices, and Networks
+                    <p className="about-eyebrow">
+                        SOFTWARE · NETWORKS · CONNECTED SYSTEMS
+                    </p>
+
+                    <h1
+                        id="about-title"
+                        className="service-content__title"
+                    >
+                        A software developer with a{" "}
+                        <span className="about-highlight">
+                            systems-oriented
+                        </span>{" "}
+                        background.
                     </h1>
 
                     <h3 className="service-content__author">
                         Khaled Al-Kharashi
                     </h3>
 
-                    {/* Keep your existing paragraphs and blockquotes here */}
-                    <p>
-                        I'm a software developer with professional experience in full-stack web development and an earlier background in network support and electronics troubleshooting. My technical interests span application development, backend services, databases, networking, and the integration of connected systems.
-                    </p>
+                    <div className="about-prose">
+                        <p>
+                            I'm Khaled AlKharashi, a software developer with
+                            professional experience in full-stack web
+                            development and telecommunications network
+                            support, complemented by experience in electronics
+                            troubleshooting and hands-on IoT application
+                            development training.
+                        </p>
 
-                    <p>
-                        My career has developed across different areas of technology. Working with electronics strengthened my hardware troubleshooting foundation. Network support developed my understanding of connectivity, infrastructure, and technical problem-solving. Full-stack development expanded my experience in building web applications and working across frontend and backend technologies.
-                    </p>
+                        <p>
+                            My work and learning interests sit at the
+                            intersection of software, data, devices, and
+                            networks. I enjoy understanding how applications
+                            work beyond the user interface—from backend logic
+                            and data persistence to APIs, connectivity, and
+                            system behavior.
+                        </p>
+                    </div>
+
                     <blockquote className="service-blockquote">
-                        I also completed intensive training through Egypt's Information Technology Institute (ITI) in Internet of Things Applications Development, covering web technologies, IoT platforms, messaging, telemetry, and cloud-related data services.
+                        I approach software as part of a wider system,
+                        considering how applications, data, connectivity, and
+                        devices interact to solve practical technical
+                        problems.
                     </blockquote>
 
-                    <p>
-                        Today, I'm focused on bringing these areas together through practical software projects and connected-system solutions.
-                    </p>
+                    <blockquote className="service-blockquote">
+                        completed intensive training through Egypt's Information Technology Institute (ITI)
+                        in Internet of Things Applications Development, covering web technologies, IoT platforms,
+                        messaging, telemetry, and cloud-related data services.
+                    </blockquote>
+
 
                 </article>
             </section>
-            {/* HERO SECTION */}
+
+            {/* HERO 02 — TECHNICAL JOURNEY */}
+            <SectionHero title="My Technical Journey" />
+
+            {/* CONTENT 02 — EXPERIENCE TIMELINE */}
             <section
-                className={'service-hero service-hero--1'}
+                id="experience"
+                className="service-content about-content"
+                aria-labelledby="journey-title"
             >
-                <div className="service-hero-inner">
-                    <figure
-                        className="service-figure"
-                        aria-hidden="true"
-                    />
-
-                    <h2 className="service-hero__title">
-                        What I Work On
-                    </h2>
-                </div>
-            </section>
-
-            {/* CONTENT SECTION */}
-            <section className="service-content">
                 <article className="service-content__inner">
-                    <h1 className="service-content__title">
-                        What I Work On
-                    </h1>
-
-                    <h3 className="service-content__author">
-                        Khaled Al-Kharashi
-                    </h3>
-
-                    {/* Keep your existing paragraphs and blockquotes here */}
-                    <blockquote className="service-blockquote">
-                        Full-Stack Development
-                    </blockquote>
-                    <p>
-                        Building web interfaces, backend services, APIs, database-driven applications, and content management solutions.
-                    </p>
-                    <blockquote className="service-blockquote">
-                        IoT & Systems Integration
-                    </blockquote>
-                    <p>
-                        Exploring device-to-platform communication, MQTT-based messaging, telemetry, dashboards, and connected applications.
-                    </p>
-                    <blockquote className="service-blockquote">
-                        Networking & Technical Troubleshooting
-                    </blockquote>
-                    <p>
-                        Applying my background in network support, connectivity troubleshooting, and electronics repair to understand problems across hardware and software boundaries.
+                    <p className="about-eyebrow">
+                        EXPERIENCE & TECHNICAL DEVELOPMENT
                     </p>
 
+                    <h2
+                        id="journey-title"
+                        className="service-content__title"
+                    >
+                        From hardware to software.
+                    </h2>
+
+                    <p className="about-intro">
+                        Each stage of my technical journey has added a
+                        different perspective to how I understand, develop,
+                        and troubleshoot systems.
+                    </p>
+
+                    <div className="about-timeline">
+                        {journey.map((item) => (
+                            <article
+                                key={item.title}
+                                className="about-timeline__item"
+                            >
+                                <span
+                                    className="about-timeline__marker"
+                                    aria-hidden="true"
+                                />
+
+                                <p className="about-timeline__period">
+                                    {item.period}
+                                </p>
+
+                                <p className="about-timeline__category">
+                                    {item.category}
+                                </p>
+
+                                <h3 className="about-subtitle">
+                                    {item.title}
+                                </h3>
+
+                                <p className="about-description">
+                                    {item.description}
+                                </p>
+                            </article>
+                        ))}
+                    </div>
                 </article>
             </section>
-            {/* HERO SECTION */}
+
+            {/* HERO 03 — TECHNICAL FOCUS */}
+            <SectionHero title="What I Work On" />
+
+            {/* CONTENT 03 — FOCUS AREAS */}
             <section
-                className={'service-hero service-hero--1'}
+                id="skills"
+                className="service-content about-content"
+                aria-labelledby="focus-title"
             >
-                <div className="service-hero-inner">
-                    <figure
-                        className="service-figure"
-                        aria-hidden="true"
-                    />
+                <article className="service-content__inner">
+                    <p className="about-eyebrow">
+                        CORE TECHNICAL FOCUS
+                    </p>
 
-                    <h2 className="service-hero__title">
-                        My Professional Approach
+                    <h2
+                        id="focus-title"
+                        className="service-content__title"
+                    >
+                        Software, connectivity, and integration.
                     </h2>
-                </div>
-            </section>
 
-            {/* CONTENT SECTION */}
-            <section className="service-content">
-                <article className="service-content__inner">
-                    <h1 className="service-content__title">
-                        My Professional Approach
-                    </h1>
-
-                    <h3 className="service-content__author">
-                        Khaled Al-Kharashi
-                    </h3>
-
-                    {/* Keep your existing paragraphs and blockquotes here */}
-                    <p>
-                        I value practical problem-solving, maintainable code, clear technical documentation, and continuous learning. I aim to build solutions that are understandable, useful, and aligned with real requirements.
+                    <p className="about-intro">
+                        My main areas of focus combine application
+                        development with practical knowledge of networking
+                        and connected systems.
                     </p>
 
+                    <div className="about-focus-list">
+                        {focusAreas.map((item) => (
+                            <article
+                                key={item.number}
+                                className="about-focus-item"
+                            >
+                                <span
+                                    className="about-focus-item__number"
+                                    aria-hidden="true"
+                                >
+                                    {item.number}
+                                </span>
 
+                                <div className="min-w-0">
+                                    <h3 className="about-subtitle">
+                                        {item.title}
+                                    </h3>
 
-                </article>
-                <br />
-                <br />
-                <br />
-                <br />
-                <br />
-                <Line />
-                <br />
-                <br />
-                <br />
-                <br />
-                <br />
-                <article className="service-content__inner">
-                    <h1 className="service-content__title">
-                        Current Direction
-                    </h1>
+                                    <p className="about-description">
+                                        {item.description}
+                                    </p>
+                                </div>
+                            </article>
+                        ))}
+                    </div>
 
-                    <br />
+                    <div className="about-interests">
+                        <h3 className="about-subtitle">
+                            Areas of Interest
+                        </h3>
 
-                    {/* Keep your existing paragraphs and blockquotes here */}
-                    <p>
-                        My goal is to continue developing as a software engineer while growing toward IoT engineering and systems integration, combining application development with networking and connected technologies.
-                    </p>
-
-
+                        <ArrowList items={interests} />
+                    </div>
                 </article>
             </section>
 
+            {/* HERO 04 — PROFESSIONAL APPROACH */}
+            <SectionHero title="My Professional Approach" />
 
+            {/* CONTENT 04 — PRINCIPLES & OBJECTIVE */}
+            <section
+                id="approach"
+                className="service-content about-content"
+                aria-labelledby="approach-title"
+            >
+                <article className="service-content__inner">
+                    <p className="about-eyebrow">
+                        ENGINEERING PRINCIPLES
+                    </p>
 
-        </>
+                    <h2
+                        id="approach-title"
+                        className="service-content__title"
+                    >
+                        How I approach technical problems.
+                    </h2>
+
+                    <div className="about-principles">
+                        {principles.map((item) => (
+                            <article
+                                key={item.number}
+                                className="about-principle"
+                            >
+                                <span className="about-principle__number">
+                                    {item.number}
+                                </span>
+
+                                <div>
+                                    <h3 className="about-subtitle">
+                                        {item.title}
+                                    </h3>
+
+                                    <p className="about-description">
+                                        {item.description}
+                                    </p>
+                                </div>
+                            </article>
+                        ))}
+                    </div>
+
+                    <div className="about-divider">
+                        <Line />
+                    </div>
+
+                    <div
+                        id="direction"
+                        className="about-objective"
+                    >
+                        <p className="about-eyebrow">
+                            CURRENT DIRECTION
+                        </p>
+
+                        <h2 className="service-content__title">
+                            Building toward connected solutions.
+                        </h2>
+
+                        <div className="about-prose">
+                            <p>
+                                I'm seeking opportunities where I can apply
+                                my software development experience, build on
+                                my networking and electronics background, and
+                                continue developing practical expertise in
+                                IoT applications and systems integration.
+                            </p>
+
+                            <p>
+                                I'm particularly interested in roles that
+                                combine application development, backend
+                                services, device connectivity, data handling,
+                                and technical problem-solving.
+                            </p>
+                        </div>
+
+                        <nav
+                            aria-label="About page actions"
+                            className="about-actions"
+                        >
+                            <a
+                                href="#skills"
+                                className="about-button about-button--primary"
+                            >
+                                Explore My Skills
+                                <span aria-hidden="true">↗</span>
+                            </a>
+
+                            <a
+                                href="/cv.pdf"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="about-button about-button--secondary"
+                            >
+                                View My CV
+                                <span aria-hidden="true">↗</span>
+                            </a>
+
+                            <a
+                                href="#contact"
+                                className="about-button about-button--text"
+                            >
+                                Contact Me
+                                <span aria-hidden="true">→</span>
+                            </a>
+                        </nav>
+                    </div>
+                </article>
+            </section>
+        </main>
     );
 }
 

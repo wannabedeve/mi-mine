@@ -17,15 +17,15 @@ export default function SkillsPage() {
         <>
 
 
-            <div className='sk-body mt-96'>
+            <div className='sk-body mt-64'>
                 <div className='my-52 ml-7'>
 
                     <SectionHeading
                         number="01"
-                        eyebrow="SELECTED WORK"
-                        title=" Explore applications and technical "
-                        highlight="projects."
-                        description="demonstrating my work across software development and connected systems."
+                        eyebrow="SKILLS PAGE"
+                        title=" Technical Skills & Engineering "
+                        highlight="Focus."
+                        description="My technical background spans full-stack web development, backend integration, databases, IoT application concepts, networking, and troubleshooting. The categories below reflect the technologies and disciplines relevant to my professional experience, training, and project work."
                         align="left"
                     />
 
@@ -58,7 +58,7 @@ export default function SkillsPage() {
 
                     <section className="scroll-section s1">
                         <p className="focus-text">
-                            Full-Stack Development
+                            01. Full-Stack Web Development
                         </p>
                         <br />
                         <br />
@@ -69,147 +69,72 @@ export default function SkillsPage() {
                         <br />
 
                         <p className="description">
-                            <span className="text-2xl font-bold text-amber-100">
-                                Frontend
-                            </span>
-                            <br />
-                            React, Next.js, TypeScript, JavaScript, HTML5 and CSS3, Responsive Web Design.
-                            <br /> <br />
-                            CMS-driven websites (Payload, Strapi, custom).
-                            <br />
-                            <br />
-                            {/* - Foundation of: AWS, Azure, Git, GitHub, GitLab, Docker, CI/CD pipelines, Virtualization and Agile Methodology.
-                            <br />
-                            <br />
-                            Web Servers Apache, Nginx, IIS, and cloud-based serverless architectures.
-                            <br />
-                            <br /> */}
-                            <span className="text-2xl font-bold text-amber-100">
-                                Backend
-                            </span> <br />
-                            Node.js, Express.js, NestJS, REST API Development, Authentication and Authorization, Role-Based Access Control (RBAC).
-                            <br />
-
+                            JavaScript, TypeScript, React.js, Next.js, Redux Toolkit, HTML5 and CSS3, Responsive web development,
+                            Reusable UI components, Node.js, Express.js, NestJS, RESTful API development, Application debugging
                         </p>
                     </section>
 
                     <section className="scroll-section s2 mt-32">
                         <p className="focus-text">
-                            Additional Framework Exposure
+                            02. Backend Development & Data
                         </p>
                         <p className="description">
-                            <span className="text-2xl font-bold text-amber-100">
-                                Angular, .NET Core / C#, PHP / Laravel, Python.
-                            </span> <br />
-                            {/* (ISP-level) logical/physical, voice/data faults troubleshooting.
-                            <br /> <br />
-                            VOIP/Unified Communications System implementations.
-                            <br /> <br />
-                            <span className="text-2xl font-bold text-amber-100">
-                                VoIP Support:
-                            </span> <br />
-                            SIP configuration, softphone setup, basic Asterisk/Traditional PBX, Landlines knowledge, QoS troubleshooting.
-                            <br /> <br />
-                            Protocols & Concepts: LAN/WAN, TCP/IP, DHCP, DNS, NAT, Routing and Switching, VLANs, VPNs.
- */}
+                            REST API design and integration, MongoDB, PostgreSQL, MySQL, SQL Server,
+                            Prisma, TypeORM, Mongoose, JWT authentication, OAuth fundamentals,
+                            Role-based access control, Data modeling, API testing with Postman
 
                         </p>
                     </section>
 
                     <section className="scroll-section s3 mt-32">
                         <p className="focus-text">
-                            Databases & Data Management
+                            03. IoT Applications & Connected Systems
                         </p>
-                        <br />
-                        <br />
-                        <p>
-                            I work with relational and document-oriented databases to support application data, business workflows, and backend services.
-                        </p>
-                        <br />
-                        <br />
+
                         <p className="description">
-                            {/* Node.js, Express, NestJS
-                            <br />
-                            REST API design & system integrations
-                            <br />
-                            Authentication & Authorization (JWT, OAuth, RBAC)
-                            <br />
-                            Error handling, logging, and validation */}
-                            MongoDB, MySQL, PostgreSQL, Microsoft SQL Server, Prisma, TypeORM, Mongoose.
+                            Internet of Things application development, MQTT and HTTP communication,
+                            Device telemetry concepts, Sensor and device integration, IoT dashboards and monitoring concepts
+                            Arduino, PIC16F87XA, Embedded C / MikroC, FreeRTOS exposure, IoT platform exposure: ThingsBoard,
+                            ThingWorx, and Master of Things, Exposure to AWS IoT and Azure IoT Hub,
+                            IoT data processing and cloud-service concepts
                         </p>
                     </section>
 
                     <section className="scroll-section s4 mt-32">
                         <p className="focus-text">
-                            IoT & Connected Systems
+                            04. Networking, Linux & Telecommunications
                         </p>
-                        <br />
-                        <br />
-                        <p>
-                            My IoT background combines intensive technical training with hands-on project work involving connected devices, communication protocols, platforms, and data processing.
-                        </p>
-                        <br />
-                        <br />
+
                         <p className="description">
-                            {/* MongoDB, PostgreSQL, MySQL
-                            <br />
-                            Prisma, TypeORM, Mongoose
-                            <br />
-                            Schema design, indexing, query optimization */}
-                            <ul>
-                                <li>MQTT and HTTP Communication.</li>
-                                <li>IoT Telemetry and Device Data.</li>
-                                <li>Arduino and Microcontroller-Based Projects.</li>
-                                <li>IoT Platform Integration.</li>
-                                <li>AWS IoT and Azure IoT Hub familiarity.</li>
-                                <li>Google Cloud data services exposure.</li>
-                                <li>LoRaWAN and Sigfox concepts.</li>
-                            </ul>
+                            TCP/IP, DHCP, VLANs, NAT, PPPoE, Router configuration and troubleshooting
+                            Network connectivity diagnosis, Linux Administation, Bash scripting fundamentals,
+                            VoIP and SIP concepts, Asterisk, FreePBX, Yeastar, Technical incident handling
+                            Service-level and performance requirements
                         </p>
                     </section>
 
                     <section className="scroll-section s5 mt-32">
                         <p className="focus-text">
-                            Networking & Infrastructure
+                            05. Electronics & Embedded Foundations
                         </p>
                         <p className="description">
-                            TCP/IP Networking
-
-                            DHCP, VLANs, NAT, and PPPoE.
-                            <br />
-                            Router Configuration and Troubleshooting.
-                            <br />
-                            Network Incident Documentation.
-                            <br />
-                            SLA and Escalation Workflows.
-                            <br />
-                            VoIP Fundamentals and PBX Platforms.
-                            <br />
-                            Linux Fundamentals.
+                            Electronic device troubleshooting, Analog and digital circuit fundamentals
+                            AC/DC circuit fundamentals, Electronic component diagnosis,
+                            Soldering and component replacement, SMD component familiarity
+                            Multimeters and oscilloscopes, Circuit schematic interpretation
+                            Microcontroller-based project work
                         </p>
                     </section>
 
                     <section className="scroll-section s6">
                         <p className="focus-text">
-                            Development Tools & Practices
+                            06. Development Tools & Practices
                         </p>
 
                         <p className="description">
-                            Git and GitHub.
-                            <br />
-                            Postman API Testing.
-                            <br />
-                            Jest Fundamentals.
-                            <br />
-                            Thired party, Cloudinary Integration.
-                            <br />
-                            Apache Web Server.
-                            <br />
-                            Docker Fundamentals.
-                            <br />
-                            CI/CD Fundamentals.
-                            <br />
-                            Technical Documentation.
+                            Git and version control, Postman, Jest fundamentals
+                            Functional debugging and testing, Environment configuration, Application deployment fundamentals
+                            Code organization and maintainability, Technical documentation, Independent problem-solving
                         </p>
                     </section>
 
@@ -237,6 +162,82 @@ export default function SkillsPage() {
                 </div>
 
             </div>
+            <section className="about-strengths mx-9" aria-labelledby="strengths-title">
+                <div className="about-strengths__header">
+                    <span className="about-strengths__eyebrow">
+                        PROFESSIONAL PROFILE
+                    </span>
+
+                    <h2 id="strengths-title" className="about-strengths__title">
+                        My core <span>strengths</span>
+                    </h2>
+
+                    <p className="about-strengths__intro">
+                        A practical combination of application development,
+                        systems understanding, and structured problem-solving.
+                    </p>
+                </div>
+
+                <div className="about-strengths__grid">
+                    <article className="about-strength">
+                        <span className="about-strength__number">01</span>
+                        <div>
+                            <h3>Application Development</h3>
+                            <p>
+                                Building user interfaces and working across backend
+                                functionality, APIs, and data persistence.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article className="about-strength">
+                        <span className="about-strength__number">02</span>
+                        <div>
+                            <h3>Systems Thinking</h3>
+                            <p>
+                                Understanding the relationships between software,
+                                databases, devices, and network infrastructure.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article className="about-strength">
+                        <span className="about-strength__number">03</span>
+                        <div>
+                            <h3>Technical Troubleshooting</h3>
+                            <p>
+                                Applying a structured approach to diagnosing
+                                software, network, and electronics issues.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article className="about-strength">
+                        <span className="about-strength__number">04</span>
+                        <div>
+                            <h3>Continuous Learning</h3>
+                            <p>
+                                Extending an established software development
+                                foundation toward connected systems and IoT integration.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+
+                <aside className="about-strengths__note">
+                    <span className="about-strengths__note-label">
+                        SKILLS NOTE
+                    </span>
+                    <p>
+                        Retain only technologies you have personally used or can
+                        confidently explain. Distinguish hands-on implementation
+                        from introductory knowledge and platform exposure.
+                    </p>
+                </aside>
+            </section>
+
+
+
         </>
     )
 }

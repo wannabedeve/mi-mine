@@ -77,7 +77,7 @@ export const SelectiveFocusSection = ({ image, link, title, src }: Props) => {
 
           </h2>
           <div className="home-btn">
-
+            ,klbnn;k <br />
             <HomeLinks link={link} />
           </div>
           <h2 className="outline-text">

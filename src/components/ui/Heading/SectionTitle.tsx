@@ -14,7 +14,7 @@ const SectionTitle = ({
     // motion
     return (
         <div
-            className="text-wo twelve relative overflow-hidden"
+            className="text-shea relative overflow-hidden"
             ref={ref}
         >
             <h1>

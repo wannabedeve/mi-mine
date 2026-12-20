@@ -407,7 +407,7 @@ export default function ContactMe() {
                     <header className="contact-heading">
                         <span className="contact-eyebrow">
                             <span className="contact-eyebrow__line" />
-                            GET IN TOUCH
+                            Let's Build Something Useful.
                             <span className="contact-eyebrow__line" />
                         </span>
 
@@ -416,9 +416,10 @@ export default function ContactMe() {
                         </h2>
 
                         <p className="contact-description">
-                            Have a project, an opportunity, or an idea to discuss?
-                            Send me a message. I'd be glad to hear from you.
+                            I'm open to relevant opportunities in software development, backend engineering, IoT applications, and systems integration.
                         </p>
+                        <p className="contact-description">
+                            If you have a role, project, or technical challenge that aligns with my background, feel free to get in touch.                        </p>
                     </header>
 
                     <form

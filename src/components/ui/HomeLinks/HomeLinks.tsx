@@ -81,30 +81,43 @@
 import { ArrowRight } from "lucide-react";
 import "./home-links.scss";
 
-type ExploreCTAProps = {
-    link: string;
-    label?: string;
-    className?: string;
-};
+// type ExploreCTAProps = {
+//     link: string;
+//     label?: string;
+//     className?: string;
+// };
 
-export default function ExploreCTA({
-    link,
-    label = "Explore Project",
-    className = "",
-}: ExploreCTAProps) {
+// export default function ExploreCTA({
+//     link,
+//     label = "Explore Project",
+//     className = "",
+// }: ExploreCTAProps) {
+//     return (
+//         <div className={`explore-cta ${className}`.trim()}>
+//             <a href={link} className="explore-cta__link">
+//                 <span className="explore-cta__label">{label}</span>
+
+//                 <span className="explore-cta__icon" aria-hidden="true">
+//                     <ArrowRight size={17} strokeWidth={1.7} />
+//                 </span>
+//             </a>
+//         </div>
+//     );
+// }
+export default function HomeLinks() {
     return (
-        <div className={`explore-cta ${className}`.trim()}>
-            <a href={link} className="explore-cta__link">
-                <span className="explore-cta__label">{label}</span>
+        <>
 
-                <span className="explore-cta__icon" aria-hidden="true">
-                    <ArrowRight size={17} strokeWidth={1.7} />
-                </span>
-            </a>
-        </div>
-    );
+            <button className="explore">
+                Explore
+                <span className="icon-right"></span>
+                <span className="icon-right after"></span>
+            </button>
+
+
+        </>
+    )
 }
-
 
 
 

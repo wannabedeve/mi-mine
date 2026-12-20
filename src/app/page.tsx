@@ -16,14 +16,7 @@ export default function Home() {
       <HomeHero />
       <Arrow />
       {/* <NewHome /> */}
-      <SectionHeading
-        number="01"
-        eyebrow="SELECTED WORK"
-        title=" Explore applications and technical "
-        highlight="projects."
-        description="demonstrating my work across software development and connected systems."
-        align="center"
-      />
+
       <FeaturedProj />
       <Arrow />
 

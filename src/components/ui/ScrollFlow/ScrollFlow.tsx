@@ -151,7 +151,7 @@ const experiences = [
     {
         id: "02",
         years: "+2 YEARS",
-        role: "NETWORK & VoiP SUPPORT ENGINEER",
+        role: "NETWORK & VoiP SUPPORT",
         period: "2020 - 2022",
     },
     {

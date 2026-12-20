@@ -442,22 +442,89 @@ export const projectsList = [
   },
 ];
 
-// Experience
+// // Experience
+// export const sectionsData = [
+//   {
+//     title: "Full-Stack Web Developer",
+//     subTitle: "Tax Consultancy — Dubai, UAE | 2024–2026 · On-site",
+//     descr:
+//       "Worked on web application development in a tax consultancy environment, contributing to frontend interfaces, backend functionality, and database-driven application features.",
+//     content: [
+//       "Developed and maintained web application features using modern JavaScript and TypeScript technologies.",
+//       "Built responsive frontend interfaces and worked on website content management and SEO-related requirements.",
+//       "Implemented application logic and integrated frontend components with backend APIs.",
+//       "Developed REST API functionality and worked with relational and document-oriented databases where required by project architecture.",
+//       "Worked with technologies including React, Next.js, Node.js, NestJS, Express.js, and Redux.",
+//       "Investigated application issues, debugged functionality, and performed development-stage testing.",
+//       "Worked with application configuration, environment variables, and deployment-related tasks.",
+//       "Technical stack across relevant work: JavaScript, TypeScript, React, Redux Toolkit, Next.js, Node.js, NestJS, Express.js, REST APIs, PostgreSQL, MySQL, and MongoDB.",
+//     ],
+//   },
+
+//   {
+//     title: "Freelance & Independent Software Development",
+//     subTitle: "Independent Projects · Project-Based Development",
+//     descr:
+//       "Independent development and experimentation focused on web applications, scripting, debugging, and practical software problem-solving.",
+//     content: [
+//       "Developed and explored small applications and scripts in independent development environments.",
+//       "Tested application behavior, reviewed execution results, and investigated errors during development.",
+//       "Used development and code-assistance tools to investigate implementation issues and improve solutions.",
+//       "Explored scripting, Linux-based development workflows, application debugging, and software testing fundamentals.",
+//       "Technical focus: JavaScript, web development, Bash scripting, Linux fundamentals, debugging, and API integration where applicable.",
+//     ],
+//   },
+
+//   {
+//     title: "Network Support Engineer",
+//     subTitle: "Xceed / Egypt Telecom (WE ISP) — Egypt | 2022–2024 · On-site",
+//     descr:
+//       "Provided technical support in a telecommunications environment, investigating network connectivity issues and supporting voice and data service troubleshooting.",
+//     content: [
+//       "Investigated network connectivity issues and supported the resolution of service-related incidents.",
+//       "Troubleshot logical and physical voice and data connectivity faults.",
+//       "Worked with networking technologies and concepts including TCP/IP, DHCP, VLANs, NAT, and PPPoE.",
+//       "Supported router-related troubleshooting and ISP service investigations.",
+//       "Worked within customer-facing technical support and service-level workflows.",
+//       "Documented incidents and escalations to support investigation and resolution.",
+//       "Worked with CRM and operational support processes in a telecommunications environment.",
+//       "Technical focus: network troubleshooting, connectivity diagnostics, incident handling, and VoIP-related systems exposure.",
+//     ],
+//   },
+
+//   {
+//     title: "Electronics Technician",
+//     subTitle: "Al-Araby Group Authorized Service Centers — Egypt | 2016–2020",
+//     descr:
+//       "Worked in electronics troubleshooting and repair, applying diagnostic procedures to investigate faults in electronic equipment and circuits.",
+//     content: [
+//       "Diagnosed electronic equipment faults and investigated hardware-related problems.",
+//       "Worked with analog and digital circuits, including AC and DC circuit fundamentals.",
+//       "Performed electronic component measurement, soldering, and repair involving through-hole and surface-mount components.",
+//       "Used diagnostic equipment such as multimeters and oscilloscopes.",
+//       "Consulted circuit schematics when investigating component-level and circuit-level faults.",
+//       "Applied systematic troubleshooting methods to identify and isolate electronic faults.",
+//       "Technical focus: electronics diagnostics, circuit troubleshooting, component testing, and repair.",
+//     ],
+//   },
+// ];
+
 export const sectionsData = [
   {
     title: "Full-Stack Web Developer",
-    subTitle: "Tax Consultancy — Dubai, UAE | 2024–2026 · On-site",
+    subTitle:
+      "Tax Consultancy — Dubai, United Arab Emirates | 2024–2026 · On-site",
     descr:
-      "Worked on web application development in a tax consultancy environment, contributing to frontend interfaces, backend functionality, and database-driven application features.",
+      "Worked on web application development in a tax consultancy environment, contributing to application interfaces, backend functionality, database-driven features, and software development workflows.",
     content: [
       "Developed and maintained web application features using modern JavaScript and TypeScript technologies.",
-      "Built responsive frontend interfaces and worked on website content management and SEO-related requirements.",
-      "Implemented application logic and integrated frontend components with backend APIs.",
-      "Developed REST API functionality and worked with relational and document-oriented databases where required by project architecture.",
-      "Worked with technologies including React, Next.js, Node.js, NestJS, Express.js, and Redux.",
-      "Investigated application issues, debugged functionality, and performed development-stage testing.",
-      "Worked with application configuration, environment variables, and deployment-related tasks.",
-      "Technical stack across relevant work: JavaScript, TypeScript, React, Redux Toolkit, Next.js, Node.js, NestJS, Express.js, REST APIs, PostgreSQL, MySQL, and MongoDB.",
+      "Built and refined frontend interfaces using React and related tools.",
+      "Contributed to backend functionality, REST API development, and application data workflows.",
+      "Worked with database technologies including MongoDB and relational databases, depending on project requirements.",
+      "Investigated application issues, debugged functionality, and performed functional checks during development.",
+      "Supported the development of maintainable application components and business-oriented digital solutions.",
+      "Worked with modern web frameworks, content management approaches, and SEO-related requirements where applicable.",
+      "Relevant technologies: JavaScript, TypeScript, React, Next.js, Node.js, NestJS, Express.js, REST APIs, MongoDB, MySQL, and PostgreSQL.",
     ],
   },
 
@@ -465,13 +532,14 @@ export const sectionsData = [
     title: "Freelance & Independent Software Development",
     subTitle: "Independent Projects · Project-Based Development",
     descr:
-      "Independent development and experimentation focused on web applications, scripting, debugging, and practical software problem-solving.",
+      "Alongside professional roles, pursued independent software projects focused on application development, scripting, integration, debugging, and practical software problem-solving.",
     content: [
-      "Developed and explored small applications and scripts in independent development environments.",
-      "Tested application behavior, reviewed execution results, and investigated errors during development.",
-      "Used development and code-assistance tools to investigate implementation issues and improve solutions.",
-      "Explored scripting, Linux-based development workflows, application debugging, and software testing fundamentals.",
-      "Technical focus: JavaScript, web development, Bash scripting, Linux fundamentals, debugging, and API integration where applicable.",
+      "Built and refined web application features through independent and portfolio-based projects.",
+      "Explored backend development, REST API integration, and application architecture.",
+      "Practiced Linux and Bash-based development workflows.",
+      "Tested application functionality and investigated implementation issues during development.",
+      "Used development and code-assistance tools to investigate errors and refine implementation approaches.",
+      "Technical focus: JavaScript, web development, backend development, API integration, Bash scripting, Linux fundamentals, debugging, and software testing fundamentals.",
     ],
   },
 
@@ -479,16 +547,16 @@ export const sectionsData = [
     title: "Network Support Engineer",
     subTitle: "Xceed / Egypt Telecom (WE ISP) — Egypt | 2022–2024 · On-site",
     descr:
-      "Provided technical support in a telecommunications environment, investigating network connectivity issues and supporting voice and data service troubleshooting.",
+      "Provided technical support in a telecommunications environment, investigating connectivity issues and helping resolve network and voice and data service problems.",
     content: [
-      "Investigated network connectivity issues and supported the resolution of service-related incidents.",
-      "Troubleshot logical and physical voice and data connectivity faults.",
-      "Worked with networking technologies and concepts including TCP/IP, DHCP, VLANs, NAT, and PPPoE.",
-      "Supported router-related troubleshooting and ISP service investigations.",
-      "Worked within customer-facing technical support and service-level workflows.",
-      "Documented incidents and escalations to support investigation and resolution.",
+      "Investigated voice and data connectivity issues involving network services and customer equipment.",
+      "Troubleshot network problems using knowledge of TCP/IP, DHCP, VLANs, NAT, and PPPoE.",
+      "Worked with router configuration and network connectivity diagnostics.",
+      "Investigated technical incidents and followed troubleshooting and escalation workflows.",
+      "Documented issues and supported resolution processes within service-level and performance expectations.",
       "Worked with CRM and operational support processes in a telecommunications environment.",
-      "Technical focus: network troubleshooting, connectivity diagnostics, incident handling, and VoIP-related systems exposure.",
+      "Applied systematic problem-solving and technical communication in a service-oriented environment.",
+      "Relevant technologies: TCP/IP, DHCP, VLANs, NAT, PPPoE, router troubleshooting, Linux fundamentals, and VoIP/SIP technologies.",
     ],
   },
 
@@ -496,15 +564,15 @@ export const sectionsData = [
     title: "Electronics Technician",
     subTitle: "Al-Araby Group Authorized Service Centers — Egypt | 2016–2020",
     descr:
-      "Worked in electronics troubleshooting and repair, applying diagnostic procedures to investigate faults in electronic equipment and circuits.",
+      "Worked in electronics troubleshooting and repair, developing practical experience in device diagnostics, electronic components, circuit fundamentals, and fault isolation.",
     content: [
-      "Diagnosed electronic equipment faults and investigated hardware-related problems.",
-      "Worked with analog and digital circuits, including AC and DC circuit fundamentals.",
-      "Performed electronic component measurement, soldering, and repair involving through-hole and surface-mount components.",
-      "Used diagnostic equipment such as multimeters and oscilloscopes.",
-      "Consulted circuit schematics when investigating component-level and circuit-level faults.",
-      "Applied systematic troubleshooting methods to identify and isolate electronic faults.",
-      "Technical focus: electronics diagnostics, circuit troubleshooting, component testing, and repair.",
+      "Diagnosed electronic device faults using systematic troubleshooting procedures.",
+      "Worked with analog and digital circuit fundamentals, including AC and DC circuits.",
+      "Used diagnostic instruments, including multimeters and oscilloscopes.",
+      "Worked with electronic components, soldering, and component replacement.",
+      "Consulted circuit schematics where applicable during fault investigation.",
+      "Applied structured diagnostic methods to identify and isolate hardware faults.",
+      "Relevant skills: electronics troubleshooting, circuit fundamentals, component diagnosis, soldering, measurement instruments, and technical fault isolation.",
     ],
   },
 ];

@@ -1,5 +1,5 @@
 .section-heading {
-  --heading-gold: var(--color-gold, #d4af37);
+  --heading-gold: var(--color-gold, rgba(200, 173, 120, 0.62));
   --heading-text: var(--color-text, #f5f5f5);
   --heading-muted: var(--color-muted, #b8b8b8);
 
@@ -135,4 +135,27 @@
       transition: none;
     }
   }
+}
+// shape
+
+.background-big-shape {
+  position: relative;
+  // min-height: 100vh;
+}
+
+// .main-h-banner {
+//   position: relative;
+// }
+
+.main-h-svg-wrap {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+#big-shape {
+  width: 100%;
+  height: auto; /* height follows aspect ratio */
+  display: block; /* removes extra space below */
 }
