@@ -1864,22 +1864,283 @@ const categories: Category[] = [
     'Creative',
 ];
 
+// const projects: Project[] = [
+//     {
+//         id: 'proposal',
+//         title: 'Proposal Management System',
+//         category: 'Full-Stack',
+//         description:
+//             'A MERN application for creating configurable client forms, collecting submissions, and generating dynamic PDF proposals.',
+//         technologies: ['React', 'TypeScript', 'Node.js', 'Express', 'MongoDB', 'JWT'],
+//         highlights: [
+//             'Dynamic forms and drag-and-drop editing',
+//             'Submission management and conditional responses',
+//             'PDF generation and email workflows',
+//             'Authentication and profile management',
+//         ],
+//         featured: true,
+//         image: '/images/projects/psm.png',
+//         videos: [
+//             {
+//                 title: 'Proposal Management System Demo',
+//                 embedUrl:
+//                     'https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7320279267458580481?compact=1',
+//             },
+//         ],
+//     },
+//     {
+//         id: 'tracking',
+//         title: 'IoT Location Tracking',
+//         category: 'IoT',
+//         description:
+//             'An IoT monitoring concept for visualizing location data, reviewing tracking history, and triggering events based on geofencing conditions.',
+//         technologies: ['IoT', 'MQTT', 'HTTP', 'Node.js', 'Python', 'Google Maps API'],
+//         highlights: [
+//             'Location visualization on a map',
+//             'Geofencing and location-based conditions',
+//             'Timestamped tracking history',
+//             'Email and webhook alert workflows',
+//         ],
+//         featured: true,
+//         image: '/images/projects/locations-tracking.png',
+//     },
+//     {
+//         id: 'ecommerce',
+//         title: 'E-Commerce Platform',
+//         category: 'Full-Stack',
+//         description:
+//             'A MERN-based shopping application with product management, user accounts, order workflows, and an administrative dashboard.',
+//         technologies: ['React', 'Redux Toolkit', 'Node.js', 'Express', 'MongoDB'],
+//         highlights: [
+//             'Product catalog and search filters',
+//             'Cart and order management',
+//             'Administrative dashboard and analytics',
+//             'Reviews and user authentication',
+//         ],
+//         featured: true,
+//         image: '/images/projects/ece.png',
+//         videos: [
+//             {
+//                 title: 'E-Commerce Platform Demo',
+//                 embedUrl:
+//                     'https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7193920374693052417?compact=1',
+//             },
+//         ],
+//     },
+//     {
+//         id: 'blog',
+//         title: 'Blogging & Content Management',
+//         category: 'Full-Stack',
+//         description:
+//             'A content management application for publishing articles, organizing categories, and managing user interactions.',
+//         technologies: ['React', 'Redux', 'Node.js', 'Express', 'MongoDB', 'Cloudinary'],
+//         highlights: [
+//             'Article and category management',
+//             'Pagination and comments',
+//             'Email verification and token-based authentication',
+//             'Cloud-based media storage',
+//         ],
+//         image: '/images/projects/bsc.png',
+//         videos: [
+//             {
+//                 title: 'Blogging System - Video 1',
+//                 embedUrl:
+//                     'https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7187781906229280769?compact=1',
+//             },
+//             {
+//                 title: 'Blogging System - Video 2',
+//                 embedUrl:
+//                     'https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7187783260096131072?compact=1',
+//             },
+//             {
+//                 title: 'Blogging System - Video 3',
+//                 embedUrl:
+//                     'https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7187785484025155584?compact=1',
+//             },
+//             {
+//                 title: 'Blogging System - Video 4',
+//                 embedUrl:
+//                     'https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7187786248000856064?compact=1',
+//             },
+//         ],
+//     },
+//     {
+//         id: 'chat',
+//         title: 'Audio/Video Conference & Chat',
+//         category: 'Full-Stack',
+//         description:
+//             'A meeting application featuring scheduling, recorded meetings, connection-status information, and interactive call features.',
+//         technologies: ['Next.js', 'Clerk'],
+//         highlights: [
+//             'Meeting scheduling and history',
+//             'Connection status and latency display',
+//             'Meeting recording management',
+//             'Interactive meeting reactions',
+//         ],
+//         image: '/images/projects/video-conference.png',
+//         videos: [
+//             {
+//                 title: 'Audio/Video Conference Demo',
+//                 embedUrl:
+//                     'https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7193859513685311489?compact=1',
+//             },
+//         ],
+//     },
+//     {
+//         id: 'parking',
+//         title: 'Smart Parking System',
+//         category: 'IoT',
+//         description:
+//             'A connected parking concept using proximity sensors to report parking-space occupancy to a centralized monitoring dashboard.',
+//         technologies: ['Proximity Sensors', 'MQTT', 'HTTP', 'IoT Platform'],
+//         highlights: [
+//             'Occupied and available space monitoring',
+//             'Parking status visualization',
+//             'Centralized device monitoring',
+//             'Support for multiple parking areas',
+//         ],
+//         image: '/images/projects/smart-parking.png',
+//     },
+//     {
+//         id: 'lighting',
+//         title: 'Smart Lighting System',
+//         category: 'IoT',
+//         description:
+//             'An automated lighting concept that uses ambient-light measurements and configurable thresholds to control lighting behavior.',
+//         technologies: ['LDR / Light Sensor', 'Arduino / ESP32', 'MQTT', 'HTTP'],
+//         highlights: [
+//             'Ambient-light monitoring',
+//             'Threshold-based lighting control',
+//             'Configurable operating conditions',
+//             'Device status monitoring',
+//         ],
+//         image: '/images/projects/smi.png',
+//     },
+//     {
+//         id: 'smart-bag',
+//         title: 'IoT Smart Bag',
+//         category: 'IoT',
+//         description:
+//             'A connected-bag concept combining location data with light-sensor-based open/closed status monitoring and event history.',
+//         technologies: ['Light Sensor', 'GPS', 'MQTT', 'HTTP', 'IoT Platform'],
+//         highlights: [
+//             'Location and bag-status monitoring',
+//             'Open-state event alerts',
+//             'Timestamped event history',
+//             'Centralized status visualization',
+//         ],
+//         image: '/images/projects/iot-smart-bag.png',
+//     },
+//     {
+//         id: 'motion',
+//         title: 'Motion & Acceleration Simulation',
+//         category: 'Embedded',
+//         description:
+//             'An IoT-oriented motion simulation exploring acceleration-sensor data, motion states, and remote visualization.',
+//         technologies: ['Accelerometer', 'MQTT', 'HTTP', 'IoT Platform'],
+//         highlights: [
+//             'Acceleration-data monitoring',
+//             'Motion-state visualization',
+//             'Connected data transmission',
+//             'Foundation for further motion analysis',
+//         ],
+//         image: '/images/projects/motion-accelerometer.png',
+//     },
+//     {
+//         id: 'c-library',
+//         title: 'Library Management in C',
+//         category: 'Embedded',
+//         description:
+//             'A console-based library application using role-based access, file persistence, and modular C programming.',
+//         technologies: ['C', 'File I/O', 'GCC', 'Console UI'],
+//         highlights: [
+//             'Guest, user, and admin roles',
+//             'Book and user CRUD operations',
+//             'File-based data persistence',
+//             'Input validation and modular logic',
+//         ],
+//         image: '/images/projects/c-library-terminal.png',
+//         videos: [
+//             {
+//                 title: 'C Library Management Demo',
+//                 embedUrl:
+//                     'https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7187970862841532416?compact=1',
+//             },
+//         ],
+//     },
+//     {
+//         id: 'java-library',
+//         title: 'Library Management with Spring Boot',
+//         category: 'Full-Stack',
+//         description:
+//             'A Java application for managing library users and books, with borrowing-period and fee-related functionality.',
+//         technologies: ['Java', 'Spring Boot', 'Maven', 'MySQL', 'Bootstrap'],
+//         highlights: [
+//             'User management',
+//             'Book management',
+//             'Borrowing-period calculations',
+//         ],
+//         image: '/images/projects/sbl.png',
+//         videos: [
+//             {
+//                 title: 'Library Management System Demo',
+//                 embedUrl:
+//                     'https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7320287393176035328?compact=1',
+//             },
+//         ],
+//     },
+//     {
+//         id: '3d',
+//         title: 'Interactive 3D Web Experience',
+//         category: 'Creative',
+//         description:
+//             'A responsive web experience exploring 3D scenes, model rendering, and animation in a Next.js environment.',
+//         technologies: ['Next.js', 'Three.js', 'Framer Motion'],
+//         highlights: [
+//             '3D model rendering',
+//             'Animated visual elements',
+//             'Responsive presentation',
+//         ],
+//         image: '/images/projects/3d-creative-experience.png',
+//         videos: [
+//             {
+//                 title: '3D Web Experience Demo',
+//                 embedUrl:
+//                     'https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7188155651024445441?compact=1',
+//             },
+//         ],
+//     },
+// ];
+
+// ============================================
+// COMPONENT
+// ============================================
+
+
+
 const projects: Project[] = [
     {
         id: 'proposal',
         title: 'Proposal Management System',
         category: 'Full-Stack',
         description:
-            'A MERN application for creating configurable client forms, collecting submissions, and generating dynamic PDF proposals.',
-        technologies: ['React', 'TypeScript', 'Node.js', 'Express', 'MongoDB', 'JWT'],
+            'A full-stack business application for configuring proposal forms, collecting submissions, managing dynamic responses, and generating PDF documents.',
+        technologies: [
+            'React',
+            'TypeScript',
+            'Node.js',
+            'Express',
+            'MongoDB',
+            'JWT',
+        ],
         highlights: [
-            'Dynamic forms and drag-and-drop editing',
-            'Submission management and conditional responses',
-            'PDF generation and email workflows',
+            'Configurable forms with drag-and-drop editing',
+            'Submission management and dynamic responses',
+            'PDF generation and related email workflows',
             'Authentication and profile management',
         ],
         featured: true,
-        image: '/images/projects/proposal-management.png',
+        image: '/images/projects/psm.png',
         videos: [
             {
                 title: 'Proposal Management System Demo',
@@ -1893,13 +2154,19 @@ const projects: Project[] = [
         title: 'IoT Location Tracking',
         category: 'IoT',
         description:
-            'An IoT monitoring concept for visualizing location data, reviewing tracking history, and triggering events based on geofencing conditions.',
-        technologies: ['IoT', 'MQTT', 'HTTP', 'Node.js', 'Python', 'Google Maps API'],
+            'An IoT project exploring location monitoring, tracking history, and location-based conditions through a connected application.',
+        technologies: [
+            'MQTT',
+            'HTTP',
+            'Node.js',
+            'Python',
+            'Google Maps API',
+        ],
         highlights: [
-            'Location visualization on a map',
+            'Location data visualization',
             'Geofencing and location-based conditions',
             'Timestamped tracking history',
-            'Email and webhook alert workflows',
+            'Alert workflows',
         ],
         featured: true,
         image: '/images/projects/locations-tracking.png',
@@ -1909,16 +2176,22 @@ const projects: Project[] = [
         title: 'E-Commerce Platform',
         category: 'Full-Stack',
         description:
-            'A MERN-based shopping application with product management, user accounts, order workflows, and an administrative dashboard.',
-        technologies: ['React', 'Redux Toolkit', 'Node.js', 'Express', 'MongoDB'],
+            'A MERN-based application project covering product browsing, user accounts, shopping-cart workflows, and order management.',
+        technologies: [
+            'React',
+            'Redux Toolkit',
+            'Node.js',
+            'Express',
+            'MongoDB',
+        ],
         highlights: [
             'Product catalog and search filters',
-            'Cart and order management',
-            'Administrative dashboard and analytics',
-            'Reviews and user authentication',
+            'Shopping-cart and order workflows',
+            'Administrative product management',
+            'User authentication and reviews',
         ],
         featured: true,
-        image: '/images/projects/ecommerce.webp',
+        image: '/images/projects/ece.png',
         videos: [
             {
                 title: 'E-Commerce Platform Demo',
@@ -1932,15 +2205,22 @@ const projects: Project[] = [
         title: 'Blogging & Content Management',
         category: 'Full-Stack',
         description:
-            'A content management application for publishing articles, organizing categories, and managing user interactions.',
-        technologies: ['React', 'Redux', 'Node.js', 'Express', 'MongoDB', 'Cloudinary'],
+            'A full-stack content application for publishing articles, organizing content, and supporting user interactions.',
+        technologies: [
+            'React',
+            'Redux',
+            'Node.js',
+            'Express',
+            'MongoDB',
+            'Cloudinary',
+        ],
         highlights: [
             'Article and category management',
             'Pagination and comments',
             'Email verification and token-based authentication',
-            'Cloud-based media storage',
+            'Cloud-based media storage integration',
         ],
-        image: '/images/projects/blogging.webp',
+        image: '/images/projects/bsc.png',
         videos: [
             {
                 title: 'Blogging System - Video 1',
@@ -1969,13 +2249,13 @@ const projects: Project[] = [
         title: 'Audio/Video Conference & Chat',
         category: 'Full-Stack',
         description:
-            'A meeting application featuring scheduling, recorded meetings, connection-status information, and interactive call features.',
+            'A web application project exploring meeting workflows and interactive communication features.',
         technologies: ['Next.js', 'Clerk'],
         highlights: [
             'Meeting scheduling and history',
-            'Connection status and latency display',
-            'Meeting recording management',
-            'Interactive meeting reactions',
+            'Connection-status information',
+            'Meeting-related interface features',
+            'Interactive meeting controls',
         ],
         image: '/images/projects/video-conference.png',
         videos: [
@@ -1991,13 +2271,18 @@ const projects: Project[] = [
         title: 'Smart Parking System',
         category: 'IoT',
         description:
-            'A connected parking concept using proximity sensors to report parking-space occupancy to a centralized monitoring dashboard.',
-        technologies: ['Proximity Sensors', 'MQTT', 'HTTP', 'IoT Platform'],
+            'An IoT project exploring how proximity-sensor data can represent parking-space occupancy in a centralized monitoring interface.',
+        technologies: [
+            'Proximity Sensors',
+            'MQTT',
+            'HTTP',
+            'IoT Platform',
+        ],
         highlights: [
-            'Occupied and available space monitoring',
-            'Parking status visualization',
-            'Centralized device monitoring',
-            'Support for multiple parking areas',
+            'Parking-space occupancy status',
+            'Availability visualization',
+            'Centralized device monitoring concepts',
+            'Multi-area parking scenarios',
         ],
         image: '/images/projects/smart-parking.png',
     },
@@ -2006,28 +2291,39 @@ const projects: Project[] = [
         title: 'Smart Lighting System',
         category: 'IoT',
         description:
-            'An automated lighting concept that uses ambient-light measurements and configurable thresholds to control lighting behavior.',
-        technologies: ['LDR / Light Sensor', 'Arduino / ESP32', 'MQTT', 'HTTP'],
-        highlights: [
-            'Ambient-light monitoring',
-            'Threshold-based lighting control',
-            'Configurable operating conditions',
-            'Device status monitoring',
+            'An IoT project exploring ambient-light sensing and threshold-based logic for automated lighting behavior.',
+        technologies: [
+            'LDR / Light Sensor',
+            'Arduino / ESP32',
+            'MQTT',
+            'HTTP',
         ],
-        image: '/images/projects/smart-lighting.webp',
+        highlights: [
+            'Ambient-light data monitoring',
+            'Threshold-based control logic',
+            'Configurable operating conditions',
+            'Device-status monitoring concepts',
+        ],
+        image: '/images/projects/smi.png',
     },
     {
         id: 'smart-bag',
         title: 'IoT Smart Bag',
         category: 'IoT',
         description:
-            'A connected-bag concept combining location data with light-sensor-based open/closed status monitoring and event history.',
-        technologies: ['Light Sensor', 'GPS', 'MQTT', 'HTTP', 'IoT Platform'],
+            'A connected-device concept combining location information with light-sensor input to explore bag-status monitoring.',
+        technologies: [
+            'Light Sensor',
+            'GPS',
+            'MQTT',
+            'HTTP',
+            'IoT Platform',
+        ],
         highlights: [
-            'Location and bag-status monitoring',
-            'Open-state event alerts',
-            'Timestamped event history',
-            'Centralized status visualization',
+            'Location and status monitoring concepts',
+            'Open-state event detection',
+            'Timestamped event-history concepts',
+            'Connected-system status visualization',
         ],
         image: '/images/projects/iot-smart-bag.png',
     },
@@ -2036,13 +2332,18 @@ const projects: Project[] = [
         title: 'Motion & Acceleration Simulation',
         category: 'Embedded',
         description:
-            'An IoT-oriented motion simulation exploring acceleration-sensor data, motion states, and remote visualization.',
-        technologies: ['Accelerometer', 'MQTT', 'HTTP', 'IoT Platform'],
+            'A simulation-oriented project exploring acceleration-sensor data, motion states, and connected data visualization.',
+        technologies: [
+            'Accelerometer',
+            'MQTT',
+            'HTTP',
+            'IoT Platform',
+        ],
         highlights: [
-            'Acceleration-data monitoring',
+            'Acceleration-data monitoring concepts',
             'Motion-state visualization',
-            'Connected data transmission',
-            'Foundation for further motion analysis',
+            'Connected data-transmission concepts',
+            'Foundations for further motion analysis',
         ],
         image: '/images/projects/motion-accelerometer.png',
     },
@@ -2051,13 +2352,13 @@ const projects: Project[] = [
         title: 'Library Management in C',
         category: 'Embedded',
         description:
-            'A console-based library application using role-based access, file persistence, and modular C programming.',
+            'A console-based library management application demonstrating structured C programming, file persistence, and role-based access.',
         technologies: ['C', 'File I/O', 'GCC', 'Console UI'],
         highlights: [
             'Guest, user, and admin roles',
             'Book and user CRUD operations',
             'File-based data persistence',
-            'Input validation and modular logic',
+            'Input validation and modular program logic',
         ],
         image: '/images/projects/c-library-terminal.png',
         videos: [
@@ -2073,14 +2374,20 @@ const projects: Project[] = [
         title: 'Library Management with Spring Boot',
         category: 'Full-Stack',
         description:
-            'A Java application for managing library users and books, with borrowing-period and fee-related functionality.',
-        technologies: ['Java', 'Spring Boot', 'Maven', 'MySQL', 'Bootstrap'],
+            'A Java application for managing library users and books, including borrowing-period calculations and fee-related logic.',
+        technologies: [
+            'Java',
+            'Spring Boot',
+            'Maven',
+            'MySQL',
+            'Bootstrap',
+        ],
         highlights: [
             'User management',
             'Book management',
             'Borrowing-period calculations',
         ],
-        image: '/images/projects/java-library.webp',
+        image: '/images/projects/sbl.png',
         videos: [
             {
                 title: 'Library Management System Demo',
@@ -2094,7 +2401,7 @@ const projects: Project[] = [
         title: 'Interactive 3D Web Experience',
         category: 'Creative',
         description:
-            'A responsive web experience exploring 3D scenes, model rendering, and animation in a Next.js environment.',
+            'A web experience exploring 3D scene rendering and animation in a Next.js environment.',
         technologies: ['Next.js', 'Three.js', 'Framer Motion'],
         highlights: [
             '3D model rendering',
@@ -2112,9 +2419,7 @@ const projects: Project[] = [
     },
 ];
 
-// ============================================
-// COMPONENT
-// ============================================
+
 
 export default function Proj() {
     const [activeCategory, setActiveCategory] = useState<Category>('All');
@@ -2206,15 +2511,15 @@ export default function Proj() {
                         </h1>
 
                         <p>
-                            A collection of web applications, IoT concepts, and
-                            engineering projects focused on solving practical
-                            problems through software and connected technology.
+                            A portfolio of full-stack applications, backend workflows, API
+                            integrations, and connected-system projects, showing how I approach
+                            practical software and engineering problems.
                         </p>
 
                         <div className="works-hero__meta">
-                            <span>Full-Stack Development</span>
-                            <span>IoT Applications</span>
-                            <span>Embedded Systems</span>
+                            <span>Backend & API Development</span>
+                            <span>Full-Stack Applications</span>
+                            <span>IoT & Embedded Projects</span>
                         </div>
                     </div>
 
@@ -2244,9 +2549,8 @@ export default function Proj() {
                         </div>
 
                         <p>
-                            Selected projects that demonstrate application
-                            development, system integration, and practical
-                            engineering.
+                            Explore selected work in application development, data workflows,
+                            API integration, and connected systems.
                         </p>
                     </div>
 
@@ -2461,8 +2765,8 @@ export default function Proj() {
                     <h2>Have a project or a technical challenge?</h2>
 
                     <p>
-                        I am interested in software development and connected
-                        systems that solve real-world problems.
+                        I am interested in backend-focused full-stack development,
+                        application integration, and practical software engineering challenges.
                     </p>
 
                     <a href="/#contact" className="works-cta__link">

@@ -3,16 +3,16 @@
 /* ========================= */
 
 .d-cta {
-  position: relative;
+  // position: relative;
   //   width: min(100%, 460px);
   //   padding: clamp(90px, 18vw, 120px) 24px 28px;
-  padding: 35px 25px;
-  border-radius: 28px;
+  // padding: 2rem 2rem;
+  // border-radius: 28px;
   //   background: rgba(255, 255, 255, 0.06);
-  border: 2px solid rgba(255, 255, 255, 0.05);
-  backdrop-filter: blur(14px);
-  overflow: hidden;
-  isolation: isolate;
+  // border: 2px solid rgba(255, 255, 255, 0.05);
+  // backdrop-filter: blur(14px);
+  // overflow: hidden;
+  // isolation: isolate;
   //   box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35);
 }
 
@@ -20,64 +20,65 @@
 /* GLOW */
 /* ========================= */
 
-.d-cta::before {
-  content: "";
-  position: absolute;
-  width: clamp(180px, 40vw, 260px);
-  height: clamp(180px, 40vw, 260px);
-  top: -120px;
-  right: -100px;
-  //   background: radial-gradient(circle, #14b8a6, transparent 70%);
-  filter: blur(35px);
-  opacity: 0.55;
-  z-index: -2;
-}
+// .d-cta::before {
+//   content: "";
+//   position: absolute;
+//   width: clamp(180px, 40vw, 260px);
+//   height: clamp(180px, 40vw, 260px);
+//   top: -120px;
+//   right: -100px;
+//   //   background: radial-gradient(circle, #14b8a6, transparent 70%);
+//   filter: blur(35px);
+//   opacity: 0.55;
+//   z-index: -2;
+// }
 
 /* ========================= */
 /* BACK LAYER */
 /* ========================= */
 
-.d-cta::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  //   background: linear-gradient(135deg, rgba(20, 184, 166, 0.3), transparent 60%);
-  transform: rotate(2deg) scale(1.02);
-  z-index: -3;
-}
+// .d-cta::after {
+//   content: "";
+//   position: absolute;
+//   inset: 0;
+//   //   background: linear-gradient(135deg, rgba(20, 184, 166, 0.3), transparent 60%);
+//   transform: rotate(2deg) scale(1.02);
+//   z-index: -3;
+// }
 
 /* ========================= */
 /* DECORATION */
 /* ========================= */
 
 .d-shape {
-  position: absolute;
-  width: 160px;
-  height: 160px;
-  bottom: -60px;
-  left: -60px;
-  border: 2px solid rgba(255, 255, 255, 0.06);
-  border-radius: 24px;
-  transform: rotate(35deg);
+  // position: absolute;
+  // width: 160px;
+  // height: 160px;
+  // bottom: -60px;
+  // left: -60px;
+  border: 1px solid rgba(230, 189, 66, 0.5);
+  // border-radius: 24px;
+  // transform: rotate(35deg);
 }
 
 /* ========================= */
 /* TITLE (important fix for mobile) */
 /* ========================= */
 
-.d-cta h2 {
+.d-cta h4 {
   width: fit-content;
-  position: relative;
-  top: 0px;
-  left: -50px;
-  padding: 14px 25px 4px 50px;
+  // position: relative;
+  // top: 0px;
+  margin: auto;
+  // left: -50px;
+  padding: 1rem;
   display: inline-block;
-  margin-bottom: 20px;
-  font-size: clamp(1rem, 4vw, 1.4rem);
-  color: white;
+  // margin-bottom: 20px;
+  // font-size: clamp(1rem, 4vw, 1.4rem);
+  // color: white;
   background: linear-gradient(135deg, #30425c, #2339543f);
   clip-path: polygon(0 0, 100% 0, 100% 70%, 92% 100%, 0 100%);
-  box-shadow: 0 10px 25px rgba(20, 184, 166, 0.35);
+  // box-shadow: 0 10px 25px rgba(20, 184, 166, 0.35);
 }
 
 /* ========================= */
@@ -95,26 +96,26 @@
 /* BUTTON */
 /* ========================= */
 
-.d-cta button {
-  width: 100%;
-  border: none;
-  padding: 14px;
-  border-radius: 14px;
-  cursor: pointer;
-  color: white;
-  font-weight: 600;
-  //   background: linear-gradient(135deg, #14b8a6, #0d9488);
-  background: linear-gradient(135deg, #30425c, #2339543f);
+// .d-cta button {
+//   width: 100%;
+//   border: none;
+//   padding: 14px;
+//   border-radius: 14px;
+//   cursor: pointer;
+//   color: white;
+//   font-weight: 600;
+//   //   background: linear-gradient(135deg, #14b8a6, #0d9488);
+//   background: linear-gradient(135deg, #30425c, #2339543f);
 
-  box-shadow: 0 7px 9px rgba(237, 239, 240, 0.25);
-  transition:
-    box-shadow 0.25s ease,
-    filter 0.25s ease;
-}
+//   box-shadow: 0 7px 9px rgba(237, 239, 240, 0.25);
+//   transition:
+//     box-shadow 0.25s ease,
+//     filter 0.25s ease;
+// }
 
-.d-cta button:hover {
-  box-shadow:
-    0 10px 40px rgba(20, 184, 166, 0.35),
-    0 0 0 2px rgba(20, 184, 166, 0.25);
-  filter: brightness(1.08);
-}
+// .d-cta button:hover {
+//   box-shadow:
+//     0 10px 40px rgba(20, 184, 166, 0.35),
+//     0 0 0 2px rgba(20, 184, 166, 0.25);
+//   filter: brightness(1.08);
+// }

@@ -431,7 +431,7 @@ export default function ExperienceLayout() {
         const activateTitle = (element: HTMLElement) => {
             gsap.to(element, {
                 background:
-                    'linear-gradient(135deg, #1c2635 0%, #28251e 100%)',
+                    'linear-gradient(135deg, #1c2635cc 0%, #28251ecc 100%)',
                 borderColor: 'rgba(212, 175, 105, 0.6)',
                 color: '#ffffff',
                 duration: 0.5,

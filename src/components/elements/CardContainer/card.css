@@ -192,6 +192,7 @@ body{
   height: clamp(220px, 38vw, 420px);
   width: auto;
   z-index: 2;
+  opacity: 0.8;
 }
 
 .inline-link {

@@ -1,0 +1,314 @@
+.evidence-gallery {
+  --evidence-gold: #c9a96e;
+  --evidence-heading: #f4f0e8;
+  --evidence-text: #b7c0cc;
+  --evidence-border: rgba(201, 169, 110, 0.2);
+  --evidence-surface: #151f2c;
+
+  width: 100%;
+  padding-block: clamp(2.5rem, 6vw, 5rem);
+  color: var(--evidence-heading);
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  &__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+
+    > div:first-child {
+      max-width: 700px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(1.8rem, 3.5vw, 2.7rem);
+      letter-spacing: -0.04em;
+      line-height: 1.2;
+
+      span {
+        color: var(--evidence-gold);
+      }
+    }
+
+    p {
+      margin: 0.85rem 0 0;
+      color: var(--evidence-text);
+      line-height: 1.8;
+    }
+  }
+
+  &__eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    margin-bottom: 0.85rem;
+    color: var(--evidence-gold);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+
+    > span {
+      width: 24px;
+      height: 1px;
+      background: var(--evidence-gold);
+    }
+  }
+
+  &__badge {
+    display: grid;
+    flex: 0 0 54px;
+    width: 54px;
+    height: 54px;
+    place-items: center;
+    border: 1px solid var(--evidence-border);
+    border-radius: 16px;
+    color: var(--evidence-gold);
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  .evidence-card {
+    display: block;
+    min-width: 0;
+    padding: 0;
+    overflow: hidden;
+    border: 1px solid var(--evidence-border);
+    border-radius: 18px;
+    background: var(--evidence-surface);
+    color: inherit;
+    text-align: start;
+    cursor: pointer;
+    transition:
+      border-color 200ms ease,
+      transform 200ms ease;
+
+    &:hover {
+      transform: translateY(-3px);
+      border-color: var(--evidence-gold);
+
+      .evidence-card__photo {
+        transform: scale(1.035);
+      }
+
+      .evidence-card__zoom {
+        opacity: 1;
+      }
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--evidence-gold);
+      outline-offset: 4px;
+    }
+
+    &__image {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background: #101722;
+    }
+
+    &__photo {
+      object-fit: contain;
+      padding: 0.5rem;
+      transition: transform 250ms ease;
+    }
+
+    &__zoom {
+      position: absolute;
+      right: 0.75rem;
+      bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.6rem 0.8rem;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 10px;
+      background: rgba(16, 23, 34, 0.92);
+      color: #f4f0e8;
+      font-size: 0.76rem;
+      opacity: 0;
+      transition: opacity 200ms ease;
+    }
+
+    &__content {
+      padding: 1.25rem;
+    }
+
+    &__category {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      color: var(--evidence-gold);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+    }
+
+    h3 {
+      margin: 0.85rem 0 0.5rem;
+      font-size: 1.12rem;
+      line-height: 1.5;
+    }
+
+    p {
+      margin: 0;
+      color: var(--evidence-text);
+      font-size: 0.88rem;
+      line-height: 1.75;
+    }
+  }
+
+  &__privacy {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 1.25rem 0 0;
+    color: var(--evidence-text);
+    font-size: 0.78rem;
+    line-height: 1.7;
+
+    svg {
+      flex: 0 0 auto;
+      color: var(--evidence-gold);
+    }
+  }
+
+  .evidence-modal {
+    position: fixed;
+    z-index: 1000;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    padding: 1rem;
+    overflow-y: auto;
+    background: rgba(5, 9, 15, 0.88);
+    backdrop-filter: blur(8px);
+
+    &__panel {
+      width: min(100%, 960px);
+      max-height: calc(100dvh - 2rem);
+      padding: clamp(1rem, 3vw, 1.5rem);
+      overflow-y: auto;
+      border: 1px solid var(--evidence-border);
+      border-radius: 20px;
+      background: #101722;
+      box-shadow: 0 24px 90px rgba(0, 0, 0, 0.4);
+
+      > p {
+        color: var(--evidence-text);
+        font-size: 0.9rem;
+        line-height: 1.7;
+      }
+    }
+
+    &__header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1rem;
+
+      span {
+        color: var(--evidence-gold);
+        font-size: 0.68rem;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+      }
+
+      h3 {
+        margin: 0.4rem 0 0;
+        font-size: 1.2rem;
+      }
+    }
+
+    &__close {
+      display: grid;
+      flex: 0 0 42px;
+      width: 42px;
+      height: 42px;
+      place-items: center;
+      border: 1px solid var(--evidence-border);
+      border-radius: 12px;
+      background: var(--evidence-surface);
+      color: var(--evidence-heading);
+      cursor: pointer;
+
+      &:focus-visible {
+        outline: 2px solid var(--evidence-gold);
+        outline-offset: 3px;
+      }
+    }
+
+    &__image {
+      position: relative;
+      width: 100%;
+      height: min(65vh, 650px);
+      overflow: hidden;
+      border-radius: 12px;
+      background: #0b1018;
+    }
+
+    &__photo {
+      object-fit: contain;
+    }
+  }
+}
+
+@media (hover: none) {
+  .evidence-gallery .evidence-card__zoom {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 640px) {
+  .evidence-gallery {
+    &__grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    &__header {
+      align-items: flex-start;
+    }
+
+    &__badge {
+      flex-basis: 42px;
+      width: 42px;
+      height: 42px;
+    }
+
+    .evidence-modal {
+      padding: 0.5rem;
+
+      &__panel {
+        max-height: calc(100dvh - 1rem);
+      }
+
+      &__image {
+        height: 55vh;
+      }
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .evidence-gallery .evidence-card,
+  .evidence-gallery .evidence-card__photo,
+  .evidence-gallery .evidence-card__zoom {
+    transition: none;
+  }
+
+  .evidence-gallery .evidence-card:hover {
+    transform: none;
+  }
+}
