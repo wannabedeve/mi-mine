@@ -38,7 +38,7 @@ export default function DCTA() {
                 />
 
                 <SectionLinkLine
-                    href="/resumes/Khaled_Professional_Certificates_and_Evidence.pdf"
+                    href="/resumes/khaled_professional_certificates_and_evidence.pdf"
                     label="Certificates & Evidence"
                     eyebrow="Download ( PDF )"
                     icon={Download}

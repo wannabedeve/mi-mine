@@ -12,13 +12,13 @@ export const metadata: Metadata = {
         apple: "/k.png",
     },
     openGraph: {
-        title: "Home - Khaled's Profile",
+        title: "Skills - Khaled's Profile",
         description: "Full-Stack Developer, Business Platforms, Internal Systems, Digitalization, Web Developer, Frontend, Backend, Databases, UI/UX",
         images: ["/k.png"], // relative paths will use metadataBase
     },
     twitter: {
         card: "summary_large_image",
-        title: "Home - Khaled's Profile",
+        title: "Skills - Khaled's Profile",
         description: "Full-Stack Developer, Business Platforms, Internal Systems, Digitalization, Web Developer, Frontend, Backend, Databases, UI/UX",
         images: ["/k.png"], // same here
     },
