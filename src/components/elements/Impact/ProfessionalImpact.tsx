@@ -171,15 +171,16 @@
 
 import {
     Award,
-    ChartNoAxesCombined,
     Code2,
+    Download,
     Handshake,
-    UsersRound,
+    Network,
     Wrench,
     type LucideIcon,
 } from 'lucide-react';
 
 import './professional-impact.scss';
+import SectionLinkLine from '@/components/ui/SectionLinkLine/SectionLinkLine';
 
 type Achievement = {
     id: string;
@@ -198,59 +199,97 @@ type ProfessionalImpactProps = {
     showEyebrow?: boolean;
 };
 
+// const achievements: Achievement[] = [
+//     {
+//         id: 'software-delivery',
+//         number: '01',
+//         title: 'Software Development & Validation',
+//         description:
+//             'Contributed to software projects in remote and onsite team environments, using sandbox environments and validation tools to check changes and support development, testing, and delivery workflows.',
+//         keywords: 'DEVELOP · CHECK · IMPROVE',
+//         icon: Code2,
+//     },
+//     {
+//         id: 'business-alignment',
+//         number: '02',
+//         title: 'Business & Technical Collaboration',
+//         description:
+//             'Collaborated with technical colleagues and business functions, including sales and marketing, in a professional multinational environment to understand requirements and support relevant software solutions.',
+//         keywords: 'LISTEN · ALIGN · COLLABORATE',
+//         icon: Handshake,
+//         featured: true,
+//     },
+//     {
+//         id: 'performance-quality',
+//         number: '03',
+//         title: 'Performance & Service Quality',
+//         description:
+//             'Delivered telecommunications support with individual performance and customer-satisfaction results documented in personal KPI records.',
+//         keywords: 'PERFORMANCE · QUALITY',
+//         icon: ChartNoAxesCombined,
+//     },
+//     {
+//         id: 'teamwork',
+//         number: '04',
+//         title: 'Teamwork & Issue Resolution',
+//         description:
+//             'Supported colleagues across technician queues, contributing to coordinated troubleshooting and customer issue resolution in a service-focused telecommunications environment.',
+//         keywords: 'SUPPORT · TROUBLESHOOT · RESOLVE',
+//         icon: UsersRound,
+//     },
+//     {
+//         id: 'customer-service',
+//         number: '05',
+//         title: 'Customer-Focused Troubleshooting',
+//         description:
+//             'Helped hundreds of customers through electronics diagnosis and repair during authorized service-center employment and later through a separately operated independent repair shop.',
+//         keywords: 'DIAGNOSE · REPAIR · ASSIST',
+//         icon: Wrench,
+//     },
+// ];
 const achievements: Achievement[] = [
     {
         id: 'software-delivery',
         number: '01',
-        title: 'Software Development & Validation',
+        title: 'Software Development & Delivery',
         description:
-            'Contributed to software projects in remote and onsite team environments, using sandbox environments and validation tools to check changes and support development, testing, and delivery workflows.',
-        keywords: 'DEVELOP · CHECK · IMPROVE',
+            'Contributed to business applications, backend functionality, and database-driven workflows across commercial and freelance projects.',
+        keywords: 'DEVELOP · INTEGRATE · DELIVER',
         icon: Code2,
-    },
-    {
-        id: 'business-alignment',
-        number: '02',
-        title: 'Business & Technical Collaboration',
-        description:
-            'Collaborated with technical colleagues and business functions, including sales and marketing, in a professional multinational environment to understand requirements and support relevant software solutions.',
-        keywords: 'LISTEN · ALIGN · COLLABORATE',
-        icon: Handshake,
         featured: true,
     },
     {
-        id: 'performance-quality',
+        id: 'business-collaboration',
+        number: '02',
+        title: 'Business & Technical Collaboration',
+        description:
+            'Worked with technical teams and business functions to understand requirements, coordinate solutions, and support application needs.',
+        keywords: 'COMMUNICATE · ALIGN · COLLABORATE',
+        icon: Handshake,
+    },
+    {
+        id: 'telecom-performance',
         number: '03',
-        title: 'Performance & Service Quality',
+        title: 'Telecom Support & Performance',
         description:
-            'Delivered telecommunications support with individual performance and customer-satisfaction results documented in personal KPI records.',
-        keywords: 'PERFORMANCE · QUALITY',
-        icon: ChartNoAxesCombined,
+            'Handled network and connectivity issues in a KPI-driven ISP environment, supporting customer service quality and coordinated troubleshooting.',
+        keywords: 'NETWORKING · SUPPORT · RESOLVE',
+        icon: Network,
     },
     {
-        id: 'teamwork',
+        id: 'technical-troubleshooting',
         number: '04',
-        title: 'Teamwork & Issue Resolution',
+        title: 'Electronics & Technical Troubleshooting',
         description:
-            'Supported colleagues across technician queues, contributing to coordinated troubleshooting and customer issue resolution in a service-focused telecommunications environment.',
-        keywords: 'SUPPORT · TROUBLESHOOT · RESOLVE',
-        icon: UsersRound,
-    },
-    {
-        id: 'customer-service',
-        number: '05',
-        title: 'Customer-Focused Troubleshooting',
-        description:
-            'Helped hundreds of customers through electronics diagnosis and repair during authorized service-center employment and later through a separately operated independent repair shop.',
-        keywords: 'DIAGNOSE · REPAIR · ASSIST',
+            'Diagnosed and repaired electronic devices at component and circuit level through authorized service-center work and independent repair experience.',
+        keywords: 'DIAGNOSE · TEST · REPAIR',
         icon: Wrench,
     },
 ];
-
 export default function ProfessionalImpact({
     variant = 'default',
     title = 'Professional Impact',
-    subtitle = 'Beyond technical skills: collaborative delivery, documented service performance, practical troubleshooting, and an understanding of business and customer needs.',
+    subtitle = 'Practical contributions across software development, business collaboration, network support, and electronics troubleshooting.',
     showEyebrow = true,
 }: ProfessionalImpactProps) {
     return (
@@ -258,7 +297,14 @@ export default function ProfessionalImpact({
             className={`professional-impact professional-impact--${variant}`}
             aria-labelledby="professional-impact-title"
         >
+
             <div className="professional-impact__container">
+                <div
+                    className="professional-impact__header-mark"
+                    aria-hidden="true"
+                >
+                    <Award size={30} strokeWidth={1.4} />
+                </div>
                 <header className="professional-impact__header">
                     <div className="professional-impact__heading">
                         {showEyebrow && (
@@ -268,10 +314,12 @@ export default function ProfessionalImpact({
                             </span>
                         )}
 
+
                         <h2
                             className="professional-impact__title"
                             id="professional-impact-title"
                         >
+                            <span className='text-[#c9a96e]'>Achievements & </span>
                             {title}
                             <span className="professional-impact__title-dot">.</span>
                         </h2>
@@ -279,13 +327,7 @@ export default function ProfessionalImpact({
                         <p className="professional-impact__subtitle">
                             {subtitle}
                         </p>
-                    </div>
 
-                    <div
-                        className="professional-impact__header-mark"
-                        aria-hidden="true"
-                    >
-                        <Award size={30} strokeWidth={1.4} />
                     </div>
                 </header>
 
@@ -336,7 +378,21 @@ export default function ProfessionalImpact({
                         );
                     })}
                 </div>
+                <SectionLinkLine
+                    href="/resumes/Khaled_Professional_Certificates_and_Evidence.pdf"
+                    label="Certificates & Evidence"
+                    eyebrow="Download ( PDF )"
+                    icon={Download}
+                    downloads='khaled_professional_certificates_and_evidence.pdf'
+                />
             </div>
         </section>
     );
 }
+
+
+
+
+
+
+

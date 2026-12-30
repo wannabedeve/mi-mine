@@ -21,11 +21,11 @@ export default function Home() {
       {/* <NewHome /> */}
       <ProfessionalImpact />
 
-      <SectionLinkLine
+      {/* <SectionLinkLine
         href="/about"
         label="View Evidence"
         eyebrow="BACK IT UP"
-      />
+      /> */}
       {/* <EvidenceGallery /> */}
       {/* <Arrow />
       <FeaturedProj />
@@ -39,11 +39,6 @@ export default function Home() {
 
       <ScrollFlow />
 
-      <SectionLinkLine
-        href="/about"
-        label="View Evidence"
-        eyebrow="BACK IT UP"
-      />
       <Arrow />
 
       <SectionHeading

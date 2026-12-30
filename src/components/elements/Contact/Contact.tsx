@@ -401,8 +401,8 @@ export default function ContactMe() {
     return (
         <div className="contact-section bg-footer" id="contact-id">
             <div id="earth-bg" aria-hidden="true" />
-
             <div className="conact-content">
+                <div className="contact-world-bg" aria-hidden="true" />
                 <section id="hire" className="contact-panel">
                     <header className="contact-heading">
                         <span className="contact-eyebrow">

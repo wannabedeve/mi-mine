@@ -606,31 +606,458 @@
 //     )
 // }
 
+// 'use client';
+
+// import React from 'react';
+// import './skills.css';
+// import {
+//     Code2,
+//     Database,
+//     Workflow,
+//     Cpu,
+//     Network,
+//     CircuitBoard,
+//     Wrench,
+//     FlaskConical,
+// } from 'lucide-react';
+// import SectionHeading from '@/components/ui/SectionHead/SectionHead';
+
+// const icons = [
+//     Code2,          // 01. Full-Stack Development
+//     Database,       // 02. Backend, APIs & Databases
+//     Workflow,       // 03. Additional Backend Technologies
+//     FlaskConical,   // 04. Testing & Development Practices
+//     Cpu,            // 05. IoT & Embedded Systems
+//     Network,        // 06. Networking & Telecommunications
+//     CircuitBoard,   // 07. Electronics & Hardware
+//     Wrench,         // 08. Professional Strengths
+// ];
+
+// export default function SkillsPage() {
+//     return (
+//         <>
+//             <div className="sk-body mt-64">
+//                 <div className="my-52 ml-7">
+//                     <SectionHeading
+//                         number="01"
+//                         eyebrow="TECHNICAL SKILLS"
+//                         title="Full-Stack Development & "
+//                         highlight="Integration."
+//                         description="My primary focus is web application development, with an emphasis on backend functionality, REST APIs, databases, and application integration. My wider technical background includes testing, networking, IoT training, and electronics troubleshooting."
+//                         align="left"
+//                     />
+//                 </div>
+
+//                 {/* Sticky technical visuals */}
+//                 <div className="sticky-visual">
+//                     {icons.map((Icon, index) => (
+//                         <div
+//                             key={index}
+//                             className={`shape-container shape-${index + 1} mt-32`}
+//                         >
+//                             <Icon className="system-icon" />
+//                         </div>
+//                     ))}
+//                 </div>
+
+//                 {/* Skills content */}
+//                 <div className="content">
+//                     <section className="scroll-section s1">
+//                         <p className="focus-text">
+//                             01. Full-Stack Web Development
+//                         </p>
+//                         <br />
+//                         <br />
+
+//                         <p>
+//                             My main development focus is building web
+//                             application features, creating reusable
+//                             interfaces, and connecting frontend experiences
+//                             to backend services and application data.
+//                             My commercial experience and independent work
+//                             include modern JavaScript frameworks, CMS-driven
+//                             websites, and existing application maintenance.
+//                         </p>
+//                         <br />
+//                         <br />
+
+//                         <p className="description">
+//                             <strong>Core:</strong>{' '}
+//                             JavaScript, TypeScript, React, Next.js, Node.js
+//                             <br />
+//                             <strong>Frontend:</strong>{' '}
+//                             HTML5, CSS3, responsive design, reusable UI
+//                             components, Redux Toolkit
+//                             <br />
+//                             <strong>Backend frameworks:</strong>{' '}
+//                             NestJS, Express.js
+//                             <br />
+//                             <strong>CMS & application work:</strong>{' '}
+//                             Strapi, Payload CMS
+//                         </p>
+//                     </section>
+
+//                     <section className="scroll-section s2 mt-32">
+//                         <p className="focus-text">
+//                             02. Backend, APIs & Databases
+//                         </p>
+//                         <br />
+//                         <br />
+
+//                         <p>
+//                             I work across server-side functionality, API
+//                             development and integration, data persistence,
+//                             and application workflows. My experience includes
+//                             document and relational databases, ORM tools,
+//                             authentication-related implementation, and
+//                             connecting applications with external services.
+//                         </p>
+//                         <br />
+//                         <br />
+
+//                         <p className="description">
+//                             <strong>Backend:</strong>{' '}
+//                             Node.js, NestJS, Express.js, REST APIs
+//                             <br />
+//                             <strong>Databases:</strong>{' '}
+//                             MongoDB, PostgreSQL, MySQL, SQL Server
+//                             <br />
+//                             <strong>Data access:</strong>{' '}
+//                             Prisma, TypeORM, Mongoose, data modeling
+//                             <br />
+//                             <strong>Authentication & security:</strong>{' '}
+//                             JWT, role-based access control, authentication
+//                             fundamentals
+//                             <br />
+//                             <strong>Integrations:</strong>{' '}
+//                             MongoDB Atlas, Cloudinary, external APIs and
+//                             services
+//                         </p>
+//                     </section>
+
+//                     <section className="scroll-section s3 mt-32">
+//                         <p className="focus-text">
+//                             03. Additional Backend Technologies
+//                         </p>
+//                         <br />
+//                         <br />
+
+//                         <p>
+//                             My broader development background includes
+//                             experience with .NET technologies and exposure
+//                             to other server-side ecosystems. These skills
+//                             support my understanding of different application
+//                             architectures, but my primary professional
+//                             direction is JavaScript and TypeScript development.
+//                         </p>
+//                         <br />
+//                         <br />
+
+//                         <p className="description">
+//                             <strong>.NET:</strong>{' '}
+//                             C#, ASP.NET Core Web API, Entity Framework,
+//                             SQL Server, authentication and JWT concepts                            <br />
+//                             <strong>Other technologies:</strong>{' '}
+//                             Python, Django
+//                             <br />
+//                             <strong>Foundations:</strong>{' '}
+//                             MVC architecture, object-oriented programming,
+//                             data structures, algorithms, backend development
+//                             fundamentals
+//                         </p>
+//                     </section>
+
+//                     <section className="scroll-section s4 mt-32">
+//                         <p className="focus-text">
+//                             04. Testing & Development Practices
+//                         </p>
+//                         <br />
+//                         <br />
+
+//                         <p>
+//                             Manual testing and API validation.
+//                             <br />
+//                             Automated testing with Jest.
+//                             <br />
+//                             Unit-testing fundamentals.
+//                             <br />
+//                             Debugging and functional verification.
+//                         </p>
+//                         <br />
+//                         <br />
+
+//                         <p className="description">
+//                             <strong>Testing:</strong>{' '}
+//                             Postman, manual API testing, functional testing,
+//                             Jest, unit testing fundamentals
+//                             <br />
+//                             <strong>Development workflow:</strong>{' '}
+//                             Git, debugging, environment configuration,
+//                             code organization, maintainability
+//                             <br />
+//                             <strong>Additional foundations:</strong>{' '}
+//                             technical documentation, deployment concepts,
+//                             basic Docker and CI/CD familiarity
+//                         </p>
+//                     </section>
+
+//                     <section className="scroll-section s5 mt-32">
+//                         <p className="focus-text">
+//                             05. IoT Applications & Embedded Systems
+//                         </p>
+//                         <br />
+//                         <br />
+
+//                         <p>
+//                             My IoT knowledge comes from technical training
+//                             and project work involving connected devices,
+//                             communication protocols, and application-level
+//                             integration. This is a supporting technical
+//                             foundation rather than a claim of dedicated
+//                             professional IoT engineering employment.
+//                         </p>
+//                         <br />
+//                         <br />
+
+//                         <p className="description">
+//                             <strong>Communication:</strong>{' '}
+//                             MQTT, HTTP, device telemetry concepts
+//                             <br />
+//                             <strong>Platforms:</strong>{' '}
+//                             ThingsBoard, ThingWorx, Master of Things,
+//                             AWS IoT and Azure IoT Hub familiarity
+//                             <br />
+//                             <strong>Hardware & embedded:</strong>{' '}
+//                             Arduino, PIC16F87XA, Embedded C / MikroC,
+//                             sensor and device integration concepts,
+//                             FreeRTOS exposure
+//                             <br />
+//                             <strong>Data workflows:</strong>{' '}
+//                             IoT dashboards, monitoring concepts, cloud-based
+//                             data processing fundamentals
+//                         </p>
+//                     </section>
+
+//                     <section className="scroll-section s6 mt-32">
+//                         <p className="focus-text">
+//                             06. Networking, Linux & Telecommunications
+//                         </p>
+//                         <br />
+//                         <br />
+
+//                         <p>
+//                             My telecommunications support experience involved
+//                             connectivity troubleshooting, router configuration,
+//                             incident handling, and service-level requirements.
+//                             This background helps me understand network-related
+//                             issues that can affect applications and connected
+//                             systems.
+//                         </p>
+//                         <br />
+//                         <br />
+
+//                         <p className="description">
+//                             <strong>Networking:</strong>{' '}
+//                             TCP/IP, DHCP, VLANs, NAT, PPPoE, router
+//                             configuration and connectivity troubleshooting
+//                             <br />
+//                             <strong>Systems:</strong>{' '}
+//                             Linux fundamentals, Bash scripting fundamentals
+//                             <br />
+//                             <strong>Telecommunications:</strong>{' '}
+//                             VoIP and SIP concepts, familiarity with Asterisk,
+//                             FreePBX, Yeastar and related systems
+//                             <br />
+//                             <strong>Operations:</strong>{' '}
+//                             incident handling, customer support, service-level
+//                             and performance requirements
+//                         </p>
+//                     </section>
+
+//                     <section className="scroll-section s7 mt-32">
+//                         <p className="focus-text">
+//                             07. Electronics & Hardware Troubleshooting
+//                         </p>
+//                         <br />
+//                         <br />
+
+//                         <p>
+//                             My electronics technician experience developed
+//                             practical skills in fault isolation, component
+//                             diagnosis, and electronic device repair. These
+//                             skills complement my software background by
+//                             reinforcing systematic diagnosis and
+//                             problem-solving.
+//                         </p>
+//                         <br />
+//                         <br />
+
+//                         <p className="description">
+//                             Electronic device diagnostics, analog and digital
+//                             circuit fundamentals, AC/DC circuits, component
+//                             diagnosis, soldering and component replacement,
+//                             SMD component familiarity, multimeters,
+//                             oscilloscopes, circuit schematic interpretation,
+//                             microcontroller-based project work
+//                         </p>
+//                     </section>
+
+//                     <section className="scroll-section s8 mt-32">
+//                         <p className="focus-text">
+//                             08. Engineering & Professional Competencies
+//                         </p>
+//                         <br />
+//                         <br />
+
+//                         <p>
+//                             <strong>Application development:</strong>
+//                             {' '}working across frontend and backend layers.
+//                             <br />
+//                             <strong>API and data integration:</strong>
+//                             {' '}connecting services, databases, and
+//                             application components.
+//                             <br />
+//                             <strong>Testing and debugging:</strong>
+//                             {' '}checking behavior and investigating
+//                             implementation issues.
+//                             <br />
+//                             <strong>Systems troubleshooting:</strong>
+//                             {' '}applying structured diagnosis to software,
+//                             network, and hardware problems.
+//                             <br />
+//                             <strong>Technical adaptability:</strong>
+//                             {' '}learning tools and technologies to address
+//                             practical requirements.
+//                             <br />
+//                             <strong>Collaboration:</strong>
+//                             {' '}working with technical colleagues and
+//                             communicating with customers and business teams.
+//                         </p>
+//                     </section>
+//                 </div>
+//             </div>
+
+//             <section
+//                 className="about-strengths mx-9"
+//                 aria-labelledby="strengths-title"
+//             >
+//                 <div className="about-strengths__header">
+//                     <span className="about-strengths__eyebrow">
+//                         PROFESSIONAL PROFILE
+//                     </span>
+
+//                     <h2
+//                         id="strengths-title"
+//                         className="about-strengths__title"
+//                     >
+//                         My core <span>strengths</span>
+//                     </h2>
+
+//                     <p className="about-strengths__intro">
+//                         A software development foundation supported by
+//                         backend and API work, database integration,
+//                         systematic troubleshooting, and experience across
+//                         different technical environments.
+//                     </p>
+//                 </div>
+
+//                 <div className="about-strengths__grid">
+//                     <article className="about-strength">
+//                         <span className="about-strength__number">01</span>
+//                         <div>
+//                             <h3>Full-Stack Application Development</h3>
+//                             <p>
+//                                 Building web interfaces and contributing
+//                                 to backend functionality, APIs, and
+//                                 database-driven application features.
+//                             </p>
+//                         </div>
+//                     </article>
+
+//                     <article className="about-strength">
+//                         <span className="about-strength__number">02</span>
+//                         <div>
+//                             <h3>Backend & Data Integration</h3>
+//                             <p>
+//                                 Working with server-side functionality,
+//                                 REST APIs, databases, CMS platforms,
+//                                 and external services to support
+//                                 application workflows.
+//                             </p>
+//                         </div>
+//                     </article>
+
+//                     <article className="about-strength">
+//                         <span className="about-strength__number">03</span>
+//                         <div>
+//                             <h3>Structured Troubleshooting</h3>
+//                             <p>
+//                                 Investigating application errors, network
+//                                 connectivity issues, and electronics faults
+//                                 through a methodical problem-solving approach.
+//                             </p>
+//                         </div>
+//                     </article>
+
+//                     <article className="about-strength">
+//                         <span className="about-strength__number">04</span>
+//                         <div>
+//                             <h3>Technical Adaptability</h3>
+//                             <p>
+//                                 Drawing on software development, technical
+//                                 training, and systems experience to understand
+//                                 requirements and work across related technologies.
+//                             </p>
+//                         </div>
+//                     </article>
+//                 </div>
+
+//                 <aside className="about-strengths__note">
+//                     <span className="about-strengths__note-label">
+//                         SKILLS & PROFICIENCY
+//                     </span>
+//                     <p>
+//                         This profile combines professional experience,
+//                         freelance and independent projects, technical
+//                         training, and foundational knowledge. Not every
+//                         listed technology was used in a commercial role.
+//                         Proficiency varies by technology, and the relevant
+//                         project or responsibility provides the best context
+//                         for evaluating hands-on experience.
+//                     </p>
+//                 </aside>
+//             </section>
+//         </>
+//     );
+// }
+
 'use client';
 
 import React from 'react';
 import './skills.css';
+
 import {
     Code2,
     Database,
     Workflow,
+    FlaskConical,
     Cpu,
     Network,
     CircuitBoard,
     Wrench,
-    FlaskConical,
 } from 'lucide-react';
+
 import SectionHeading from '@/components/ui/SectionHead/SectionHead';
 
 const icons = [
     Code2,          // 01. Full-Stack Development
     Database,       // 02. Backend, APIs & Databases
-    Workflow,       // 03. Additional Backend Technologies
-    FlaskConical,   // 04. Testing & Development Practices
-    Cpu,            // 05. IoT & Embedded Systems
-    Network,        // 06. Networking & Telecommunications
-    CircuitBoard,   // 07. Electronics & Hardware
-    Wrench,         // 08. Professional Strengths
+    Workflow,       // 03. Additional Development Technologies
+    Network,        // 04. DevOps, Linux & Infrastructure
+    FlaskConical,   // 05. Testing & Development Practices
+    Cpu,            // 06. IoT & Embedded Systems
+    Network,        // 07. Networking & Telecommunications
+    CircuitBoard,   // 08. Electronics & Hardware
 ];
 
 export default function SkillsPage() {
@@ -642,8 +1069,8 @@ export default function SkillsPage() {
                         number="01"
                         eyebrow="TECHNICAL SKILLS"
                         title="Full-Stack Development & "
-                        highlight="Integration."
-                        description="My primary focus is web application development, with an emphasis on backend functionality, REST APIs, databases, and application integration. My wider technical background includes testing, networking, IoT training, and electronics troubleshooting."
+                        highlight="Systems Integration."
+                        description="My primary focus is full-stack application development, with an emphasis on backend services, APIs, databases, and application integration. My broader technical foundation includes Linux, infrastructure, networking, IoT, embedded systems, and electronics."
                         align="left"
                     />
                 </div>
@@ -662,22 +1089,25 @@ export default function SkillsPage() {
 
                 {/* Skills content */}
                 <div className="content">
+
+                    {/* 01. Full-Stack Development */}
                     <section className="scroll-section s1">
                         <p className="focus-text">
                             01. Full-Stack Web Development
                         </p>
+
                         <br />
                         <br />
 
                         <p>
-                            My main development focus is building web
-                            application features, creating reusable
-                            interfaces, and connecting frontend experiences
-                            to backend services and application data.
-                            My commercial experience and independent work
-                            include modern JavaScript frameworks, CMS-driven
-                            websites, and existing application maintenance.
+                            My primary development focus is building business
+                            web applications, developing reusable interfaces,
+                            and connecting frontend experiences with backend
+                            services and application data. My experience spans
+                            commercial development, freelance projects, CMS
+                            integration, and existing application maintenance.
                         </p>
+
                         <br />
                         <br />
 
@@ -692,26 +1122,29 @@ export default function SkillsPage() {
                             <strong>Backend frameworks:</strong>{' '}
                             NestJS, Express.js
                             <br />
-                            <strong>CMS & application work:</strong>{' '}
-                            Strapi, Payload CMS
+                            <strong>CMS & application development:</strong>{' '}
+                            Strapi, Payload CMS, WordPress
                         </p>
                     </section>
 
+                    {/* 02. Backend, APIs & Databases */}
                     <section className="scroll-section s2 mt-32">
                         <p className="focus-text">
                             02. Backend, APIs & Databases
                         </p>
+
                         <br />
                         <br />
 
                         <p>
-                            I work across server-side functionality, API
-                            development and integration, data persistence,
-                            and application workflows. My experience includes
-                            document and relational databases, ORM tools,
-                            authentication-related implementation, and
-                            connecting applications with external services.
+                            Working across server-side functionality, REST
+                            APIs, data persistence, authentication, and
+                            application integration. My experience includes
+                            relational and document databases, data-access
+                            tools, and connecting applications with external
+                            services.
                         </p>
+
                         <br />
                         <br />
 
@@ -725,9 +1158,9 @@ export default function SkillsPage() {
                             <strong>Data access:</strong>{' '}
                             Prisma, TypeORM, Mongoose, data modeling
                             <br />
-                            <strong>Authentication & security:</strong>{' '}
-                            JWT, role-based access control, authentication
-                            fundamentals
+                            <strong>Authentication:</strong>{' '}
+                            JWT, authentication fundamentals, role-based
+                            access control
                             <br />
                             <strong>Integrations:</strong>{' '}
                             MongoDB Atlas, Cloudinary, external APIs and
@@ -735,88 +1168,135 @@ export default function SkillsPage() {
                         </p>
                     </section>
 
+                    {/* 03. Additional Development Technologies */}
                     <section className="scroll-section s3 mt-32">
                         <p className="focus-text">
-                            03. Additional Backend Technologies
+                            03. Additional Development Technologies
                         </p>
+
                         <br />
                         <br />
 
                         <p>
                             My broader development background includes
-                            experience with .NET technologies and exposure
-                            to other server-side ecosystems. These skills
-                            support my understanding of different application
-                            architectures, but my primary professional
-                            direction is JavaScript and TypeScript development.
+                            experience and project-based exposure to different
+                            backend ecosystems. These technologies complement
+                            my primary JavaScript and TypeScript direction and
+                            strengthen my understanding of application
+                            architecture and programming concepts.
                         </p>
+
                         <br />
                         <br />
 
                         <p className="description">
                             <strong>.NET:</strong>{' '}
                             C#, ASP.NET Core Web API, Entity Framework,
-                            SQL Server, authentication and JWT concepts,
-                            data binding
+                            SQL Server, authentication and JWT concepts
                             <br />
-                            <strong>Other technologies:</strong>{' '}
-                            Python, Django
+                            <strong>Python:</strong>{' '}
+                            Python 3, Django
                             <br />
-                            <strong>Foundations:</strong>{' '}
-                            MVC architecture, object-oriented programming,
-                            data structures, algorithms, backend development
-                            fundamentals
+                            <strong>Programming foundations:</strong>{' '}
+                            C/C++, object-oriented programming, MVC,
+                            data structures, algorithms
                         </p>
                     </section>
 
+                    {/* 04. DevOps, Linux & Infrastructure */}
                     <section className="scroll-section s4 mt-32">
                         <p className="focus-text">
-                            04. Testing & Development Practices
+                            04. DevOps, Linux & Infrastructure
                         </p>
+
                         <br />
                         <br />
 
                         <p>
-                            I use manual checks and API testing to investigate
-                            issues and verify application behavior. My
-                            automated testing experience includes working
-                            with Jest, and I am continuing to strengthen
-                            test coverage and testing practices in my
-                            development work.
+                            My infrastructure foundation supports an
+                            understanding of how applications operate within
+                            server environments. It includes Linux
+                            administration fundamentals, command-line tools,
+                            web server concepts, version control, and
+                            introductory deployment practices.
                         </p>
+
                         <br />
                         <br />
 
                         <p className="description">
-                            <strong>Testing:</strong>{' '}
-                            Postman, manual API testing, functional testing,
-                            Jest, unit testing fundamentals
+                            <strong>Operating systems:</strong>{' '}
+                            Linux environments, basic system administration
                             <br />
-                            <strong>Development workflow:</strong>{' '}
-                            Git, debugging, environment configuration,
-                            code organization, maintainability
+                            <strong>Command line:</strong>{' '}
+                            Bash scripting fundamentals
                             <br />
-                            <strong>Additional foundations:</strong>{' '}
-                            technical documentation, deployment concepts,
-                            basic Docker and CI/CD familiarity
+                            <strong>Web infrastructure:</strong>{' '}
+                            Apache2, web server fundamentals
+                            <br />
+                            <strong>Development operations:</strong>{' '}
+                            Git, GitHub, environment configuration,
+                            deployment fundamentals
+                            <br />
+                            <strong>DevOps concepts:</strong>{' '}
+                            Docker and CI/CD introductory familiarity
                         </p>
                     </section>
 
+                    {/* 05. Testing & Development Practices */}
                     <section className="scroll-section s5 mt-32">
                         <p className="focus-text">
-                            05. IoT Applications & Embedded Systems
+                            05. Testing & Development Practices
                         </p>
+
                         <br />
                         <br />
 
                         <p>
-                            My IoT knowledge comes from technical training
-                            and project work involving connected devices,
-                            communication protocols, and application-level
-                            integration. This is a supporting technical
-                            foundation rather than a claim of dedicated
-                            professional IoT engineering employment.
+                            Applying structured testing and debugging
+                            practices to verify application behavior,
+                            investigate defects, and improve implementation
+                            quality throughout development.
                         </p>
+
+                        <br />
+                        <br />
+
+                        <p className="description">
+                            <strong>API & functional testing:</strong>{' '}
+                            Postman, manual API validation, functional checks
+                            <br />
+                            <strong>Automated testing:</strong>{' '}
+                            Jest and unit-testing fundamentals
+                            <br />
+                            <strong>Debugging:</strong>{' '}
+                            Application troubleshooting and issue
+                            investigation
+                            <br />
+                            <strong>Development workflow:</strong>{' '}
+                            Git, code organization, technical documentation,
+                            maintainability
+                        </p>
+                    </section>
+
+                    {/* 06. IoT & Embedded Systems */}
+                    <section className="scroll-section s6 mt-32">
+                        <p className="focus-text">
+                            06. IoT & Embedded Systems
+                        </p>
+
+                        <br />
+                        <br />
+
+                        <p>
+                            My IoT background comes from technical training
+                            and project work involving connected devices,
+                            communication protocols, embedded programming,
+                            and application-level integration. It provides
+                            additional understanding of how physical devices
+                            exchange data with software platforms.
+                        </p>
+
                         <br />
                         <br />
 
@@ -824,36 +1304,43 @@ export default function SkillsPage() {
                             <strong>Communication:</strong>{' '}
                             MQTT, HTTP, device telemetry concepts
                             <br />
-                            <strong>Platforms:</strong>{' '}
+                            <strong>IoT platforms:</strong>{' '}
                             ThingsBoard, ThingWorx, Master of Things,
                             AWS IoT and Azure IoT Hub familiarity
                             <br />
-                            <strong>Hardware & embedded:</strong>{' '}
-                            Arduino, PIC16F87XA, Embedded C / MikroC,
-                            sensor and device integration concepts,
+                            <strong>Embedded development:</strong>{' '}
+                            Arduino, PIC16F87XA, Embedded C, MikroC,
                             FreeRTOS exposure
                             <br />
+                            <strong>Device integration:</strong>{' '}
+                            Sensors, connected devices, data acquisition,
+                            application integration
+                            <br />
                             <strong>Data workflows:</strong>{' '}
-                            IoT dashboards, monitoring concepts, cloud-based
-                            data processing fundamentals
+                            IoT dashboards, monitoring and cloud data
+                            processing fundamentals
                         </p>
                     </section>
 
-                    <section className="scroll-section s6 mt-32">
+                    {/* 07. Networking & Telecommunications */}
+                    <section className="scroll-section s7 mt-32">
                         <p className="focus-text">
-                            06. Networking, Linux & Telecommunications
+                            07. Networking & Telecommunications
                         </p>
+
                         <br />
                         <br />
 
                         <p>
                             My telecommunications support experience involved
-                            connectivity troubleshooting, router configuration,
-                            incident handling, and service-level requirements.
-                            This background helps me understand network-related
-                            issues that can affect applications and connected
+                            diagnosing connectivity issues, troubleshooting
+                            routers and network services, and handling
+                            technical incidents in an ISP environment.
+                            This background helps me understand the network
+                            layer underlying web applications and connected
                             systems.
                         </p>
+
                         <br />
                         <br />
 
@@ -862,82 +1349,60 @@ export default function SkillsPage() {
                             TCP/IP, DHCP, VLANs, NAT, PPPoE, router
                             configuration and connectivity troubleshooting
                             <br />
-                            <strong>Systems:</strong>{' '}
-                            Linux fundamentals, Bash scripting fundamentals
-                            <br />
                             <strong>Telecommunications:</strong>{' '}
-                            VoIP and SIP concepts, familiarity with Asterisk,
-                            FreePBX, Yeastar and related systems
+                            VoIP, SIP concepts, familiarity with Asterisk,
+                            FreePBX and Yeastar
                             <br />
-                            <strong>Operations:</strong>{' '}
-                            incident handling, customer support, service-level
-                            and performance requirements
+                            <strong>Network operations:</strong>{' '}
+                            Incident handling, CRM workflows, customer
+                            support, service-level requirements
                         </p>
                     </section>
 
-                    <section className="scroll-section s7 mt-32">
+                    {/* 08. Electronics & Hardware */}
+                    <section className="scroll-section s8 mt-32">
                         <p className="focus-text">
-                            07. Electronics & Hardware Troubleshooting
+                            08. Electronics & Hardware Troubleshooting
                         </p>
+
                         <br />
                         <br />
 
                         <p>
                             My electronics technician experience developed
-                            practical skills in fault isolation, component
-                            diagnosis, and electronic device repair. These
-                            skills complement my software background by
-                            reinforcing systematic diagnosis and
-                            problem-solving.
+                            practical skills in hardware diagnostics,
+                            component-level troubleshooting, circuit
+                            fundamentals, and systematic fault isolation.
+                            These foundations also support my understanding
+                            of embedded and connected-device systems.
                         </p>
+
                         <br />
                         <br />
 
                         <p className="description">
-                            Electronic device diagnostics, analog and digital
-                            circuit fundamentals, AC/DC circuits, component
-                            diagnosis, soldering and component replacement,
-                            SMD component familiarity, multimeters,
-                            oscilloscopes, circuit schematic interpretation,
-                            microcontroller-based project work
-                        </p>
-                    </section>
-
-                    <section className="scroll-section s8 mt-32">
-                        <p className="focus-text">
-                            08. Professional Strengths
-                        </p>
-                        <br />
-                        <br />
-
-                        <p>
-                            <strong>Application development:</strong>
-                            {' '}working across frontend and backend layers.
+                            <strong>Electronics:</strong>{' '}
+                            Analog and digital circuits, AC/DC fundamentals
                             <br />
-                            <strong>API and data integration:</strong>
-                            {' '}connecting services, databases, and
-                            application components.
+                            <strong>Hardware diagnostics:</strong>{' '}
+                            Component testing, fault isolation, circuit
+                            troubleshooting
                             <br />
-                            <strong>Testing and debugging:</strong>
-                            {' '}checking behavior and investigating
-                            implementation issues.
+                            <strong>Repair techniques:</strong>{' '}
+                            Soldering, component replacement, SMD familiarity
                             <br />
-                            <strong>Systems troubleshooting:</strong>
-                            {' '}applying structured diagnosis to software,
-                            network, and hardware problems.
+                            <strong>Test instruments:</strong>{' '}
+                            Multimeters, oscilloscopes
                             <br />
-                            <strong>Technical adaptability:</strong>
-                            {' '}learning tools and technologies to address
-                            practical requirements.
-                            <br />
-                            <strong>Collaboration:</strong>
-                            {' '}working with technical colleagues and
-                            communicating with customers and business teams.
+                            <strong>Technical interpretation:</strong>{' '}
+                            Circuit schematics and microcontroller-based
+                            project work
                         </p>
                     </section>
                 </div>
             </div>
 
+            {/* Professional strengths */}
             <section
                 className="about-strengths mx-9"
                 aria-labelledby="strengths-title"
@@ -955,10 +1420,9 @@ export default function SkillsPage() {
                     </h2>
 
                     <p className="about-strengths__intro">
-                        A software development foundation supported by
-                        backend and API work, database integration,
-                        systematic troubleshooting, and experience across
-                        different technical environments.
+                        Combining application development with backend
+                        integration, infrastructure awareness, and
+                        systematic technical problem-solving.
                     </p>
                 </div>
 
@@ -966,11 +1430,10 @@ export default function SkillsPage() {
                     <article className="about-strength">
                         <span className="about-strength__number">01</span>
                         <div>
-                            <h3>Full-Stack Application Development</h3>
+                            <h3>Full-Stack Development</h3>
                             <p>
-                                Building web interfaces and contributing
-                                to backend functionality, APIs, and
-                                database-driven application features.
+                                Building web applications across frontend,
+                                backend, APIs, and database-driven workflows.
                             </p>
                         </div>
                     </article>
@@ -978,12 +1441,10 @@ export default function SkillsPage() {
                     <article className="about-strength">
                         <span className="about-strength__number">02</span>
                         <div>
-                            <h3>Backend & Data Integration</h3>
+                            <h3>System & Data Integration</h3>
                             <p>
-                                Working with server-side functionality,
-                                REST APIs, databases, CMS platforms,
-                                and external services to support
-                                application workflows.
+                                Connecting application components, databases,
+                                external services, and connected systems.
                             </p>
                         </div>
                     </article>
@@ -991,11 +1452,10 @@ export default function SkillsPage() {
                     <article className="about-strength">
                         <span className="about-strength__number">03</span>
                         <div>
-                            <h3>Structured Troubleshooting</h3>
+                            <h3>Technical Troubleshooting</h3>
                             <p>
-                                Investigating application errors, network
-                                connectivity issues, and electronics faults
-                                through a methodical problem-solving approach.
+                                Investigating software, network, and hardware
+                                issues through structured diagnosis.
                             </p>
                         </div>
                     </article>
@@ -1003,11 +1463,11 @@ export default function SkillsPage() {
                     <article className="about-strength">
                         <span className="about-strength__number">04</span>
                         <div>
-                            <h3>Technical Adaptability</h3>
+                            <h3>Cross-Domain Technical Understanding</h3>
                             <p>
-                                Drawing on software development, technical
-                                training, and systems experience to understand
-                                requirements and work across related technologies.
+                                Applying knowledge across software,
+                                infrastructure, networking, electronics,
+                                and connected devices.
                             </p>
                         </div>
                     </article>
@@ -1019,12 +1479,12 @@ export default function SkillsPage() {
                     </span>
                     <p>
                         This profile combines professional experience,
-                        freelance and independent projects, technical
-                        training, and foundational knowledge. Not every
-                        listed technology was used in a commercial role.
-                        Proficiency varies by technology, and the relevant
-                        project or responsibility provides the best context
-                        for evaluating hands-on experience.
+                        freelance and personal projects, technical training,
+                        and foundational knowledge. Not every listed
+                        technology was used in a commercial role.
+                        Proficiency varies by technology and is best
+                        understood through the relevant projects and
+                        responsibilities.
                     </p>
                 </aside>
             </section>
@@ -1495,3 +1955,635 @@ export default function SkillsPage() {
 //         </div>
 //     )
 // }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// /* ===============================
+//    Config & Variables
+// ================================ */
+// :root {
+//   /* --bg: #080808; */
+//   --text-muted: #444;
+//   --text-light: #e5e5e5;
+//   --accent: #d4c5a3;
+
+//   timeline-scope: --s1, --s2, --s3, --s4, --s5, --s6, --s7;
+// }
+
+// /* ===============================
+//    Base / Reset
+// ================================ */
+
+// .sk-body {
+//   /* margin: 0; */
+//   /* margin-top: -80%; */
+//   padding: 0;
+//   max-width: 100%;
+//   overflow-x: clip; /* STRONGER than hidden */
+//   /* background: var(--bg); */
+//   color: var(--text-light);
+//   font-family: "Manrope", sans-serif;
+//   -webkit-font-smoothing: antialiased;
+// }
+
+// /* ===============================
+//    Sticky Visual (Desktop)
+// ================================ */
+// .sticky-visual {
+//   position: fixed;
+//   top: 0;
+//   right: 0;
+//   width: 50%;
+//   height: 100svh; /* mobile-safe */
+//   display: grid;
+//   place-items: center;
+//   z-index: 10;
+//   pointer-events: none;
+//   border-left: 1px solid rgba(255, 255, 255, 0.05);
+//   overflow: hidden;
+// }
+
+// /* ===============================
+//    Shapes Container
+// ================================ */
+// .shape-container {
+//   position: absolute;
+//   width: clamp(200px, 60vw, 400px);
+//   height: clamp(200px, 60vw, 400px);
+//   display: grid;
+//   place-items: center;
+//   opacity: 0;
+
+//   animation-name: shape-fade;
+//   animation-fill-mode: both;
+//   animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+// }
+
+// /* Timeline bindings */
+// .shape-1 {
+//   animation-timeline: --s1;
+// }
+// .shape-2 {
+//   animation-timeline: --s2;
+// }
+// .shape-3 {
+//   animation-timeline: --s3;
+// }
+// .shape-4 {
+//   animation-timeline: --s4;
+// }
+// .shape-5 {
+//   animation-timeline: --s5;
+// }
+// .shape-6 {
+//   animation-timeline: --s6;
+// }
+// .shape-7 {
+//   animation-timeline: --s7;
+// }
+
+// /* ===============================
+//    Content (Left)
+// ================================ */
+// .content {
+//   width: 50%;
+//   padding-bottom: 20svh;
+//   position: relative;
+//   z-index: 20;
+// }
+
+// /* min-height: 90svh; */
+// /* header {
+//   display: flex;
+//   align-items: center;
+//   padding-left: 10vw;
+// } */
+
+// .scroll-section {
+//   min-height: 70svh;
+//   display: flex;
+//   flex-direction: column;
+//   justify-content: center;
+//   padding-left: 10vw;
+//   padding-right: 2rem;
+
+//   view-timeline-axis: block;
+//   view-timeline-inset: 40% 40%;
+// }
+
+// /* Timeline names */
+// .s1 {
+//   view-timeline-name: --s1;
+// }
+// .s2 {
+//   view-timeline-name: --s2;
+// }
+// .s3 {
+//   view-timeline-name: --s3;
+// }
+// .s4 {
+//   view-timeline-name: --s4;
+// }
+// .s5 {
+//   view-timeline-name: --s5;
+// }
+// .s6 {
+//   view-timeline-name: --s6;
+// }
+// .s7 {
+//   view-timeline-name: --s7;
+// }
+
+// .closing-section {
+//   min-height: 60svh;
+//   display: flex;
+//   align-items: center;
+//   padding-left: 10vw;
+//   border-top: 1px solid rgba(255, 255, 255, 0.1);
+//   /* margin-top: 10svh; */
+// }
+
+// /* ===============================
+//    Typography
+// ================================ */
+// /* .sk-h1 {
+//   font-size: 1.5rem;
+//   letter-spacing: 0.2em;
+//   text-transform: uppercase;
+//   font-weight: 300;
+//   margin: 0;
+//   color: var(--accent);
+//   opacity: 0.8;
+// } */
+
+// /* .title-large {
+//   display: block;
+//   font-size: clamp(3rem, 6vw, 5rem);
+//   font-weight: 800;
+//   letter-spacing: -0.02em;
+//   line-height: 1;
+// } */
+
+// .focus-text {
+//   font-size: clamp(2rem, 5vw, 3.5rem);
+//   font-weight: 600;
+//   line-height: 1.1;
+//   /* color: white; */
+//   color: var(--accent);
+
+//   max-width: 32rem;
+//   margin: 0;
+
+//   animation: content-focus linear both;
+//   animation-timeline: view();
+//   animation-range: cover 0% cover 100%;
+// }
+
+// .description {
+//   font-size: 1.2rem;
+//   color: white;
+//   /* margin-top: 1.5rem; */
+//   max-width: 26rem;
+//   line-height: 1.7;
+//   font-weight: 300;
+//   border-left: 2px solid var(--accent);
+//   padding-left: 1.5rem;
+
+//   animation: content-focus linear both;
+//   animation-timeline: view();
+//   animation-range: cover 0% cover 100%;
+// }
+
+// /* ===============================
+//    Shapes (Responsive)
+// ================================ */
+// .circle-outline,
+// .grid-lines,
+// .balance,
+// .light-orb {
+//   width: clamp(180px, 55vw, 300px);
+//   height: clamp(180px, 55vw, 300px);
+// }
+
+// .circle-outline {
+//   border: 2px solid var(--text-light);
+//   border-radius: 50%;
+//   box-shadow: 0 0 60px rgba(255, 255, 255, 0.05);
+// }
+
+// .stone-block {
+//   width: clamp(180px, 55vw, 260px);
+//   height: clamp(240px, 65vw, 340px);
+//   background: linear-gradient(135deg, #333, #111);
+//   border-radius: 4px;
+//   position: relative;
+//   overflow: hidden;
+// }
+
+// .grid-lines {
+//   display: grid;
+//   grid-template-columns: 1fr 1fr;
+//   gap: 20px;
+// }
+
+// .balance {
+//   position: relative;
+// }
+
+// .b-circle {
+//   position: absolute;
+//   width: 50%;
+//   height: 50%;
+//   border-radius: 50%;
+//   mix-blend-mode: exclusion;
+// }
+
+// /* ===============================
+//    Progress Indicators
+// ================================ */
+// /* .desktop-progress {
+//   position: absolute;
+//   inset-inline-start: 0;
+//   top: 0;
+//   width: 3px;
+//   height: 100%;
+//   background: var(--accent);
+//   transform-origin: top;
+//   transform: scaleY(0);
+//   animation: progress-grow linear;
+//   animation-timeline: scroll();
+// } */
+
+// /* ===============================
+//    Animations
+// ================================ */
+// @keyframes shape-fade {
+//   entry 0% {
+//     opacity: 0;
+//     transform: translateY(40px) scale(0.7);
+//   }
+//   entry 100% {
+//     opacity: 1;
+//     transform: none;
+//   }
+//   exit 100% {
+//     opacity: 0;
+//     transform: translateY(-40px) scale(1.1);
+//   }
+// }
+
+// @keyframes content-focus {
+//   0% {
+//     opacity: 0;
+//     transform: scale(0.5) translateY(40px);
+//   }
+//   50% {
+//     opacity: 1;
+//     transform: none;
+//   }
+//   100% {
+//     opacity: 0;
+//     transform: scale(0.95) translateY(-40px);
+//   }
+// }
+
+// /* @keyframes progress-grow {
+//   to { transform: scaleY(1); }
+// } */
+
+// /* ===============================
+//    Mobile Fix (CRITICAL)
+// ================================ */
+// @media (max-width: 768px) {
+//   .sticky-visual {
+//     position: absolute; /* FIX */
+//     inset: 0;
+//     width: 100%;
+//     z-index: -1;
+//     opacity: 0.12;
+//     border-left: none;
+//   }
+
+//   .description {
+//     /* margin-left: -9%; */
+//     /* padding-right: 10%; */
+//     /* padding-left: 0; */
+//   }
+
+//   .content {
+//     width: 100%;
+//     /* margin-left: 1.5rem; */
+//   }
+
+//   .scroll-section,
+//   .closing-section {
+//     /* padding-left: 1.5rem;
+//     padding-right: 1.5rem; */
+//   }
+
+//   .desktop-progress {
+//     display: none;
+//   }
+//   /*
+//   .focus-text {
+//     color: var(--accent);
+//   } */
+
+//   .system-icon {
+//     width: clamp(180px, 55vw, 300px);
+//     height: clamp(180px, 55vw, 300px);
+//     stroke: var(--accent);
+//     stroke-width: 2;
+
+//     animation-name: shape-fade;
+//     animation-fill-mode: both;
+//     animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+//   }
+// }
+
+// .system-icon {
+//   width: clamp(180px, 55vw, 300px);
+//   height: clamp(180px, 55vw, 300px);
+//   stroke: var(--accent);
+//   stroke-width: 2;
+
+//   animation-name: shape-fade;
+//   animation-fill-mode: both;
+//   animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+// }
+
+// /* =========================================
+//    ABOUT — CORE STRENGTHS
+//    Premium Obsidian Gold | Responsive
+//    ========================================= */
+
+// .about-strengths {
+//   --strength-gold: #e0bd78;
+//   --strength-text: #c5cad2;
+//   --strength-heading: #f7f7f8;
+//   --strength-border: rgb(212 175 105 / 24%);
+
+//   /* box-sizing: border-box; */
+//   /* width: 95%;
+//   max-width: 100%;
+//   min-width: 0; */
+//   margin-top: clamp(3rem, 7vw, 5.5rem);
+//   color: var(--strength-text);
+//   overflow-wrap: anywhere;
+// }
+
+// .about-strengths *,
+// .about-strengths *::before,
+// .about-strengths *::after {
+//   box-sizing: border-box;
+// }
+
+// .about-strengths__header {
+//   width: 100%;
+//   max-width: 680px;
+//   min-width: 0;
+//   margin-bottom: clamp(1.75rem, 4vw, 3rem);
+// }
+
+// .about-strengths__eyebrow {
+//   display: inline-block;
+//   margin-bottom: 0.85rem;
+//   color: var(--strength-gold);
+//   font-size: 0.72rem;
+//   font-weight: 700;
+//   line-height: 1.6;
+//   letter-spacing: 0.16em;
+//   overflow-wrap: anywhere;
+// }
+
+// .about-strengths__title {
+//   max-width: 100%;
+//   margin: 0;
+//   color: var(--strength-heading);
+//   font-size: clamp(1.9rem, 5vw, 3.1rem);
+//   font-weight: 600;
+//   line-height: 1.2;
+//   letter-spacing: -0.04em;
+//   overflow-wrap: anywhere;
+//   text-wrap: balance;
+// }
+
+// .about-strengths__title span {
+//   color: var(--strength-gold);
+// }
+
+// .about-strengths__intro {
+//   max-width: 560px;
+//   margin: 1rem 0 0;
+//   color: #c5cad2;
+//   font-size: 1rem;
+//   line-height: 1.8;
+//   overflow-wrap: anywhere;
+// }
+
+// /* Responsive card grid */
+// .about-strengths__grid {
+//   display: grid;
+//   grid-template-columns: repeat(2, minmax(0, 1fr));
+//   gap: 1rem;
+//   width: 100%;
+//   min-width: 0;
+// }
+
+// /* Individual cards */
+// .about-strength {
+//   position: relative;
+//   display: grid;
+//   grid-template-columns: 2rem minmax(0, 1fr);
+//   align-content: start;
+//   align-items: start;
+//   gap: 0.85rem;
+
+//   width: 100%;
+//   min-width: 0;
+//   padding: clamp(1rem, 2.5vw, 1.5rem);
+
+//   background: linear-gradient(145deg, rgb(27 35 47 / 96%), rgb(17 23 33 / 98%));
+
+//   border: 1px solid var(--strength-border);
+//   border-radius: 8px;
+
+//   box-shadow:
+//     inset 0 1px 0 rgb(255 255 255 / 3%),
+//     0 8px 24px rgb(0 0 0 / 12%);
+
+//   transition:
+//     border-color 180ms ease,
+//     background-color 180ms ease,
+//     transform 180ms ease;
+// }
+
+// .about-strength:hover {
+//   border-color: rgb(224 189 120 / 55%);
+//   background: linear-gradient(145deg, rgb(34 42 54 / 98%), rgb(20 26 36 / 99%));
+// }
+
+// .about-strength__number {
+//   display: grid;
+//   place-items: center;
+
+//   width: 2rem;
+//   min-height: 2rem;
+//   padding: 0.25rem;
+
+//   color: #f1d69e;
+//   background: rgb(212 175 105 / 12%);
+//   border: 1px solid rgb(212 175 105 / 28%);
+//   border-radius: 5px;
+
+//   font-family: monospace;
+//   font-size: 0.8rem;
+//   font-weight: 700;
+//   line-height: 1.2;
+// }
+
+// .about-strength > div {
+//   min-width: 0;
+// }
+
+// .about-strength h3 {
+//   margin: 0;
+//   color: #f7f7f8;
+//   font-size: clamp(0.98rem, 1.7vw, 1.12rem);
+//   font-weight: 650;
+//   line-height: 1.5;
+//   letter-spacing: -0.015em;
+//   overflow-wrap: anywhere;
+//   hyphens: auto;
+// }
+
+// .about-strength p {
+//   max-width: 100%;
+//   margin: 0.65rem 0 0;
+//   color: #c5cad2;
+//   font-size: 0.93rem;
+//   line-height: 1.8;
+//   overflow-wrap: anywhere;
+//   word-break: normal;
+// }
+
+// /* Skills accuracy note */
+// .about-strengths__note {
+//   display: grid;
+//   grid-template-columns: minmax(0, 115px) minmax(0, 1fr);
+//   align-items: start;
+//   gap: 0.75rem 1rem;
+
+//   width: 100%;
+//   min-width: 0;
+//   margin-top: 1.5rem;
+//   padding: 1.25rem;
+
+//   background: rgb(212 175 105 / 6%);
+//   border: 1px solid rgb(212 175 105 / 22%);
+//   border-left: 3px solid var(--strength-gold);
+//   border-radius: 6px;
+// }
+
+// .about-strengths__note-label {
+//   color: var(--strength-gold);
+//   font-size: 0.7rem;
+//   font-weight: 750;
+//   line-height: 1.7;
+//   letter-spacing: 0.09em;
+//   overflow-wrap: anywhere;
+// }
+
+// .about-strengths__note p {
+//   min-width: 0;
+//   margin: 0;
+//   color: #d0d4db;
+//   font-size: 0.88rem;
+//   line-height: 1.8;
+//   overflow-wrap: anywhere;
+// }
+
+// /* Tablet and mobile */
+// @media (max-width: 640px) {
+//   .about-strengths__grid {
+//     grid-template-columns: minmax(0, 1fr);
+//     gap: 0.85rem;
+//   }
+
+//   .about-strength {
+//     padding: 1.15rem;
+//   }
+
+//   .about-strengths__note {
+//     grid-template-columns: minmax(0, 1fr);
+//     gap: 0.45rem;
+//     padding: 1rem;
+//   }
+// }
+
+// /* Very narrow screens */
+// @media (max-width: 360px) {
+//   .about-strength {
+//     grid-template-columns: 1.75rem minmax(0, 1fr);
+//     gap: 0.65rem;
+//     padding: 0.9rem;
+//   }
+
+//   .about-strength__number {
+//     width: 1.75rem;
+//     min-height: 1.75rem;
+//     font-size: 0.72rem;
+//   }
+
+//   .about-strength h3 {
+//     font-size: 0.95rem;
+//   }
+
+//   .about-strength p {
+//     font-size: 0.88rem;
+//   }
+// }
+
+// /* Accessible motion */
+// @media (prefers-reduced-motion: no-preference) {
+//   .about-strength:hover {
+//     transform: translateY(-2px);
+//   }
+// }
+
+// @media (prefers-reduced-motion: reduce) {
+//   .about-strength {
+//     transition: none;
+//   }
+// }
+
+// /* Timeline bindings already exist */
+// /* .shape-1 { animation-timeline: --s1; }
+// .shape-2 { animation-timeline: --s2; }
+// .shape-3 { animation-timeline: --s3; }
+// .shape-4 { animation-timeline: --s4; }
+// .shape-5 { animation-timeline: --s5; }
+// .shape-6 { animation-timeline: --s6; } */
+
+
+
+

@@ -1,227 +1,290 @@
-/* ===============================
-   Config & Variables
-================================ */
-:root {
-  /* --bg: #080808; */
-  --text-muted: #444;
-  --text-light: #e5e5e5;
-  --accent: #d4c5a3;
+/* =========================================
+   SCROLL EXPERIENCE — OBSIDIAN GOLD
+   Self-contained styles
+   ========================================= */
+
+/* -----------------------------------------
+   Local design tokens
+----------------------------------------- */
+
+.sk-body,
+.about-strengths {
+  --sk-bg: #101722;
+  --sk-surface: #182230;
+  --sk-surface-raised: #202b39;
+
+  --sk-gold: #d4af69;
+  --sk-gold-soft: #ead7ae;
+
+  --sk-heading: #f1f3f5;
+  --sk-text: #b6c0cc;
+  --sk-muted: #8491a1;
+
+  --sk-border: rgb(212 175 105 / 22%);
+  --sk-border-subtle: rgb(182 192 204 / 14%);
+
+  --sk-heading-font: var(--font-heading), Georgia, serif;
+  --sk-body-font: var(--font-sans), Arial, sans-serif;
+  --sk-mono-font: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+}
+
+/* -----------------------------------------
+   Base
+----------------------------------------- */
+
+.sk-body {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  padding: 0;
+  overflow-x: clip;
+
+  color: var(--sk-heading);
+  /* background: var(--sk-bg); */
+
+  font-family: var(--sk-body-font);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 
   timeline-scope: --s1, --s2, --s3, --s4, --s5, --s6, --s7;
 }
 
-/* ===============================
-   Base / Reset
-================================ */
-
-.sk-body {
-  /* margin: 0; */
-  /* margin-top: -80%; */
-  padding: 0;
-  max-width: 100%;
-  overflow-x: clip; /* STRONGER than hidden */
-  /* background: var(--bg); */
-  color: var(--text-light);
-  font-family: "Manrope", sans-serif;
-  -webkit-font-smoothing: antialiased;
+.sk-body *,
+.sk-body *::before,
+.sk-body *::after {
+  box-sizing: border-box;
 }
 
-/* ===============================
-   Sticky Visual (Desktop)
-================================ */
+.sk-body img,
+.sk-body svg {
+  max-width: 100%;
+}
+
+/* -----------------------------------------
+   Sticky visual — desktop
+----------------------------------------- */
+
 .sticky-visual {
   position: fixed;
-  top: 0;
-  right: 0;
-  width: 50%;
-  height: 100svh; /* mobile-safe */
+  inset: 0 0 0 auto;
+  z-index: 10;
+
   display: grid;
   place-items: center;
-  z-index: 10;
-  pointer-events: none;
-  border-left: 1px solid rgba(255, 255, 255, 0.05);
+
+  width: 50%;
+  height: 100vh;
+  height: 100svh;
+
   overflow: hidden;
+  pointer-events: none;
+
+  border-left: 1px solid var(--sk-border-subtle);
+
+  background: radial-gradient(
+    ellipse at 50% 48%,
+    rgb(212 175 105 / 5%),
+    transparent 62%
+  );
 }
 
-/* ===============================
-   Shapes Container
-================================ */
+/* -----------------------------------------
+   Animated shapes
+----------------------------------------- */
+
 .shape-container {
   position: absolute;
-  width: clamp(200px, 60vw, 400px);
-  height: clamp(200px, 60vw, 400px);
+
   display: grid;
   place-items: center;
+
+  width: clamp(200px, 32vw, 400px);
+  height: clamp(200px, 32vw, 400px);
+
   opacity: 0;
 
   animation-name: shape-fade;
+  animation-duration: 1s;
   animation-fill-mode: both;
   animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-/* Timeline bindings */
 .shape-1 {
   animation-timeline: --s1;
 }
+
 .shape-2 {
   animation-timeline: --s2;
 }
+
 .shape-3 {
   animation-timeline: --s3;
 }
+
 .shape-4 {
   animation-timeline: --s4;
 }
+
 .shape-5 {
   animation-timeline: --s5;
 }
+
 .shape-6 {
   animation-timeline: --s6;
 }
+
 .shape-7 {
   animation-timeline: --s7;
 }
 
-/* ===============================
-   Content (Left)
-================================ */
+/* -----------------------------------------
+   Content column
+----------------------------------------- */
+
 .content {
-  width: 50%;
-  padding-bottom: 20svh;
   position: relative;
   z-index: 20;
+
+  width: 50%;
+  min-width: 0;
+  padding-bottom: 20svh;
 }
 
-/* min-height: 90svh; */
-/* header {
-  display: flex;
-  align-items: center;
-  padding-left: 10vw;
-} */
-
 .scroll-section {
-  min-height: 70svh;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding-left: 10vw;
-  padding-right: 2rem;
+
+  min-height: 70svh;
+  padding: 4rem 2rem 4rem 10vw;
 
   view-timeline-axis: block;
   view-timeline-inset: 40% 40%;
 }
 
-/* Timeline names */
 .s1 {
   view-timeline-name: --s1;
 }
+
 .s2 {
   view-timeline-name: --s2;
 }
+
 .s3 {
   view-timeline-name: --s3;
 }
+
 .s4 {
   view-timeline-name: --s4;
 }
+
 .s5 {
   view-timeline-name: --s5;
 }
+
 .s6 {
   view-timeline-name: --s6;
 }
+
 .s7 {
   view-timeline-name: --s7;
 }
 
 .closing-section {
-  min-height: 60svh;
   display: flex;
   align-items: center;
-  padding-left: 10vw;
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
-  /* margin-top: 10svh; */
+
+  min-height: 60svh;
+  padding: 3rem 2rem 3rem 10vw;
+
+  border-top: 1px solid var(--sk-border-subtle);
 }
 
-/* ===============================
+/* -----------------------------------------
    Typography
-================================ */
-/* .sk-h1 {
-  font-size: 1.5rem;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  font-weight: 300;
-  margin: 0;
-  color: var(--accent);
-  opacity: 0.8;
-} */
-
-/* .title-large {
-  display: block;
-  font-size: clamp(3rem, 6vw, 5rem);
-  font-weight: 800;
-  letter-spacing: -0.02em;
-  line-height: 1;
-} */
+----------------------------------------- */
 
 .focus-text {
-  font-size: clamp(2rem, 5vw, 3.5rem);
-  font-weight: 600;
-  line-height: 1.1;
-  color: white;
   max-width: 32rem;
   margin: 0;
 
-  animation: content-focus linear both;
+  color: var(--sk-gold-soft);
+
+  font-family: var(--sk-heading-font);
+  font-size: clamp(2.1rem, 4.2vw, 3.6rem);
+  font-weight: 700;
+  line-height: 1.13;
+  letter-spacing: -0.035em;
+
+  text-wrap: balance;
+
+  animation: content-focus 1s linear both;
   animation-timeline: view();
   animation-range: cover 0% cover 100%;
 }
 
 .description {
-  font-size: 1.2rem;
-  color: white;
-  /* margin-top: 1.5rem; */
   max-width: 26rem;
-  line-height: 1.7;
-  font-weight: 300;
-  border-left: 2px solid var(--accent);
-  padding-left: 1.5rem;
+  margin: 1.5rem 0 0;
+  padding-left: 1.25rem;
 
-  animation: content-focus linear both;
+  color: var(--sk-text);
+
+  border-left: 2px solid var(--sk-gold);
+
+  font-family: var(--sk-body-font);
+  font-size: clamp(1rem, 1.2vw, 1.15rem);
+  font-weight: 400;
+  line-height: 1.85;
+
+  text-wrap: pretty;
+
+  animation: content-focus 1s linear both;
   animation-timeline: view();
   animation-range: cover 0% cover 100%;
 }
 
-/* ===============================
-   Shapes (Responsive)
-================================ */
+/* -----------------------------------------
+   Geometric shapes
+----------------------------------------- */
+
 .circle-outline,
 .grid-lines,
 .balance,
 .light-orb {
-  width: clamp(180px, 55vw, 300px);
-  height: clamp(180px, 55vw, 300px);
+  width: clamp(180px, 27vw, 300px);
+  height: clamp(180px, 27vw, 300px);
 }
 
 .circle-outline {
-  border: 2px solid var(--text-light);
+  border: 1px solid rgb(234 215 174 / 72%);
   border-radius: 50%;
-  box-shadow: 0 0 60px rgba(255, 255, 255, 0.05);
+
+  box-shadow:
+    inset 0 0 45px rgb(212 175 105 / 4%),
+    0 0 50px rgb(212 175 105 / 5%);
 }
 
 .stone-block {
-  width: clamp(180px, 55vw, 260px);
-  height: clamp(240px, 65vw, 340px);
-  background: linear-gradient(135deg, #333, #111);
-  border-radius: 4px;
   position: relative;
+
+  width: clamp(180px, 24vw, 260px);
+  height: clamp(240px, 32vw, 340px);
+
   overflow: hidden;
+
+  border: 1px solid rgb(212 175 105 / 18%);
+  border-radius: 4px;
+
+  background: linear-gradient(145deg, #35404c 0%, #202a37 45%, #111821 100%);
+
+  box-shadow: 0 24px 70px rgb(0 0 0 / 24%);
 }
 
 .grid-lines {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 20px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(0.75rem, 2vw, 1.25rem);
 }
 
 .balance {
@@ -230,40 +293,79 @@
 
 .b-circle {
   position: absolute;
+
   width: 50%;
   height: 50%;
+
+  border: 1px solid var(--sk-gold);
   border-radius: 50%;
-  mix-blend-mode: exclusion;
+
+  mix-blend-mode: screen;
 }
 
-/* ===============================
-   Progress Indicators
-================================ */
-/* .desktop-progress {
-  position: absolute;
-  inset-inline-start: 0;
-  top: 0;
-  width: 3px;
-  height: 100%;
-  background: var(--accent);
-  transform-origin: top;
-  transform: scaleY(0);
-  animation: progress-grow linear;
-  animation-timeline: scroll();
+.system-icon {
+  width: clamp(180px, 27vw, 300px);
+  height: clamp(180px, 27vw, 300px);
+
+  color: var(--sk-gold);
+  stroke: currentColor;
+  stroke-width: 1.5;
+
+  animation-name: shape-fade;
+  animation-duration: 1s;
+  animation-fill-mode: both;
+  animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* -----------------------------------------
+   Animation
+----------------------------------------- */
+
+/* @keyframes shape-fade {
+  entry 0% {
+    opacity: 0;
+    transform: translateY(40px) scale(0.7);
+  }
+
+  entry 100% {
+    opacity: 1;
+    transform: none;
+  }
+
+  exit 100% {
+    opacity: 0;
+    transform: translateY(-40px) scale(1.1);
+  }
+}
+
+@keyframes content-focus {
+  0% {
+    opacity: 0;
+    transform: scale(0.96) translateY(24px);
+  }
+
+  50% {
+    opacity: 1;
+    transform: none;
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(0.99) translateY(-24px);
+  }
 } */
 
-/* ===============================
-   Animations
-================================ */
 @keyframes shape-fade {
   entry 0% {
     opacity: 0;
     transform: translateY(40px) scale(0.7);
   }
+
   entry 100% {
     opacity: 1;
     transform: none;
   }
+
   exit 100% {
     opacity: 0;
     transform: translateY(-40px) scale(1.1);
@@ -275,98 +377,41 @@
     opacity: 0;
     transform: scale(0.5) translateY(40px);
   }
+
   50% {
     opacity: 1;
     transform: none;
   }
+
   100% {
     opacity: 0;
     transform: scale(0.95) translateY(-40px);
   }
 }
 
-/* @keyframes progress-grow {
-  to { transform: scaleY(1); }
-} */
-
-/* ===============================
-   Mobile Fix (CRITICAL)
-================================ */
-@media (max-width: 768px) {
-  .sticky-visual {
-    position: absolute; /* FIX */
-    inset: 0;
-    width: 100%;
-    z-index: -1;
-    opacity: 0.12;
-    border-left: none;
-  }
-
-  .description {
-    /* margin-left: -9%; */
-    /* padding-right: 10%; */
-    /* padding-left: 0; */
-  }
-
-  .content {
-    width: 100%;
-    /* margin-left: 1.5rem; */
-  }
-
-  .scroll-section,
-  .closing-section {
-    /* padding-left: 1.5rem;
-    padding-right: 1.5rem; */
-  }
-
-  .desktop-progress {
-    display: none;
-  }
-
-  .focus-text {
-    color: var(--accent);
-  }
-
-  .system-icon {
-    width: clamp(180px, 55vw, 300px);
-    height: clamp(180px, 55vw, 300px);
-    stroke: var(--accent);
-    stroke-width: 2;
-
-    animation-name: shape-fade;
-    animation-fill-mode: both;
-    animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
-  }
-}
-
+.shape-container,
 .system-icon {
-  width: clamp(180px, 55vw, 300px);
-  height: clamp(180px, 55vw, 300px);
-  stroke: var(--accent);
-  stroke-width: 2;
-
   animation-name: shape-fade;
   animation-fill-mode: both;
   animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
 
+.focus-text,
+.description {
+  animation: content-focus linear both;
+  animation-timeline: view();
+  animation-range: cover 0% cover 100%;
+}
+
 /* =========================================
    ABOUT — CORE STRENGTHS
-   Premium Obsidian Gold | Responsive
    ========================================= */
 
 .about-strengths {
-  --strength-gold: #e0bd78;
-  --strength-text: #c5cad2;
-  --strength-heading: #f7f7f8;
-  --strength-border: rgb(212 175 105 / 24%);
-
-  /* box-sizing: border-box; */
-  /* width: 95%;
-  max-width: 100%;
-  min-width: 0; */
   margin-top: clamp(3rem, 7vw, 5.5rem);
-  color: var(--strength-text);
+
+  color: var(--sk-text);
+
   overflow-wrap: anywhere;
 }
 
@@ -380,71 +425,87 @@
   width: 100%;
   max-width: 680px;
   min-width: 0;
+
   margin-bottom: clamp(1.75rem, 4vw, 3rem);
 }
 
 .about-strengths__eyebrow {
   display: inline-block;
+
   margin-bottom: 0.85rem;
-  color: var(--strength-gold);
+
+  color: var(--sk-gold);
+
+  font-family: var(--sk-body-font);
   font-size: 0.72rem;
   font-weight: 700;
-  line-height: 1.6;
+  line-height: 1.7;
   letter-spacing: 0.16em;
-  overflow-wrap: anywhere;
+  text-transform: uppercase;
 }
 
 .about-strengths__title {
   max-width: 100%;
   margin: 0;
-  color: var(--strength-heading);
-  font-size: clamp(1.9rem, 5vw, 3.1rem);
-  font-weight: 600;
-  line-height: 1.2;
-  letter-spacing: -0.04em;
-  overflow-wrap: anywhere;
+
+  color: var(--sk-heading);
+
+  font-family: var(--sk-heading-font);
+  font-size: clamp(2rem, 4.5vw, 3.25rem);
+  font-weight: 700;
+  line-height: 1.17;
+  letter-spacing: -0.025em;
+
   text-wrap: balance;
 }
 
 .about-strengths__title span {
-  color: var(--strength-gold);
+  color: var(--sk-gold-soft);
 }
 
 .about-strengths__intro {
   max-width: 560px;
   margin: 1rem 0 0;
-  color: #c5cad2;
+
+  color: var(--sk-text);
+
+  font-family: var(--sk-body-font);
   font-size: 1rem;
-  line-height: 1.8;
-  overflow-wrap: anywhere;
+  line-height: 1.85;
+
+  text-wrap: pretty;
 }
 
-/* Responsive card grid */
+/* -----------------------------------------
+   Card grid
+----------------------------------------- */
+
 .about-strengths__grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1rem;
+
   width: 100%;
   min-width: 0;
 }
 
-/* Individual cards */
 .about-strength {
   position: relative;
+
   display: grid;
   grid-template-columns: 2rem minmax(0, 1fr);
   align-content: start;
   align-items: start;
-  gap: 0.85rem;
+  gap: 0.9rem;
 
   width: 100%;
   min-width: 0;
-  padding: clamp(1rem, 2.5vw, 1.5rem);
+  padding: clamp(1.1rem, 2.4vw, 1.5rem);
+
+  border: 1px solid var(--sk-border);
+  border-radius: 8px;
 
   background: linear-gradient(145deg, rgb(27 35 47 / 96%), rgb(17 23 33 / 98%));
-
-  border: 1px solid var(--strength-border);
-  border-radius: 8px;
 
   box-shadow:
     inset 0 1px 0 rgb(255 255 255 / 3%),
@@ -452,12 +513,13 @@
 
   transition:
     border-color 180ms ease,
-    background-color 180ms ease,
+    background 180ms ease,
     transform 180ms ease;
 }
 
 .about-strength:hover {
-  border-color: rgb(224 189 120 / 55%);
+  border-color: rgb(212 175 105 / 48%);
+
   background: linear-gradient(145deg, rgb(34 42 54 / 98%), rgb(20 26 36 / 99%));
 }
 
@@ -469,14 +531,14 @@
   min-height: 2rem;
   padding: 0.25rem;
 
-  color: #f1d69e;
-  background: rgb(212 175 105 / 12%);
-  border: 1px solid rgb(212 175 105 / 28%);
+  color: var(--sk-gold-soft);
+  background: rgb(212 175 105 / 10%);
+  border: 1px solid rgb(212 175 105 / 26%);
   border-radius: 5px;
 
-  font-family: monospace;
-  font-size: 0.8rem;
-  font-weight: 700;
+  font-family: var(--sk-mono-font);
+  font-size: 0.78rem;
+  font-weight: 600;
   line-height: 1.2;
 }
 
@@ -486,26 +548,38 @@
 
 .about-strength h3 {
   margin: 0;
-  color: #f7f7f8;
-  font-size: clamp(0.98rem, 1.7vw, 1.12rem);
-  font-weight: 650;
-  line-height: 1.5;
-  letter-spacing: -0.015em;
+
+  color: var(--sk-heading);
+
+  font-family: var(--sk-heading-font);
+  font-size: clamp(1.05rem, 1.6vw, 1.25rem);
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+
   overflow-wrap: anywhere;
-  hyphens: auto;
+  text-wrap: balance;
 }
 
 .about-strength p {
   max-width: 100%;
   margin: 0.65rem 0 0;
-  color: #c5cad2;
-  font-size: 0.93rem;
+
+  color: var(--sk-text);
+
+  font-family: var(--sk-body-font);
+  font-size: 0.9rem;
+  font-weight: 400;
   line-height: 1.8;
+
   overflow-wrap: anywhere;
   word-break: normal;
 }
 
-/* Skills accuracy note */
+/* -----------------------------------------
+   Accuracy note
+----------------------------------------- */
+
 .about-strengths__note {
   display: grid;
   grid-template-columns: minmax(0, 115px) minmax(0, 1fr);
@@ -514,34 +588,219 @@
 
   width: 100%;
   min-width: 0;
+
   margin-top: 1.5rem;
   padding: 1.25rem;
 
-  background: rgb(212 175 105 / 6%);
-  border: 1px solid rgb(212 175 105 / 22%);
-  border-left: 3px solid var(--strength-gold);
+  background: rgb(212 175 105 / 5%);
+  border: 1px solid rgb(212 175 105 / 20%);
+  border-left: 3px solid var(--sk-gold);
   border-radius: 6px;
 }
 
 .about-strengths__note-label {
-  color: var(--strength-gold);
+  color: var(--sk-gold-soft);
+
+  font-family: var(--sk-body-font);
   font-size: 0.7rem;
-  font-weight: 750;
+  font-weight: 800;
   line-height: 1.7;
   letter-spacing: 0.09em;
+  text-transform: uppercase;
+
   overflow-wrap: anywhere;
 }
 
 .about-strengths__note p {
   min-width: 0;
   margin: 0;
-  color: #d0d4db;
+
+  color: var(--sk-text);
+
+  font-family: var(--sk-body-font);
   font-size: 0.88rem;
   line-height: 1.8;
+
   overflow-wrap: anywhere;
 }
 
-/* Tablet and mobile */
+/* =========================================
+   LIGHT THEME
+   Works with a .light ancestor
+   ========================================= */
+
+.light .sk-body {
+  --sk-bg: #f5f7f9;
+  --sk-surface: #ffffff;
+  --sk-surface-raised: #edf1f5;
+
+  --sk-gold: #82622e;
+  --sk-gold-soft: #785a27;
+
+  --sk-heading: #253443;
+  --sk-text: #526476;
+  --sk-muted: #647587;
+
+  --sk-border: rgb(130 98 46 / 24%);
+  --sk-border-subtle: rgb(37 52 67 / 12%);
+
+  background: var(--sk-bg);
+  color: var(--sk-heading);
+}
+
+.light .sticky-visual {
+  border-left-color: var(--sk-border-subtle);
+
+  background: radial-gradient(
+    ellipse at 50% 48%,
+    rgb(130 98 46 / 6%),
+    transparent 65%
+  );
+}
+
+.light .circle-outline {
+  border-color: rgb(130 98 46 / 58%);
+}
+
+.light .stone-block {
+  border-color: rgb(130 98 46 / 22%);
+  background: linear-gradient(145deg, #dce1e6, #aeb9c5 50%, #718091);
+}
+
+.light .system-icon {
+  color: var(--sk-gold);
+}
+
+.light .about-strengths {
+  --sk-gold: #82622e;
+  --sk-gold-soft: #785a27;
+  --sk-heading: #253443;
+  --sk-text: #526476;
+  --sk-border: rgb(130 98 46 / 24%);
+}
+
+.light .about-strength {
+  border-color: rgb(37 52 67 / 12%);
+  background: linear-gradient(145deg, #ffffff, #f0f3f6);
+
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 90%),
+    0 8px 24px rgb(37 52 67 / 5%);
+}
+
+.light .about-strength:hover {
+  border-color: rgb(130 98 46 / 45%);
+  background: linear-gradient(145deg, #ffffff, #f6f2e9);
+}
+
+.light .about-strength__number {
+  color: #785a27;
+  background: rgb(130 98 46 / 8%);
+  border-color: rgb(130 98 46 / 25%);
+}
+
+.light .about-strengths__note {
+  background: rgb(130 98 46 / 5%);
+  border-color: rgb(130 98 46 / 20%);
+  border-left-color: #82622e;
+}
+
+.light .about-strengths__note-label {
+  color: #785a27;
+}
+
+/* =========================================
+   RESPONSIVE
+   ========================================= */
+
+@media (max-width: 1024px) {
+  .scroll-section {
+    padding-left: 6vw;
+  }
+
+  .closing-section {
+    padding-left: 6vw;
+  }
+
+  .focus-text {
+    font-size: clamp(2rem, 4.5vw, 3rem);
+  }
+
+  .description {
+    font-size: 1rem;
+  }
+
+  .shape-container {
+    width: clamp(200px, 38vw, 340px);
+    height: clamp(200px, 38vw, 340px);
+  }
+}
+
+@media (max-width: 768px) {
+  .sticky-visual {
+    position: absolute;
+    inset: 0 auto auto 0;
+    z-index: 0;
+
+    width: 100%;
+    height: 100%;
+
+    opacity: 0.13;
+    border-left: 0;
+    background: transparent;
+  }
+
+  .content {
+    z-index: 1;
+    width: 100%;
+    padding-bottom: 8svh;
+  }
+
+  .scroll-section {
+    min-height: 70svh;
+    padding: 4rem 1.5rem;
+  }
+
+  .closing-section {
+    min-height: 50svh;
+    padding: 3rem 1.5rem;
+  }
+
+  .focus-text {
+    max-width: 34rem;
+    font-size: clamp(2.15rem, 8vw, 3.5rem);
+  }
+
+  .description {
+    max-width: 32rem;
+    padding-left: 1rem;
+    font-size: 1rem;
+    line-height: 1.8;
+  }
+
+  .circle-outline,
+  .grid-lines,
+  .balance,
+  .light-orb,
+  .system-icon {
+    width: clamp(180px, 55vw, 300px);
+    height: clamp(180px, 55vw, 300px);
+  }
+
+  .stone-block {
+    width: clamp(180px, 55vw, 260px);
+    height: clamp(240px, 65vw, 340px);
+  }
+
+  .desktop-progress {
+    display: none;
+  }
+
+  .about-strengths__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 640px) {
   .about-strengths__grid {
     grid-template-columns: minmax(0, 1fr);
@@ -559,8 +818,19 @@
   }
 }
 
-/* Very narrow screens */
-@media (max-width: 360px) {
+@media (max-width: 380px) {
+  .scroll-section {
+    padding-inline: 1.1rem;
+  }
+
+  .closing-section {
+    padding-inline: 1.1rem;
+  }
+
+  .focus-text {
+    font-size: clamp(1.9rem, 9vw, 2.5rem);
+  }
+
   .about-strength {
     grid-template-columns: 1.75rem minmax(0, 1fr);
     gap: 0.65rem;
@@ -574,7 +844,7 @@
   }
 
   .about-strength h3 {
-    font-size: 0.95rem;
+    font-size: 1rem;
   }
 
   .about-strength p {
@@ -582,23 +852,27 @@
   }
 }
 
-/* Accessible motion */
-@media (prefers-reduced-motion: no-preference) {
-  .about-strength:hover {
-    transform: translateY(-2px);
-  }
-}
+/* =========================================
+   ACCESSIBILITY
+   ========================================= */
 
 @media (prefers-reduced-motion: reduce) {
+  .shape-container,
+  .system-icon,
+  .focus-text,
+  .description {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+
   .about-strength {
     transition: none;
   }
 }
 
-/* Timeline bindings already exist */
-/* .shape-1 { animation-timeline: --s1; }
-.shape-2 { animation-timeline: --s2; }
-.shape-3 { animation-timeline: --s3; }
-.shape-4 { animation-timeline: --s4; }
-.shape-5 { animation-timeline: --s5; }
-.shape-6 { animation-timeline: --s6; } */
+@media (prefers-reduced-motion: no-preference) {
+  .about-strength:hover {
+    transform: translateY(-2px);
+  }
+}

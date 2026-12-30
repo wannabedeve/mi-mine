@@ -1,172 +1,197 @@
+'use client';
 
-"use client";
+import { useEffect, useState } from 'react';
+import Link from 'next/link';
+import { usePathname } from 'next/navigation';
+import {
+    Home,
+    ArrowUp,
+    Download,
+    FileText,
+    Award,
+    ChevronUp,
+} from 'lucide-react';
 
-import { useEffect, useState } from "react";
-import "./bnav.scss";
+import './bnav.scss';
+import SocialLinks from '@/components/ui/Social/Social';
 
-const socialLinks = [
+type DownloadItem = {
+    label: string;
+    href: string;
+    icon: typeof Download;
+    filename: string;
+};
+
+const documents: DownloadItem[] = [
     {
-        name: "LinkedIn",
-        href: "https://www.linkedin.com/",
-        icon: (
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M5.2 8.5H2V22h3.2V8.5ZM3.6 2a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8ZM22 13.9c0-4.1-2.2-6-5.1-6a4.4 4.4 0 0 0-3.9 2.1V8.5H9.8V22H13v-7.1c0-1.9.4-3.7 2.7-3.7s2.3 2.1 2.3 3.8V22h3.2l.8-8.1Z" />
-            </svg>
-        ),
+        label: 'Download CV',
+        href: '/resumes/resume_software_engineering_iot_khaled.pdf',
+        icon: FileText,
+        filename: 'resume_software_engineering_iot_khaled.pdf',
     },
     {
-        name: "GitHub",
-        href: "https://github.com/",
-        icon: (
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M12 .9a11.1 11.1 0 0 0-3.5 21.6c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.4-4-1.4-.5-1.3-1.3-1.6-1.3-1.6-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.4-5.5-6.1 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.7-2.8 5.8-5.5 6.1.4.3.7 1 .7 2v3.3c0 .3.2.7.8.6A11.1 11.1 0 0 0 12 .9Z" />
-            </svg>
-        ),
+        label: 'Cover Letter',
+        href: '/resumes/letter_software_engineering_iot_khaled.pdf',
+        icon: Download,
+        filename: 'letter_software_engineering_iot_khaled.pdf',
     },
     {
-        name: "Email",
-        href: "mailto:YOUR_EMAIL@example.com",
-        icon: (
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-                <rect x="2.5" y="4.5" width="19" height="15" rx="2" />
-                <path d="m3.5 6 8.5 7 8.5-7" />
-            </svg>
-        ),
-    },
-    {
-        name: "WhatsApp",
-        href: "https://wa.me/YOUR_PHONE_NUMBER",
-        icon: (
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M20.5 11.8a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.4-4.9a8.4 8.4 0 1 1 16.1-3.8Z" />
-                <path d="M8.2 7.8c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.8 1.8c.1.2.1.4 0 .6l-.6.8c-.2.2-.2.4 0 .7.5.9 1.3 1.6 2.2 2.1.3.2.5.2.7-.1l.9-1c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.3.4.5 0 .3-.2 1.4-1 1.9-.7.5-1.5.6-2.5.2-1-.3-2.3-.9-3.7-2.2-1.1-1-1.9-2.4-2.1-3.4-.3-1 .1-2 .8-2.7Z" />
-            </svg>
-        ),
+        label: 'Certificates & Evidence',
+        href: '/resumes/khaled_professional_certificates_and_evidence.pdf',
+        icon: Award,
+        filename: 'khaled_professional_certificates_and_evidence.pdf',
     },
 ];
 
 export default function BNav() {
-    const [scrollPercent, setScrollPercent] = useState(0);
-    const [showTop, setShowTop] = useState(false);
+    const pathname = usePathname();
+
+    const [scrollProgress, setScrollProgress] = useState(0);
+    const [showDock, setShowDock] = useState(false);
 
     useEffect(() => {
-        let frame = 0;
+        let ticking = false;
 
         const updateScroll = () => {
-            cancelAnimationFrame(frame);
+            if (ticking) return;
 
-            frame = requestAnimationFrame(() => {
-                const root = document.documentElement;
-                const maxScroll = root.scrollHeight - window.innerHeight;
+            ticking = true;
 
-                const percentage =
-                    maxScroll > 0
-                        ? Math.round((window.scrollY / maxScroll) * 100)
+            window.requestAnimationFrame(() => {
+                const scrollableHeight =
+                    document.documentElement.scrollHeight -
+                    window.innerHeight;
+
+                const progress =
+                    scrollableHeight > 0
+                        ? (window.scrollY / scrollableHeight) * 100
                         : 0;
 
-                setScrollPercent(Math.min(100, Math.max(0, percentage)));
-                setShowTop(window.scrollY > 250);
+                setScrollProgress(Math.min(100, Math.max(0, progress)));
+                setShowDock(window.scrollY > 80);
+
+                ticking = false;
             });
         };
 
         updateScroll();
 
-        window.addEventListener("scroll", updateScroll, {
-            passive: true,
-        });
-        window.addEventListener("resize", updateScroll);
+        window.addEventListener('scroll', updateScroll, { passive: true });
+        window.addEventListener('resize', updateScroll);
 
         return () => {
-            cancelAnimationFrame(frame);
-            window.removeEventListener("scroll", updateScroll);
-            window.removeEventListener("resize", updateScroll);
+            window.removeEventListener('scroll', updateScroll);
+            window.removeEventListener('resize', updateScroll);
         };
-    }, []);
+    }, [pathname]);
 
     const scrollToTop = () => {
         window.scrollTo({
             top: 0,
-            behavior: window.matchMedia(
-                "(prefers-reduced-motion: reduce)"
-            ).matches
-                ? "auto"
-                : "smooth",
+            behavior: 'smooth',
         });
     };
 
     return (
-        <nav className="bottom-nav" aria-label="Social links and page progress">
-            <div className="bottom-nav__socials">
-                {socialLinks.map((link) => (
-                    <a
-                        key={link.name}
-                        className="bottom-nav__social"
-                        href={link.href}
-                        aria-label={link.name}
-                        title={link.name}
-                        target={
-                            link.name === "Email" ? undefined : "_blank"
-                        }
-                        rel={
-                            link.name === "Email"
-                                ? undefined
-                                : "noopener noreferrer"
-                        }
-                    >
-                        {link.icon}
-                    </a>
-                ))}
-            </div>
+        <aside
+            // className={`bottom-dock ${showDock ? 'bottom-dock--visible' : ''}`}
+            className='bottom-dock bottom-dock--visible'
+            aria-label="Quick navigation and contact"
+        >
+            <div className="bottom-dock__shell">
+                {/* Navigation */}
+                <div className="bottom-dock__group bottom-dock__navigation">
+                    {pathname !== '/' && (
+                        <Link
+                            href="/"
+                            className="bottom-dock__action bottom-dock__home"
+                            aria-label="Go to homepage"
+                            title="Home"
+                        >
+                            <Home size={19} strokeWidth={1.7} />
+                        </Link>
+                    )}
 
+                    <div className="bottom-dock__downloads">
+                        {documents.map((document) => {
+                            const Icon = document.icon;
 
+                            return (
+                                <a
+                                    key={document.label}
+                                    href={document.href}
+                                    download={document.filename}
+                                    className="bottom-dock__action"
+                                    aria-label={document.label}
+                                    title={document.label}
+                                >
+                                    <Icon
+                                        size={18}
+                                        strokeWidth={1.7}
+                                    />
+                                </a>
+                            );
+                        })}
+                    </div>
+                </div>
 
-            <div className="bottom-nav__progress">
-                <a
-                    className="bottom-nav__cv"
-                    href="/Khaled-AlKharashi-CV.pdf"
-                    download="Khaled-AlKharashi-CV.pdf"
-                    aria-label="Download my CV as a PDF"
-                    title="Download CV"
-                >
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="M12 3v12m-5-5 5 5 5-5" />
-                        <path d="M5 16v4h14v-4" />
-                    </svg>
-                    <span>CV</span>
-                </a>
-                {/* <div
-                    className="bottom-nav__progress-track"
+                {/* Scroll progress */}
+                <div
+                    className="bottom-dock__progress"
                     role="progressbar"
                     aria-label="Page scroll progress"
                     aria-valuemin={0}
                     aria-valuemax={100}
-                    aria-valuenow={scrollPercent}
+                    aria-valuenow={Math.round(scrollProgress)}
+                    title={`${Math.round(scrollProgress)}% page progress`}
                 >
-                    <span
-                        className="bottom-nav__progress-fill"
-                        style={{ width: `${scrollPercent}%` }}
-                    />
-                </div> */}
+                    <svg
+                        className="bottom-dock__progress-ring"
+                        viewBox="0 0 44 44"
+                        aria-hidden="true"
+                    >
+                        <circle
+                            className="bottom-dock__progress-track"
+                            cx="22"
+                            cy="22"
+                            r="19"
+                        />
+                        <circle
+                            className="bottom-dock__progress-value"
+                            cx="22"
+                            cy="22"
+                            r="19"
+                            style={{
+                                strokeDashoffset:
+                                    119.38 -
+                                    (119.38 * scrollProgress) / 100,
+                            }}
+                        />
+                    </svg>
 
-                <span className="bottom-nav__percentage" aria-live="off">
-                    {scrollPercent}%
-                </span>
+                    <span className="bottom-dock__percentage">
+                        {Math.round(scrollProgress)}
+                        <span>%</span>
+                    </span>
+                </div>
+
+                {/* Social links */}
+                <div className="bottom-dock__group bottom-dock__social">
+                    <SocialLinks showLabels={false} />
+                </div>
+
+                {/* Back to top */}
+                <button
+                    type="button"
+                    // className="bottom-dock__action bottom-dock__top"
+                    className={`${showDock ? 'bottom-dock__action bottom-dock__top opacity-100' : 'opacity-0'}`}
+                    onClick={scrollToTop}
+                    aria-label="Back to top"
+                    title="Back to top"
+                >
+                    <ArrowUp size={19} strokeWidth={1.8} />
+                </button>
             </div>
-
-            <button
-                type="button"
-                className={`bottom-nav__top ${showTop ? "is-visible" : ""
-                    }`}
-                onClick={scrollToTop}
-                aria-label="Scroll to top"
-                title="Back to top"
-                tabIndex={showTop ? 0 : -1}
-                aria-hidden={!showTop}
-            >
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M12 19V5M5.5 11.5 12 5l6.5 6.5" />
-                </svg>
-            </button>
-        </nav>
+        </aside>
     );
 }

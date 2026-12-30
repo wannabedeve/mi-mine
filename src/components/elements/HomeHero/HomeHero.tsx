@@ -844,6 +844,9 @@ import { useId } from "react";
 import "./home-hero.scss";
 import DCTA from "@/components/ui/DCTA/DCTA";
 import SectionLinkLine from "@/components/ui/SectionLinkLine/SectionLinkLine";
+import ReadingHighlight from "../Article/Article";
+import SocialLinks from "@/components/ui/Social/Social";
+import SectionTitle from "@/components/ui/Heading/SectionTitle";
 
 type Domain = {
     id: "software" | "iot" | "network" | "smart";
@@ -866,7 +869,7 @@ const domains: Domain[] = [
     {
         id: "iot",
         number: "02",
-        title: "IoT &",
+        title: "IoT",
         subtitle: "Systems",
         x: 995,
         y: 185,
@@ -883,7 +886,7 @@ const domains: Domain[] = [
         id: "smart",
         number: "04",
         title: "Backend",
-        subtitle: "& APIs",
+        subtitle: "APIs",
         x: 995,
         y: 525,
     },
@@ -953,19 +956,19 @@ export default function HomeHero() {
             number: "01",
             title: "Full-Stack Web Development",
             description:
-                "Developing business web applications with React, TypeScript, Node.js / NestJS, APIs, and database-backed workflows, with a focus on maintainable application features.",
+                "Developing business web applications with React, TypeScript, Node.js / NestJS, APIs, and database-backed workflows (SQL, MongoDB), with attention to maintainable architecture and application functionality.",
         },
         {
             number: "02",
             title: "Backend & Application Integration",
             description:
-                "Building and integrating backend functionality, REST APIs, and data workflows; contributing to freelance CMS websites and troubleshooting existing client applications.",
+                "Building and integrating backend functionality, REST APIs, and data workflows; contributing to freelance CMS websites and troubleshooting existing client applications, services like Clerk Auth, cloudinary and other third parties.",
         },
         {
-            number: "03",
-            title: "Software Foundations & Systems",
+            number: "03. Familiar with",
+            title: "Software Foundations & Systems & DevOps exposure",
             description:
-                "Complementing web development with Python/Django exposure, C/C++ programming, algorithms and data structures, and hands-on IoT and embedded-system training.",
+                "Complementing web development with Python/Django exposure, C/C++ programming, Bash scripting, Linux administration, Networking & VoiP, webhooks, and hands-on IoT and embedded-system training.",
         },
     ];
 
@@ -1161,9 +1164,19 @@ export default function HomeHero() {
                             Khaled AlKharashi
                         </span>
                     </h1>
-                    <span className="text-2xl text-[#c9a96e]">
-                        Full-Stack Developer | Backend-Focused
-                    </span>
+                    <br />
+
+                    <h2 className="developer-title">
+                        <span className="developer-title__main">
+                            Full-Stack Developer
+                        </span>
+
+                        <span className="developer-title__focus">
+                            <span className="developer-title__line" aria-hidden="true" />
+                            Backend-Focused
+                        </span>
+                    </h2>
+
                     <div className="centered-hero__roles">
                         <span>Node.js / NestJS & TypeScript</span>
                         <span
@@ -1174,20 +1187,36 @@ export default function HomeHero() {
                     </div>
 
                     <p className="centered-hero__intro">
-                        Building business web applications, backend functionality,
+                        {/* Building business web applications, backend functionality,
                         and data-driven workflows, with additional foundations in
-                        Python, IoT, networking, and technical troubleshooting.
+                        Python, IoT, networking, and technical troubleshooting. */}
+                        Building full-stack applications, backend services,
+                        and data-driven solutions, supported by practical foundations in Linux,
+                        networking, system integration, and IoT technologies.
                     </p>
                 </div>
             </div>
+            <br />
+            {/* <ContactButton /> */}
+            <div className="text-center">
+                <div className="text-2xl">
+
+                    <SectionTitle title='Find &nbsp;Me&nbsp;!' />
+                </div>
+                <br />
+                <SocialLinks compact />
+            </div>
+            <br />
+            <br />
+            <br />
+
+            <DCTA />
 
             <article
                 className="important-statement"
                 aria-labelledby="statement-title"
             >
-                <DCTA />
 
-                <br />
 
                 <header className="statement-header">
                     <span className="statement-label" id="statement-title">
@@ -1195,7 +1224,6 @@ export default function HomeHero() {
                     </span>
                     <span className="statement-index">About me / 01</span>
                 </header>
-
                 <p className="statement-text">
                     I am a{" "}
                     <span className="statement-highlight">
@@ -1213,23 +1241,13 @@ export default function HomeHero() {
                     Next.js, Payload CMS, and Strapi, as well as contributions
                     to and troubleshooting of existing client applications
                     involving transaction-related, reservation, and LMS workflows.
-                    {/* <br />
-                    <span
-                        aria-hidden="true"
-                        className="mt-1.5 inline-block h-[1.2rem] w-[1.2rem] shrink-0 bg-[#009E60] dark:bg-white [clip-path:polygon(0%_10%,100%_70%,40%_100%,50%_70%)]"
-                    />  &nbsp;&nbsp;&nbsp;
-                    My wider technical foundation includes Python/Django
-                    exposure, C/C++ programming, algorithms and data structures,
-                    hands-on IoT development, and telecommunications.
-                    <br />
-                    <span
-                        aria-hidden="true"
-                        className="mt-1.5 inline-block h-[1.2rem] w-[1.2rem] shrink-0 bg-[#009E60] dark:bg-white [clip-path:polygon(0%_10%,100%_70%,40%_100%,50%_70%)]"
-                    />  &nbsp;&nbsp;&nbsp;
-                    These are complementary foundations, not
-                    separate claims of full-time professional specialization. */}
-                </p>
+                    {/* Alongside application development, my technical background includes Linux administration,
+                    Bash scripting, web server fundamentals, networking, and system troubleshooting.
+                    My earlier experience in electronics, telecom support, and IoT training
+                    has also given me exposure to embedded systems, device communication,
+                    and the interaction between software, infrastructure, and connected devices. */}
 
+                </p>
                 <br />
 
                 <div className="dark mx-auto w-full space-y-6 text-left text-sm leading-7 text-neutral-300 sm:text-base">
@@ -1239,13 +1257,14 @@ export default function HomeHero() {
                             className="flex items-start gap-3 sm:gap-4"
                         >
                             <div className="min-w-0 flex-1">
-                                <p className="mb-1 flex flex-wrap items-baseline gap-x-2 font-semibold tracking-wide text-neutral-900 dark:text-white">
-                                    <span className="font-mono text-sm text-[#009E60] dark:text-[#D4AF69]">
-                                        {item.number}.
-                                    </span>
-                                    <span>{item.title}</span>
-                                </p>
-
+                                <ReadingHighlight>
+                                    <p className="mb-1 hl flex flex-wrap items-baseline gap-x-2 font-semibold tracking-wide text-neutral-900 dark:text-white">
+                                        <span className="font-mono text-sm text-[#009E60] dark:text-[#D4AF69]">
+                                            {item.number}.
+                                        </span>
+                                        <span>{item.title}</span>
+                                    </p>
+                                </ReadingHighlight>
                                 <p className="text-sm leading-7 text-neutral-600 dark:text-neutral-400 sm:text-base">
                                     {item.description}
                                 </p>
@@ -1299,8 +1318,8 @@ export default function HomeHero() {
 
                 <SectionLinkLine
                     href="/about"
-                    label="Explore My Background"
-                    eyebrow="EXPERIENCE, SKILLS & PROJECTS"
+                    label="About Me Page"
+                    eyebrow="Explore My Journey"
                 />
             </article>
         </section>

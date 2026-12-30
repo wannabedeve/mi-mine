@@ -1,31 +1,33 @@
 import Link from "next/link";
 import "./footer.scss";
+import SocialLinks from "@/components/ui/Social/Social";
 
 const navigation = [
-    { label: "Home", href: "#home" },
-    { label: "About", href: "#about" },
-    { label: "Experience", href: "#experience" },
-    { label: "Projects", href: "#projects" },
-    { label: "Contact", href: "#contact" },
+    { label: "Home", href: "/" },
+    { label: "About", href: "/about" },
+    { label: "Experience", href: "/experience" },
+    { label: "Projects", href: "/projects" },
+    { label: "Blogs", href: "/blog" },
+    { label: "Contact", href: "#contact-id" },
 ];
 
-const socials = [
-    {
-        label: "LinkedIn",
-        href: "https://www.linkedin.com/in/khaled-al-kharashi-10653b247/",
-        icon: "in",
-    },
-    {
-        label: "GitHub",
-        href: "https://github.com/KhaledAhmedA",
-        icon: "gh",
-    },
-    {
-        label: "Email",
-        href: "https://mail.google.com/mail/?view=cm&fs=1&to=khaled.ahmed.alkharashi%40gmail.com&su=Portfolio%20Inquiry",
-        icon: "@",
-    },
-];
+// const socials = [
+//     {
+//         label: "LinkedIn",
+//         href: "https://www.linkedin.com/in/khaled-al-kharashi-10653b247/",
+//         icon: "in",
+//     },
+//     {
+//         label: "GitHub",
+//         href: "https://github.com/KhaledAhmedA",
+//         icon: "gh",
+//     },
+//     {
+//         label: "Email",
+//         href: "https://mail.google.com/mail/?view=cm&fs=1&to=khaled.ahmed.alkharashi%40gmail.com&su=Portfolio%20Inquiry",
+//         icon: "@",
+//     },
+// ];
 
 export default function Footer() {
     const year = new Date().getFullYear();
@@ -38,7 +40,7 @@ export default function Footer() {
                 <div className="site-footer__top">
                     <div className="site-footer__brand">
                         <Link href="#home" className="site-footer__logo">
-                            K<span>.</span>
+                            K<span>&nbsp;.</span>
                         </Link>
 
                         <h2>
@@ -60,7 +62,7 @@ export default function Footer() {
 
                         <nav aria-label="Footer navigation">
                             {navigation.map((item) => (
-                                <Link key={item.label} href={item.href}>
+                                <Link key={item.label} href={item.href} target="_blank">
                                     {item.label}
                                 </Link>
                             ))}
@@ -77,8 +79,7 @@ export default function Footer() {
 
                         <a
                             className="site-footer__email"
-                            href="https://mail.google.com/mail/?view=cm&fs=1&to=khaled.ahmed.alkharashi%40gmail.com&su=Portfolio%20Inquiry"
-                            target="_blank"
+                            href="#contact-id"
                             rel="noopener noreferrer"
                         >
                             Start a conversation
@@ -86,7 +87,7 @@ export default function Footer() {
                         </a>
 
                         <div className="site-footer__socials">
-                            {socials.map((social) => (
+                            {/* {socials.map((social) => (
                                 <a
                                     key={social.label}
                                     href={social.href}
@@ -97,7 +98,9 @@ export default function Footer() {
                                 >
                                     {social.icon}
                                 </a>
-                            ))}
+                            ))} */}
+                            <SocialLinks showLabels={false} />
+
                         </div>
                     </div>
                 </div>

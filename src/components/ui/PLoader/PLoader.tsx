@@ -5,11 +5,11 @@ export default function PLoader() {
         <>
 
 
-            <span className="aloader">
+            <div className="aloader">
                 <span className="ainner aone"></span>
                 <span className="ainner atwo"></span>
                 <span className="ainner athree"></span>
-            </span>
+            </div>
 
         </>
     )

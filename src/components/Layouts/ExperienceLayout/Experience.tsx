@@ -418,6 +418,7 @@ import HandsOnTraining from '@/components/elements/ExpTra/ExpTra';
 // import VoIPTraining from '@/components/elements/ExpTraV/ExpTraV';
 import SectionHeading from '@/components/ui/SectionHead/SectionHead';
 import Line from '@/components/ui/Line/Line';
+import { GraduationCap } from 'lucide-react';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -629,7 +630,16 @@ export default function ExperienceLayout() {
                             </div>
 
                             <div className="x-section-content">
+                                <div>
+                                    <span
+                                        aria-hidden="true"
+                                        className="mt-1.5 inline-block h-[1.2rem] w-[1.2rem] shrink-0 bg-[#009E60] dark:bg-white [clip-path:polygon(0%_10%,100%_70%,40%_100%,50%_70%)]"
+                                    />
+                                    &nbsp;&nbsp;&nbsp;
+                                    {section.descr}
+                                </div>
                                 {section.content?.map((content, contentIndex) => (
+
                                     <article
                                         key={contentIndex}
                                         className="excard"
@@ -650,8 +660,12 @@ export default function ExperienceLayout() {
 
                 <section className="experience-training">
                     <div className="experience-training__heading">
+                        <div className='ml-10'>
+                            <GraduationCap size={70} />
+                            <br />
+                        </div>
                         <SectionHeading
-                            number="02"
+                            number=""
                             eyebrow="Scholarships"
                             title="Hands-On Training"
                             highlight="Experience."
@@ -661,7 +675,7 @@ export default function ExperienceLayout() {
                     </div>
 
                     <div className="experience-pillars">
-                        <div className="experience-pillar">
+                        <div className="experience-pillar text-white">
                             {/* <span className="experience-pillar__number">01</span> */}
                             <PLoader />
                             <span className='ml-10'>Hands-On Labs</span>

@@ -1169,46 +1169,492 @@
 // }
 
 
+// 'use client';
+
+// import Line from '@/components/ui/Line/Line';
+// import './services.scss';
+
+// const journey = [
+//     {
+//         period: 'Early Development',
+//         category: 'INDEPENDENT & CLIENT WORK',
+//         title: 'Web Development & Freelance Projects',
+//         description:
+//             'My software development journey began with responsive web design and Python/Django development. Alongside other work, I continued building my skills, working with individual clients, and exploring JavaScript, React, and Node.js. I also contributed to website and application work through freelance and agency-related projects. Exact dates and the scope of individual early projects are not fully documented.',
+//     },
+//     {
+//         period: '2016–2020',
+//         category: 'PROFESSIONAL EMPLOYMENT',
+//         title: 'Electronics Technician',
+//         description:
+//             'At Al-Araby Group Authorized Service Centers, I developed hands-on experience in electronics troubleshooting, fault isolation, component and circuit diagnosis, and diagnostic instruments. After this employment, I separately operated an independent electronics repair shop, extending my experience with customer-facing diagnosis and repair.',
+//     },
+//     {
+//         period: 'Technical Training',
+//         category: 'ITI · INTERNET OF THINGS',
+//         title: 'IoT Applications Development',
+//         description:
+//             'Through training at Egypt’s Information Technology Institute (ITI), I studied web application development, connected-system concepts, device communication, IoT platforms, telemetry, and cloud-related data workflows. This training and project work complement my software background; they are not presented as professional IoT employment.',
+//     },
+//     {
+//         period: 'Dates to Confirm',
+//         category: 'PROFESSIONAL EMPLOYMENT',
+//         title: 'Network Support Engineer',
+//         description:
+//             'At Xceed, supporting Egypt Telecom (WE) ISP services, I worked with network connectivity, router configuration, PPPoE, DHCP, VLANs, NAT, incident handling, and service-level requirements. The role also developed my troubleshooting, customer communication, and teamwork skills. The employment dates need confirmation before publishing a definitive timeline.',
+//     },
+//     {
+//         period: 'Jan 2024 – Mar 2026',
+//         category: 'PROFESSIONAL EMPLOYMENT · UAE',
+//         title: 'Full-Stack Web Developer',
+//         description:
+//             'In an on-site tax consultancy environment, I worked on web application development using JavaScript and TypeScript technologies, including React, backend functionality, APIs, and database-backed workflows. My work also included CMS integration and maintaining existing Laravel applications. This commercial experience is the foundation of my current focus on full-stack and backend development.',
+//     },
+// ];
+
+// const focusAreas = [
+//     {
+//         number: '01',
+//         title: 'Full-Stack Web Development',
+//         description:
+//             'Building web application features across frontend interfaces, backend functionality, APIs, and database-backed workflows using JavaScript, TypeScript, React, and Node.js technologies.',
+//     },
+//     {
+//         number: '02',
+//         title: 'Backend & Application Integration',
+//         description:
+//             'Working with backend services, REST APIs, databases, CMS platforms, and external services to support business requirements and maintain existing applications.',
+//     },
+//     {
+//         number: '03',
+//         title: 'Technical Foundations & IoT',
+//         description:
+//             'Applying supporting knowledge of networking, electronics troubleshooting, C programming, algorithms and data structures, and IoT concepts such as MQTT, HTTP, and telemetry.',
+//     },
+// ];
+
+// const principles = [
+//     {
+//         number: '01',
+//         title: 'Understand the Problem First',
+//         description:
+//             'Clarify requirements, expected behavior, and constraints before deciding how to implement a solution.',
+//     },
+//     {
+//         number: '02',
+//         title: 'Understand the Application as a Whole',
+//         description:
+//             'Consider how frontend interfaces, backend services, APIs, databases, and external systems interact.',
+//     },
+//     {
+//         number: '03',
+//         title: 'Troubleshoot Methodically',
+//         description:
+//             'Investigate issues systematically, test possible solutions, and verify behavior instead of relying on assumptions.',
+//     },
+//     {
+//         number: '04',
+//         title: 'Build for Maintainability',
+//         description:
+//             'Favor readable code, reusable components, clear application structure, and practical documentation.',
+//     },
+// ];
+
+// const interests = [
+//     'Full-Stack Web Application Development',
+//     'Backend Development with Node.js',
+//     'REST APIs & Database Integration',
+//     'React & TypeScript Applications',
+//     'Application Integration & Maintenance',
+//     'IoT Applications & Connected Systems',
+// ];
+
+// function SectionHero({ title }: { title: string }) {
+//     return (
+//         <section className="service-hero service-hero--1">
+//             <div className="service-hero-inner">
+//                 <figure className="service-figure" aria-hidden="true" />
+//                 <h2 className="service-hero__title">{title}</h2>
+//             </div>
+//         </section>
+//     );
+// }
+
+// function ArrowList({ items }: { items: string[] }) {
+//     return (
+//         <ul className="mt-6 space-y-4">
+//             {items.map((item) => (
+//                 <li
+//                     key={item}
+//                     className="flex items-start gap-3 text-sm leading-7 text-neutral-600 dark:text-neutral-300 sm:text-base"
+//                 >
+//                     <span
+//                         aria-hidden="true"
+//                         className="inline-block h-[1.2rem] w-[1.2rem] shrink-0 bg-[#9A783B] dark:bg-[#D4AF69] [clip-path:polygon(0%_10%,100%_70%,40%_100%,50%_70%)]"
+//                     />
+//                     <span>{item}</span>
+//                 </li>
+//             ))}
+//         </ul>
+//     );
+// }
+
+// export default function Services() {
+//     return (
+//         <main className="about-page">
+//             {/* HERO 01 — INTRODUCTION */}
+//             <SectionHero title="About Me" />
+
+//             <section
+//                 id="about"
+//                 className="service-content about-content"
+//                 aria-labelledby="about-title"
+//             >
+//                 <article className="service-content__inner">
+//                     <p className="about-eyebrow">
+//                         FULL-STACK DEVELOPMENT · BACKEND · INTEGRATION
+//                     </p>
+
+//                     <h1
+//                         id="about-title"
+//                         className="service-content__title"
+//                     >
+//                         I build web applications with a{' '}
+//                         <span className="about-highlight">
+//                             systems-oriented
+//                         </span>{' '}
+//                         approach.
+//                     </h1>
+
+//                     <h3 className="service-content__author">
+//                         Khaled AlKharashi
+//                     </h3>
+
+//                     <div className="about-prose">
+//                         <p>
+//                             I’m a Full-Stack Developer focused on building
+//                             business web applications, backend functionality,
+//                             APIs, and database-driven workflows. My commercial
+//                             software development experience includes working
+//                             in a UAE tax consultancy environment, contributing
+//                             to application features, CMS integration, and
+//                             existing application maintenance.
+//                         </p>
+
+//                         <p>
+//                             My development journey began with responsive web
+//                             design and Python/Django development, alongside
+//                             independent learning and client work. Over time,
+//                             I expanded my experience with modern JavaScript
+//                             technologies, including React, TypeScript, and
+//                             Node.js. My freelance and agency-related work has
+//                             also involved CMS-driven websites and contributions
+//                             to existing client applications.
+//                         </p>
+
+//                         <p>
+//                             Earlier professional experience in electronics
+//                             servicing and telecommunications support has
+//                             strengthened my practical troubleshooting,
+//                             connectivity, and customer communication skills.
+//                             I also completed ITI training in IoT Applications
+//                             Development. These are supporting parts of my
+//                             technical background; my primary career direction
+//                             is software development, particularly backend
+//                             development and full-stack application work.
+//                         </p>
+//                     </div>
+
+//                     <blockquote className="service-blockquote">
+//                         My goal is to contribute to reliable, maintainable
+//                         applications that solve practical business problems,
+//                         while continuing to deepen my backend engineering
+//                         skills and understanding of complete application
+//                         systems.
+//                     </blockquote>
+//                 </article>
+//             </section>
+
+//             {/* HERO 02 — TECHNICAL JOURNEY */}
+//             <SectionHero title="My Technical Journey" />
+
+//             <section
+//                 id="experience"
+//                 className="service-content about-content"
+//                 aria-labelledby="journey-title"
+//             >
+//                 <article className="service-content__inner">
+//                     <p className="about-eyebrow">
+//                         EMPLOYMENT · CLIENT WORK · TECHNICAL TRAINING
+//                     </p>
+
+//                     <h2
+//                         id="journey-title"
+//                         className="service-content__title"
+//                     >
+//                         Different experiences. One software-focused direction.
+//                     </h2>
+
+//                     <p className="about-intro">
+//                         My background combines commercial software
+//                         development, independent client work, technical
+//                         training, telecommunications support, and electronics
+//                         servicing. These experiences support my approach to
+//                         understanding requirements, integrating systems, and
+//                         troubleshooting technical problems.
+//                     </p>
+
+//                     <div className="about-timeline">
+//                         {journey.map((item) => (
+//                             <article
+//                                 key={item.title}
+//                                 className="about-timeline__item"
+//                             >
+//                                 <span
+//                                     className="about-timeline__marker"
+//                                     aria-hidden="true"
+//                                 />
+
+//                                 <p className="about-timeline__period">
+//                                     {item.period}
+//                                 </p>
+
+//                                 <p className="about-timeline__category">
+//                                     {item.category}
+//                                 </p>
+
+//                                 <h3 className="about-subtitle">
+//                                     {item.title}
+//                                 </h3>
+
+//                                 <p className="about-description">
+//                                     {item.description}
+//                                 </p>
+//                             </article>
+//                         ))}
+//                     </div>
+//                 </article>
+//             </section>
+
+//             {/* HERO 03 — TECHNICAL FOCUS */}
+//             <SectionHero title="What I Work On" />
+
+//             <section
+//                 id="skills"
+//                 className="service-content about-content"
+//                 aria-labelledby="focus-title"
+//             >
+//                 <article className="service-content__inner">
+//                     <p className="about-eyebrow">
+//                         PRIMARY SPECIALIZATION & SUPPORTING FOUNDATIONS
+//                     </p>
+
+//                     <h2
+//                         id="focus-title"
+//                         className="service-content__title"
+//                     >
+//                         Software development first.
+//                     </h2>
+
+//                     <p className="about-intro">
+//                         My main focus is web application and backend
+//                         development, supported by experience with APIs,
+//                         databases, CMS platforms, and application maintenance.
+//                         Networking, electronics, and IoT provide additional
+//                         technical context rather than competing with that
+//                         primary direction.
+//                     </p>
+
+//                     <div className="about-focus-list">
+//                         {focusAreas.map((item) => (
+//                             <article
+//                                 key={item.number}
+//                                 className="about-focus-item"
+//                             >
+//                                 <span
+//                                     className="about-focus-item__number"
+//                                     aria-hidden="true"
+//                                 >
+//                                     {item.number}
+//                                 </span>
+
+//                                 <div className="min-w-0">
+//                                     <h3 className="about-subtitle">
+//                                         {item.title}
+//                                     </h3>
+
+//                                     <p className="about-description">
+//                                         {item.description}
+//                                     </p>
+//                                 </div>
+//                             </article>
+//                         ))}
+//                     </div>
+
+//                     <div className="about-interests">
+//                         <h3 className="about-subtitle">
+//                             Areas of Professional Interest
+//                         </h3>
+
+//                         <ArrowList items={interests} />
+//                     </div>
+//                 </article>
+//             </section>
+
+//             {/* HERO 04 — PROFESSIONAL APPROACH */}
+//             <SectionHero title="My Professional Approach" />
+
+//             <section
+//                 id="approach"
+//                 className="service-content about-content"
+//                 aria-labelledby="approach-title"
+//             >
+//                 <article className="service-content__inner">
+//                     <p className="about-eyebrow">
+//                         ENGINEERING PRINCIPLES
+//                     </p>
+
+//                     <h2
+//                         id="approach-title"
+//                         className="service-content__title"
+//                     >
+//                         How I approach technical problems.
+//                     </h2>
+
+//                     <div className="about-principles">
+//                         {principles.map((item) => (
+//                             <article
+//                                 key={item.number}
+//                                 className="about-principle"
+//                             >
+//                                 <span className="about-principle__number">
+//                                     {item.number}
+//                                 </span>
+
+//                                 <div>
+//                                     <h3 className="about-subtitle">
+//                                         {item.title}
+//                                     </h3>
+
+//                                     <p className="about-description">
+//                                         {item.description}
+//                                     </p>
+//                                 </div>
+//                             </article>
+//                         ))}
+//                     </div>
+
+//                     <div className="about-divider">
+//                         <Line />
+//                     </div>
+
+//                     <div id="direction" className="about-objective">
+//                         <p className="about-eyebrow">
+//                             CURRENT CAREER DIRECTION
+//                         </p>
+
+//                         <h2 className="service-content__title">
+//                             Growing through practical software engineering.
+//                         </h2>
+
+//                         <div className="about-prose">
+//                             <p>
+//                                 I’m interested in opportunities as a
+//                                 Full-Stack Developer, Backend Developer,
+//                                 Node.js Developer, or Software Engineer where
+//                                 I can contribute to application development
+//                                 while continuing to strengthen my backend
+//                                 engineering skills.
+//                             </p>
+
+//                             <p>
+//                                 I’m also open to software integration and IoT
+//                                 application roles that match my demonstrated
+//                                 skills and project experience. I’m looking for
+//                                 an environment where I can contribute
+//                                 consistently, collaborate with a team, and
+//                                 continue growing as a software engineer.
+//                             </p>
+//                         </div>
+
+//                         <nav
+//                             aria-label="About page actions"
+//                             className="about-actions"
+//                         >
+//                             <a
+//                                 href="#skills"
+//                                 className="about-button about-button--primary"
+//                             >
+//                                 Explore My Skills
+//                                 <span aria-hidden="true">↗</span>
+//                             </a>
+
+//                             <a
+//                                 href="/cv.pdf"
+//                                 target="_blank"
+//                                 rel="noopener noreferrer"
+//                                 className="about-button about-button--secondary"
+//                             >
+//                                 View My CV
+//                                 <span aria-hidden="true">↗</span>
+//                             </a>
+
+//                             <a
+//                                 href="#contact"
+//                                 className="about-button about-button--text"
+//                             >
+//                                 Contact Me
+//                                 <span aria-hidden="true">→</span>
+//                             </a>
+//                         </nav>
+//                     </div>
+//                 </article>
+//             </section>
+//         </main>
+//     );
+// }
 'use client';
 
 import Line from '@/components/ui/Line/Line';
 import './services.scss';
+import SectionLinkLine from '@/components/ui/SectionLinkLine/SectionLinkLine';
+import { Download } from 'lucide-react';
 
 const journey = [
     {
-        period: 'Early Development',
-        category: 'INDEPENDENT & CLIENT WORK',
-        title: 'Web Development & Freelance Projects',
+        period: 'Independent Work · Dates Vary',
+        category: 'FREELANCE & CLIENT PROJECTS',
+        title: 'Web Development & Application Projects',
         description:
-            'My software development journey began with responsive web design and Python/Django development. Alongside other work, I continued building my skills, working with individual clients, and exploring JavaScript, React, and Node.js. I also contributed to website and application work through freelance and agency-related projects. Exact dates and the scope of individual early projects are not fully documented.',
+            'I began with responsive websites and Python/Django, then expanded into JavaScript-based development. Freelance and agency-related work has included CMS websites built with Next.js, Payload CMS, and Strapi, plus contributions to existing applications involving transaction workflows, reservations, and learning management functionality. This was client work, not employment by the client organization.'
     },
     {
         period: '2016–2020',
         category: 'PROFESSIONAL EMPLOYMENT',
         title: 'Electronics Technician',
         description:
-            'At Al-Araby Group Authorized Service Centers, I developed hands-on experience in electronics troubleshooting, fault isolation, component and circuit diagnosis, and diagnostic instruments. After this employment, I separately operated an independent electronics repair shop, extending my experience with customer-facing diagnosis and repair.',
+            'At Al-Araby Group Authorized Service Centers, I diagnosed electronic faults, isolated component and circuit issues, and used diagnostic instruments. I later ran a separate independent repair shop, building further experience in practical troubleshooting and customer service.',
     },
     {
         period: 'Technical Training',
         category: 'ITI · INTERNET OF THINGS',
         title: 'IoT Applications Development',
         description:
-            'Through training at Egypt’s Information Technology Institute (ITI), I studied web application development, connected-system concepts, device communication, IoT platforms, telemetry, and cloud-related data workflows. This training and project work complement my software background; they are not presented as professional IoT employment.',
+            'Through training at Egypt’s Information Technology Institute (ITI), I studied web application development, IoT platforms, device communication, telemetry, and cloud-related data workflows. This is training and project-based knowledge, not professional IoT employment.',
     },
     {
-        period: 'Dates to Confirm',
+        period: '2022–2024',
         category: 'PROFESSIONAL EMPLOYMENT',
         title: 'Network Support Engineer',
         description:
-            'At Xceed, supporting Egypt Telecom (WE) ISP services, I worked with network connectivity, router configuration, PPPoE, DHCP, VLANs, NAT, incident handling, and service-level requirements. The role also developed my troubleshooting, customer communication, and teamwork skills. The employment dates need confirmation before publishing a definitive timeline.',
+            'At Xceed, supporting Egypt Telecom (WE) ISP services, I handled connectivity issues and worked with router configuration, PPPoE, DHCP, VLANs, NAT, incident handling, and service-level requirements. The role strengthened my structured troubleshooting, customer communication, and teamwork.',
     },
     {
         period: 'Jan 2024 – Mar 2026',
         category: 'PROFESSIONAL EMPLOYMENT · UAE',
         title: 'Full-Stack Web Developer',
         description:
-            'In an on-site tax consultancy environment, I worked on web application development using JavaScript and TypeScript technologies, including React, backend functionality, APIs, and database-backed workflows. My work also included CMS integration and maintaining existing Laravel applications. This commercial experience is the foundation of my current focus on full-stack and backend development.',
+            'In an on-site tax consultancy environment, I worked on business web applications using JavaScript and TypeScript technologies, including React, backend functionality, APIs, and database-backed workflows. My work also included CMS integration and maintaining existing Laravel applications. This is my primary commercial software development experience.',
     },
 ];
 
@@ -1217,56 +1663,56 @@ const focusAreas = [
         number: '01',
         title: 'Full-Stack Web Development',
         description:
-            'Building web application features across frontend interfaces, backend functionality, APIs, and database-backed workflows using JavaScript, TypeScript, React, and Node.js technologies.',
+            'Developing web application features across React and TypeScript interfaces, backend functionality, APIs, and database-backed workflows.',
     },
     {
         number: '02',
         title: 'Backend & Application Integration',
         description:
-            'Working with backend services, REST APIs, databases, CMS platforms, and external services to support business requirements and maintain existing applications.',
+            'Working with Node.js technologies, REST APIs, relational and document databases, CMS platforms, and external services to support application requirements.',
     },
     {
         number: '03',
-        title: 'Technical Foundations & IoT',
+        title: 'Technical Foundations',
         description:
-            'Applying supporting knowledge of networking, electronics troubleshooting, C programming, algorithms and data structures, and IoT concepts such as MQTT, HTTP, and telemetry.',
+            'Bringing supporting knowledge of networking, electronics troubleshooting, C programming, algorithms and data structures, and IoT communication concepts such as MQTT and HTTP.',
     },
 ];
 
 const principles = [
     {
         number: '01',
-        title: 'Understand the Problem First',
+        title: 'Clarify Requirements',
         description:
-            'Clarify requirements, expected behavior, and constraints before deciding how to implement a solution.',
+            'Understand the expected behavior, user needs, and constraints before choosing an implementation.',
     },
     {
         number: '02',
-        title: 'Understand the Application as a Whole',
+        title: 'Think Across the System',
         description:
-            'Consider how frontend interfaces, backend services, APIs, databases, and external systems interact.',
+            'Consider how interfaces, backend services, APIs, databases, and external integrations affect one another.',
     },
     {
         number: '03',
-        title: 'Troubleshoot Methodically',
+        title: 'Troubleshoot with Evidence',
         description:
-            'Investigate issues systematically, test possible solutions, and verify behavior instead of relying on assumptions.',
+            'Isolate the cause, test possible fixes, and verify results rather than relying on assumptions.',
     },
     {
         number: '04',
-        title: 'Build for Maintainability',
+        title: 'Keep Code Maintainable',
         description:
-            'Favor readable code, reusable components, clear application structure, and practical documentation.',
+            'Prefer clear structure, readable code, reusable components, and practical documentation.',
     },
 ];
 
 const interests = [
-    'Full-Stack Web Application Development',
-    'Backend Development with Node.js',
-    'REST APIs & Database Integration',
-    'React & TypeScript Applications',
-    'Application Integration & Maintenance',
-    'IoT Applications & Connected Systems',
+    'Backend development with Node.js',
+    'Full-stack business web applications',
+    'REST APIs and database integration',
+    'React and TypeScript applications',
+    'CMS integration and application maintenance',
+    'Software integration and IoT applications',
 ];
 
 function SectionHero({ title }: { title: string }) {
@@ -1315,65 +1761,33 @@ export default function Services() {
                         FULL-STACK DEVELOPMENT · BACKEND · INTEGRATION
                     </p>
 
-                    <h1
-                        id="about-title"
-                        className="service-content__title"
-                    >
+                    <h1 id="about-title" className="service-content__title">
                         I build web applications with a{' '}
-                        <span className="about-highlight">
-                            systems-oriented
-                        </span>{' '}
+                        <span className="about-highlight">systems-oriented</span>{' '}
                         approach.
                     </h1>
 
-                    <h3 className="service-content__author">
-                        Khaled AlKharashi
-                    </h3>
+                    <h3 className="service-content__author">Khaled AlKharashi</h3>
 
                     <div className="about-prose">
                         <p>
-                            I’m a Full-Stack Developer focused on building
-                            business web applications, backend functionality,
-                            APIs, and database-driven workflows. My commercial
-                            software development experience includes working
-                            in a UAE tax consultancy environment, contributing
-                            to application features, CMS integration, and
-                            existing application maintenance.
+                            I’m a Full-Stack Developer with commercial experience building and maintaining business web applications. My work has included frontend features, backend functionality, REST APIs, database-backed workflows, CMS integration, and support for existing applications. I’m particularly interested in strengthening my backend engineering skills while continuing to build across the stack.
                         </p>
-
                         <p>
-                            My development journey began with responsive web
-                            design and Python/Django development, alongside
-                            independent learning and client work. Over time,
-                            I expanded my experience with modern JavaScript
-                            technologies, including React, TypeScript, and
-                            Node.js. My freelance and agency-related work has
-                            also involved CMS-driven websites and contributions
-                            to existing client applications.
-                        </p>
-
-                        <p>
-                            Earlier professional experience in electronics
-                            servicing and telecommunications support has
-                            strengthened my practical troubleshooting,
-                            connectivity, and customer communication skills.
-                            I also completed ITI training in IoT Applications
-                            Development. These are supporting parts of my
-                            technical background; my primary career direction
-                            is software development, particularly backend
-                            development and full-stack application work.
+                            My background also includes freelance website and application work, ITI training in IoT Applications Development, network support, and electronics servicing. These experiences have shaped a practical approach to integration and troubleshooting, while software development remains my primary career direction.
                         </p>
                     </div>
 
                     <blockquote className="service-blockquote">
-                        My goal is to contribute to reliable, maintainable
-                        applications that solve practical business problems,
-                        while continuing to deepen my backend engineering
-                        skills and understanding of complete application
-                        systems.
+                        I aim to build useful, maintainable software by understanding the problem, considering the whole application, and verifying that the solution works as intended.
                     </blockquote>
                 </article>
             </section>
+            <SectionLinkLine
+                href="/skills"
+                label="Explore My Skills"
+                eyebrow="TECHNICAL EXPERTISE & TECHNOLOGIES"
+            />
 
             {/* HERO 02 — TECHNICAL JOURNEY */}
             <SectionHero title="My Technical Journey" />
@@ -1385,57 +1799,33 @@ export default function Services() {
             >
                 <article className="service-content__inner">
                     <p className="about-eyebrow">
-                        EMPLOYMENT · CLIENT WORK · TECHNICAL TRAINING
+                        EMPLOYMENT · FREELANCE WORK · TECHNICAL TRAINING
                     </p>
-
-                    <h2
-                        id="journey-title"
-                        className="service-content__title"
-                    >
-                        Different experiences. One software-focused direction.
+                    <h2 id="journey-title" className="service-content__title">
+                        Different experiences, one software-focused direction.
                     </h2>
-
                     <p className="about-intro">
-                        My background combines commercial software
-                        development, independent client work, technical
-                        training, telecommunications support, and electronics
-                        servicing. These experiences support my approach to
-                        understanding requirements, integrating systems, and
-                        troubleshooting technical problems.
+                        My career combines commercial software development with client projects and earlier technical roles. I distinguish employment, independent work, and training so the scope of each experience remains clear.
                     </p>
 
                     <div className="about-timeline">
                         {journey.map((item) => (
-                            <article
-                                key={item.title}
-                                className="about-timeline__item"
-                            >
-                                <span
-                                    className="about-timeline__marker"
-                                    aria-hidden="true"
-                                />
-
-                                <p className="about-timeline__period">
-                                    {item.period}
-                                </p>
-
-                                <p className="about-timeline__category">
-                                    {item.category}
-                                </p>
-
-                                <h3 className="about-subtitle">
-                                    {item.title}
-                                </h3>
-
-                                <p className="about-description">
-                                    {item.description}
-                                </p>
+                            <article key={item.title} className="about-timeline__item">
+                                <span className="about-timeline__marker" aria-hidden="true" />
+                                <p className="about-timeline__period">{item.period}</p>
+                                <p className="about-timeline__category">{item.category}</p>
+                                <h3 className="about-subtitle">{item.title}</h3>
+                                <p className="about-description">{item.description}</p>
                             </article>
                         ))}
                     </div>
                 </article>
             </section>
-
+            <SectionLinkLine
+                href="/experience"
+                label="Explore My Experience"
+                eyebrow="CAREER HISTORY & RESPONSIBILITIES"
+            />
             {/* HERO 03 — TECHNICAL FOCUS */}
             <SectionHero title="What I Work On" />
 
@@ -1445,62 +1835,39 @@ export default function Services() {
                 aria-labelledby="focus-title"
             >
                 <article className="service-content__inner">
-                    <p className="about-eyebrow">
-                        PRIMARY SPECIALIZATION & SUPPORTING FOUNDATIONS
-                    </p>
-
-                    <h2
-                        id="focus-title"
-                        className="service-content__title"
-                    >
+                    <p className="about-eyebrow">PRIMARY FOCUS & SUPPORTING FOUNDATIONS</p>
+                    <h2 id="focus-title" className="service-content__title">
                         Software development first.
                     </h2>
-
                     <p className="about-intro">
-                        My main focus is web application and backend
-                        development, supported by experience with APIs,
-                        databases, CMS platforms, and application maintenance.
-                        Networking, electronics, and IoT provide additional
-                        technical context rather than competing with that
-                        primary direction.
+                        My primary focus is full-stack web development, with particular interest in backend services, APIs, data workflows, and application integration. Networking, electronics, and IoT remain useful supporting areas rather than competing specializations.
                     </p>
 
                     <div className="about-focus-list">
                         {focusAreas.map((item) => (
-                            <article
-                                key={item.number}
-                                className="about-focus-item"
-                            >
-                                <span
-                                    className="about-focus-item__number"
-                                    aria-hidden="true"
-                                >
+                            <article key={item.number} className="about-focus-item">
+                                <span className="about-focus-item__number" aria-hidden="true">
                                     {item.number}
                                 </span>
-
                                 <div className="min-w-0">
-                                    <h3 className="about-subtitle">
-                                        {item.title}
-                                    </h3>
-
-                                    <p className="about-description">
-                                        {item.description}
-                                    </p>
+                                    <h3 className="about-subtitle">{item.title}</h3>
+                                    <p className="about-description">{item.description}</p>
                                 </div>
                             </article>
                         ))}
                     </div>
 
                     <div className="about-interests">
-                        <h3 className="about-subtitle">
-                            Areas of Professional Interest
-                        </h3>
-
+                        <h3 className="about-subtitle">Areas of Professional Interest</h3>
                         <ArrowList items={interests} />
                     </div>
                 </article>
             </section>
-
+            <SectionLinkLine
+                href="/projects"
+                label="Explore My Projects"
+                eyebrow="SELECTED PROJECTS & TECHNICAL IMPLEMENTATIONS"
+            />
             {/* HERO 04 — PROFESSIONAL APPROACH */}
             <SectionHero title="My Professional Approach" />
 
@@ -1510,35 +1877,18 @@ export default function Services() {
                 aria-labelledby="approach-title"
             >
                 <article className="service-content__inner">
-                    <p className="about-eyebrow">
-                        ENGINEERING PRINCIPLES
-                    </p>
-
-                    <h2
-                        id="approach-title"
-                        className="service-content__title"
-                    >
-                        How I approach technical problems.
+                    <p className="about-eyebrow">HOW I APPROACH ENGINEERING WORK</p>
+                    <h2 id="approach-title" className="service-content__title">
+                        Practical, methodical, and focused on maintainability.
                     </h2>
 
                     <div className="about-principles">
                         {principles.map((item) => (
-                            <article
-                                key={item.number}
-                                className="about-principle"
-                            >
-                                <span className="about-principle__number">
-                                    {item.number}
-                                </span>
-
+                            <article key={item.number} className="about-principle">
+                                <span className="about-principle__number">{item.number}</span>
                                 <div>
-                                    <h3 className="about-subtitle">
-                                        {item.title}
-                                    </h3>
-
-                                    <p className="about-description">
-                                        {item.description}
-                                    </p>
+                                    <h3 className="about-subtitle">{item.title}</h3>
+                                    <p className="about-description">{item.description}</p>
                                 </div>
                             </article>
                         ))}
@@ -1549,64 +1899,62 @@ export default function Services() {
                     </div>
 
                     <div id="direction" className="about-objective">
-                        <p className="about-eyebrow">
-                            CURRENT CAREER DIRECTION
-                        </p>
-
+                        <p className="about-eyebrow">CURRENT CAREER DIRECTION</p>
                         <h2 className="service-content__title">
-                            Growing through practical software engineering.
+                            Growing as a backend-oriented software engineer.
                         </h2>
-
                         <div className="about-prose">
                             <p>
-                                I’m interested in opportunities as a
-                                Full-Stack Developer, Backend Developer,
-                                Node.js Developer, or Software Engineer where
-                                I can contribute to application development
-                                while continuing to strengthen my backend
-                                engineering skills.
+                                I’m targeting Full-Stack Developer, Backend Developer, Node.js Developer, and Software Engineer roles where I can contribute to real application work across APIs, data, and user-facing features while deepening my backend engineering practice.
                             </p>
-
                             <p>
-                                I’m also open to software integration and IoT
-                                application roles that match my demonstrated
-                                skills and project experience. I’m looking for
-                                an environment where I can contribute
-                                consistently, collaborate with a team, and
-                                continue growing as a software engineer.
+                                I’m also open to software integration or IoT application opportunities that align with my actual skills and project experience. I value collaborative teams, clear requirements, thoughtful troubleshooting, and opportunities to keep improving through practical engineering work.
                             </p>
                         </div>
 
-                        <nav
-                            aria-label="About page actions"
-                            className="about-actions"
-                        >
-                            <a
-                                href="#skills"
-                                className="about-button about-button--primary"
-                            >
-                                Explore My Skills
-                                <span aria-hidden="true">↗</span>
+                        {/* <nav aria-label="About page actions" className="about-actions">
+                            <a href="#skills" className="about-button about-button--primary">
+                                Explore My Skills <span aria-hidden="true">↗</span>
                             </a>
-
                             <a
                                 href="/cv.pdf"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="about-button about-button--secondary"
                             >
-                                View My CV
-                                <span aria-hidden="true">↗</span>
+                                View My CV <span aria-hidden="true">↗</span>
                             </a>
+                            <a href="#contact" className="about-button about-button--text">
+                                Contact Me <span aria-hidden="true">→</span>
+                            </a>
+                        </nav> */}
 
-                            <a
-                                href="#contact"
-                                className="about-button about-button--text"
-                            >
-                                Contact Me
-                                <span aria-hidden="true">→</span>
-                            </a>
-                        </nav>
+
+                        <SectionLinkLine
+                            href="/resumes/resume_software_engineering_iot_khaled.pdf"
+                            label="Resume | CV"
+                            eyebrow="Download ( PDF )"
+                            icon={Download}
+                            downloads='resume_software_engineering_iot_khaled.pdf'
+                        />
+
+                        {/* <button>Learn More</button> */}
+
+                        <SectionLinkLine
+                            href="/resumes/letter_software_engineering_iot_khaled.pdf"
+                            label="Motivation Statement"
+                            eyebrow="Download ( PDF )"
+                            icon={Download}
+                            downloads='letter_software_engineering_iot_khaled.pdf'
+                        />
+
+                        <SectionLinkLine
+                            href="/resumes/Khaled_Professional_Certificates_and_Evidence.pdf"
+                            label="Certificates & Evidence"
+                            eyebrow="Download ( PDF )"
+                            icon={Download}
+                            downloads='khaled_professional_certificates_and_evidence.pdf'
+                        />
                     </div>
                 </article>
             </section>
