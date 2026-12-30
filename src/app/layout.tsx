@@ -15,6 +15,7 @@ import ContactMe from "@/components/elements/Contact/Contact";
 import MagnifierCursor from "@/components/ui/Cursor/Cursor";
 import { Inria_Serif, Manrope } from "next/font/google";
 import RouteLoadingOverlay from "@/components/ui/RouteLoadingOverlay/RouteLoadingOverlay";
+import { Suspense } from "react";
 
 const headingFont = Inria_Serif({
   subsets: ["latin"],
@@ -64,8 +65,9 @@ export default function RootLayout({
 
 
       <body>
-        <RouteLoadingOverlay />
-
+        <Suspense fallback={null}>
+          <RouteLoadingOverlay />
+        </Suspense>
         <ScrollWrapper duration={1}>
           <ParticleNetwork
             particleColor="#888"
