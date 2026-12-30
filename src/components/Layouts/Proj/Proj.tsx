@@ -2769,7 +2769,7 @@ export default function Proj() {
                         application integration, and practical software engineering challenges.
                     </p>
 
-                    <a href="/#contact" className="works-cta__link">
+                    <a href="#contact-id" className="works-cta__link">
                         Get in touch <span aria-hidden="true">↗</span>
                     </a>
                 </section>
