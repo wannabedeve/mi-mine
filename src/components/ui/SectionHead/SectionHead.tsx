@@ -85,23 +85,23 @@ export default function SectionHeading({
 
 
                         <header
-                            className={`section-heading section-heading--${align} ${className} z-50`}
+                            className={`mh-section-heading mh-section-heading--${align} ${className} z-50`}
                         >
-                            <div className="section-heading__eyebrow">
-                                <span className="section-heading__rule" />
+                            <div className="mh-section-heading__eyebrow">
+                                <span className="mh-section-heading__rule" />
                                 {number && (
-                                    <span className="section-heading__number">{number}</span>
+                                    <span className="mh-section-heading__number">{number}</span>
                                 )}
                                 <span>{eyebrow}</span>
-                                <span className="section-heading__rule" />
+                                <span className="mh-section-heading__rule" />
                             </div>
 
-                            <h2 className="section-heading__title">
+                            <h2 className="mh-section-heading__title">
                                 {title}
                                 {highlight && (
                                     <>
                                         {" "}
-                                        <span className="section-heading__highlight">
+                                        <span className="mh-section-heading__highlight">
                                             {highlight}
                                         </span>
                                     </>
@@ -109,10 +109,10 @@ export default function SectionHeading({
                             </h2>
 
                             {description && (
-                                <p className="section-heading__description">{description}</p>
+                                <p className="mh-section-heading__description">{description}</p>
                             )}
 
-                            <span className="section-heading__accent" aria-hidden="true" />
+                            <span className="mh-section-heading__accent" aria-hidden="true" />
                         </header>
 
 

@@ -45,8 +45,6 @@
 // //   }, [containerRef, enabled]);
 // // }
 
-
-
 // export function useSelectiveFocusGsap(
 //   containerRef: React.RefObject<HTMLDivElement | null>,
 //   enabled: boolean
@@ -85,10 +83,6 @@
 //     return () => ctx.revert();
 //   }, [containerRef, enabled]);
 // }
-
-
-
-
 
 // import { useLayoutEffect } from 'react';
 // import gsap from 'gsap';
@@ -137,9 +131,6 @@
 //     return () => ctx.revert();
 //   }, [containerRef, enabled]);
 // }
-
-
-
 
 // import { useLayoutEffect } from 'react';
 // import gsap from 'gsap';
@@ -216,18 +207,15 @@
 //   }, [containerRef, enabled]);
 // }
 
-
-
-
-import { useLayoutEffect } from 'react';
-import gsap from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { useLayoutEffect } from "react";
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 gsap.registerPlugin(ScrollTrigger);
 
 export function useSelectiveFocusGsap(
   containerRef: React.RefObject<HTMLDivElement | null>,
-  enabled: boolean
+  enabled: boolean,
 ) {
   useLayoutEffect(() => {
     if (!containerRef.current || !enabled) return;
@@ -236,20 +224,20 @@ export function useSelectiveFocusGsap(
     const mm = gsap.matchMedia();
 
     const ctx = gsap.context(() => {
-      const filled = q('.filled-text');
-      const outline = q('.outline-text');
-      const image = q('.image');
+      const filled = q(".filled-text");
+      const outline = q(".outline-text");
+      const image = q(".image");
 
       if (!filled.length || !outline.length || !image.length) return;
 
       // DESKTOP
-      mm.add('(min-width: 769px)', () => {
+      mm.add("(min-width: 769px)", () => {
         gsap.to([...filled, ...outline], {
           x: 200,
           scrollTrigger: {
-            trigger: '.maiin',
-            start: 'top bottom',
-            end: 'bottom top',
+            trigger: ".maiin",
+            start: "top bottom",
+            end: "bottom top",
             scrub: true,
           },
         });
@@ -257,22 +245,22 @@ export function useSelectiveFocusGsap(
         gsap.to(image, {
           x: -250,
           scrollTrigger: {
-            trigger: '.maiin',
-            start: 'top bottom',
-            end: 'bottom top',
+            trigger: ".maiin",
+            start: "top bottom",
+            end: "bottom top",
             scrub: true,
           },
         });
       });
 
       // MOBILE
-      mm.add('(max-width: 768px)', () => {
+      mm.add("(max-width: 768px)", () => {
         gsap.to([...filled, ...outline], {
-          y: 120,
+          y: 30,
           scrollTrigger: {
-            trigger: '.maiin',
-            start: 'top bottom',
-            end: 'bottom top',
+            trigger: ".maiin",
+            start: "top bottom",
+            end: "bottom top",
             scrub: true,
           },
         });
@@ -280,9 +268,9 @@ export function useSelectiveFocusGsap(
         gsap.to(image, {
           y: -80,
           scrollTrigger: {
-            trigger: '.maiin',
-            start: 'top bottom',
-            end: 'bottom top',
+            trigger: ".maiin",
+            start: "top bottom",
+            end: "bottom top",
             scrub: true,
           },
         });

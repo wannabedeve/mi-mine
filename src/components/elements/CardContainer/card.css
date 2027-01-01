@@ -215,7 +215,10 @@
 ========================= */
 
 @media (max-width: 1024px) {
-  .filled-text,
+  .filled-text {
+    /* display: none; */
+    top: 150%;
+  }
   .outline-text {
     top: 30%;
     font-size: clamp(42px, 8vw, 80px);
