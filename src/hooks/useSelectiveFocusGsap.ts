@@ -256,7 +256,7 @@ export function useSelectiveFocusGsap(
       // MOBILE
       mm.add("(max-width: 768px)", () => {
         gsap.to([...filled, ...outline], {
-          y: 30,
+          y: -5,
           scrollTrigger: {
             trigger: ".maiin",
             start: "top bottom",
